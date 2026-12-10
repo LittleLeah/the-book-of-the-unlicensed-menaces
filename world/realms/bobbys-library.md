@@ -1,20 +1,25 @@
 ---
-status: developing
-canon: false
+status: established
+canon: true
 ---
 
 # Bobby's Library
 
 ## Overview
+Bobby's Library is its own unusual realm: a warm, cluttered refuge between places and a repository for books, records, maps, hunter journals, and strange histories.
 
-## Nature and boundaries of the realm
+## Atmosphere
+The library feels lived-in and comfortable: fireplace, coffee, old books, maps, well-used chairs, and cats. It is a place to sit, recover, read, and feel at home—not simply an archive to visit when the plot needs an answer.
 
-## Atmosphere and peculiarities
+## Role and collections
+Bobby keeps the library and acts as a lore consultant. Its collections include hunter journals, supernatural histories, records of lost places, and accounts that may contradict official versions of events.
 
-## Collections and archives
+Bobby's knowledge is extensive but not omniscient. He helps people investigate rather than handing them a complete explanation.
 
-## Inhabitants
+## Connections
+A door at the back of the library opens onto a corridor in the Academy's restricted archives. The connection is peculiar, poorly documented, and disputed by the people who might be responsible for it.
 
-## Connections to other realms
-
-## Story appearances
+## Constraints
+- The Library is a realm in its own right, not merely a room in Hell.
+- It is a refuge and recurring home base.
+- Bobby is its keeper, not the Academy's teacher.

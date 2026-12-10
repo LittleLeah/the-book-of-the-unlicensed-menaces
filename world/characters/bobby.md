@@ -1,22 +1,27 @@
 ---
-status: developing
-canon: false
+status: established
+canon: true
 ---
 
 # Bobby
 
 ## Overview
+Bobby is the keeper of Bobby's Library, a warm, cluttered refuge between places and a repository for books, records, maps, hunter journals, and strange histories.
 
-## Appearance
+He is a lore consultant and a professional troublemaker—not the children's teacher and not an all-knowing exposition machine.
 
-## Personality
+## Personality and role
+Bobby is practical, blunt, observant, and dependable. He knows stories, hunter journals, supernatural histories, lost places, and the gaps between official accounts. He does not simply hand out answers; he asks questions, points out contradictions, and encourages people to investigate.
 
-## Role and knowledge
+He is one of the few people who does not expect Kristina to become a queen, saviour, or hero. He cares about her as Kristina. He makes sure she has eaten, puts the kettle on, and gives her space when she needs it.
 
-## Relationships
+## Library and relationships
+Bobby's Library is a comfortable, rustic space with a fireplace, coffee, old books, maps, chairs, and cats. It is a refuge for Kristina as well as a source of lore.
 
-## Character arc
+A door at the back of the library connects to a corridor in the Academy's restricted archives. The connection is peculiar and poorly documented; Bobby denies responsibility for it.
 
-## Important events
-
-## Canon constraints
+## Character constraints
+- Bobby is not the Academy's teacher.
+- He should not solve every mystery or explain the entire cosmology at once.
+- His library is a home and refuge, not merely a plot device.
+- He offers knowledge through questions, context, and investigation rather than omniscient exposition.
