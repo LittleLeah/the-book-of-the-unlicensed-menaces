@@ -49,7 +49,7 @@ What happens depends on what Nadia is carrying. See [Inventory](../../../game/me
 
 A player with the cookie can also just say hello, and keep it.
 
-The +2 relationship is saved for use later.
+The +2 relationship is saved for use later. The sysadmin is [this demon](../../../world/characters/sysadmin-demon.md).
 
 ## The reunion
 

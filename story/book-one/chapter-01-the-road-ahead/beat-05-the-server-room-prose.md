@@ -64,7 +64,7 @@ Nobody is going to offer. She'll have to start.
 
 ## Chat them up
 
-Nadia drags a chair over, sits on it backwards and asks the nearest demon how his night's going.
+Nadia drags a chair over, sits on it backwards and asks the nearest demon how his night's going. He is burly, with short dark hair, a chipped horn and a really kind face.
 
 → [The roll succeeds](#chatted-up)  
 → [The roll fails](#crickets)
@@ -158,7 +158,7 @@ Nadia holds up the cookie.
 
 Every head in the room turns.
 
-"Is that from the farmhouse?" the nearest demon says, very quietly. He has a chipped horn and a mug that has never been washed.
+"Is that from the farmhouse?" the nearest demon says, very quietly. He has a kind face, short dark hair, a burly set to him, a chipped horn and a mug that has never been washed.
 
 "Wifi password," Nadia says, and moves the cookie slightly further away.
 
@@ -181,7 +181,7 @@ He writes it down. It takes both sides of the paper. Then he takes the cookie in
 
 She holds up the cookie.
 
-A demon with a chipped horn opens a drawer. It contains every charger that has ever gone missing, from anyone, anywhere. He finds hers on the first go.
+A burly demon with short dark hair, a kind face and a chipped horn opens a drawer. It contains every charger that has ever gone missing, from anyone, anywhere. He finds hers on the first go.
 
 He takes the cookie in both hands, like it's a baby bird, and pulls out a chair for her.
 
