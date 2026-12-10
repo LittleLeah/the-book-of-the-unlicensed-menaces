@@ -270,4 +270,4 @@ But it is thick. The engine strains. The wheels turn and the car barely moves, a
 
 Something gives.
 
-*To be continued.*
+→ [Keep pushing](beat-02-arrival-in-hell-prose.md#the-farmhouse)
