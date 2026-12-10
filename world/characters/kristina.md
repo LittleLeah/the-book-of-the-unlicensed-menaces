@@ -20,8 +20,11 @@ Kristina crochets, not knits.
 
 ## Relationships
 - **Nadia:** Her closest friend and fellow Twisted Sister. Their friendship, private humour, loyalty, and mutual encouragement are central to the story.
-- **Gaia:** Kristina's daughter. Gaia is part of the Goblin Pack alongside Sofus and Anna. Gaia's character details and adventures should be developed with Kristina rather than assumed.
-- **Sofus and Anna:** Nadia's children and Gaia's fellow members of the Goblin Pack. They are part of Kristina's wider chosen-family circle and shared adventures.
+- **Gaia:** Kristina's daughter. See `gaia.md` for her individual character details.
+- **Sofus and Anna:** Nadia's children and Gaia's friends. Their shared adventures are part of Kristina's wider chosen-family circle.
+
+The three children are affectionately nicknamed **the Goblin Pack** as a group, just as Nadia and Kristina are known as the Twisted Sisters. It is an informal nickname, not a formal title or organisation.
+
 - **Bobby:** A trusted, steady presence. Bobby values Kristina as a person, not for a title or a destiny.
 - **Dragons:** Her relationship with dragon communities develops through trust, work, and mutual choices rather than ancestry or entitlement.
 
