@@ -167,7 +167,6 @@ He writes it down. It takes both sides of the paper. Then he takes the cookie in
 "You're all right," he tells her. "I'm Syslog."
 
 > **You got: the wifi password.**  
-> **+1 relationship with Syslog**  
 > **+2 relationship with Syslog**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
@@ -227,7 +226,7 @@ It's Kristina, in her coat, with Bobby behind her and a very angry man covered i
 
 "APPARENTLY!"
 
-"DID YOU NOT THINK IT WAS ODD THAT THE ROAD WAS ON FIRE?"
+"DID YOU NOT THINK IT WAS ODD THAT THE SIGN WAS ON FIRE?"
 
 "I THOUGHT IT WAS ROADWORKS!"
 
@@ -238,8 +237,9 @@ It's Kristina, in her coat, with Bobby behind her and a very angry man covered i
 Halfway through, Kristina digs in her bag, pulls out the spare she brought and shoves it at her. Nadia takes it without asking why.
 
 → [Breathe](#my-sysadmins) *(only if she chatted them up)*  
-→ [Breathe](#two-of-them) *(only if she did not chat them up)* *(only if she never bumped into him)*  
-→ [Breathe](#you-again) *(only if she did not chat them up)* *(only if she bumped into him)*
+→ [Breathe](#a-word-with-syslog) *(only if Syslog sold a password mid-outage)*  
+→ [Breathe](#two-of-them) *(only if she did not chat them up)* *(only if Syslog is not in trouble)* *(only if she never bumped into him)*  
+→ [Breathe](#you-again) *(only if she did not chat them up)* *(only if Syslog is not in trouble)* *(only if she bumped into him)*
 
 ---
 
@@ -263,6 +263,30 @@ A vein is doing something on Crowley's forehead.
 
 → [Let him recover](#two-of-them) *(only if she never bumped into him)*  
 → [He hasn't finished](#you-again) *(only if she bumped into him)*
+
+---
+
+## A word with Syslog
+
+Crowley isn't shouting. That's worse.
+
+He stands very still in the red light of the alarms, looking at the crumbs down Syslog's front.
+
+"My network," Crowley says, very quietly, "is on its knees."
+
+"Yeah, we're on it..."
+
+"And you are handing out passwords. For *biscuits*."
+
+"It was a cookie."
+
+The nearest light flickers and goes out.
+
+"We'll discuss it," Crowley says. "Later."
+
+Syslog puts his mug down. Nobody in the room likes the way that sounded.
+
+→ [Back away slowly](#two-of-them)
 
 ---
 
@@ -296,4 +320,4 @@ Crowley watches them for a long moment.
 
 "Wonderful," Crowley says. "*Two* of them."
 
-**END OF CHAPTER ONE**
+*End of chapter one.*

@@ -66,9 +66,7 @@ Karim is heading for Crowley's keyboard.
 |---|---|
 | **Grab him** | Dice roll. If Kristina catches him in time, production stays up; if not, he takes it down. See [Dice Rolls](../../../game/mechanics/dice-rolls.md#catching-karim). |
 | **Let him** | He flops on the keyboard and takes down production. |
-| **Offer him to Bobby** | Bobby will not touch him. |
-
-What happens after Bobby refuses is not yet decided.
+| **Offer him to Bobby** | Bobby will not touch him. Kristina is left with the same two options: grab him, or let him. |
 
 ## Butterfly effect
 
@@ -85,7 +83,6 @@ The story moves to [Beat 5 — The Server Room](beat-05-the-server-room.md).
 
 ## Open design questions
 
-- What happens after "Offer him to Bobby"?
 - Where did Bobby get the authorisation token? Proposed: he won it off Crowley in a card game.
 - What is the way from the library into Hell?
 - How did Bobby first meet Kristina and Nadia? He was in their lives before this, and is not family.
