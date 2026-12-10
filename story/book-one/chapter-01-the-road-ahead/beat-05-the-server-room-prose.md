@@ -295,4 +295,4 @@ Crowley watches them for a long moment.
 
 "Wonderful," Crowley says. "*Two* of them."
 
-**END OF CHAPTER ONE**
+*End of chapter one.*
