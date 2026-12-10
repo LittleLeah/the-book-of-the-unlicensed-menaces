@@ -28,7 +28,7 @@ With alarms going off, she does not get the chance.
 
 ## Chatting them up
 
-Only on a quiet shift, and only if she does not have the wifi password yet: she can roll to chat the sysadmins into giving it to her. Success gets her the password and a conversation. Failure gets her nowhere.
+Only on a quiet shift, and only if she does not have the wifi password yet: she can roll to chat the sysadmins into giving it to her. Success gets her the password, a conversation and +1 relationship with a sysadmin. Failure gets her nowhere.
 
 If she succeeds, Crowley arrives to find his sysadmins fussing over her, and is deliciously irritated.
 

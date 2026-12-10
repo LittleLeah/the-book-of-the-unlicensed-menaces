@@ -81,7 +81,8 @@ There is a long pause. It is possible nobody has ever asked him this.
 
 Twenty minutes later there are four of them round her, she has a mug in her hand, somebody is showing her pictures of his hellhound, and the wifi password is written up her arm.
 
-> **You got: the wifi password.**
+> **You got: the wifi password.**  
+> **+1 relationship with a sysadmin**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
 → [Admire the hellhound](#the-reunion)
@@ -166,6 +167,7 @@ He writes it down. It takes both sides of the paper. Then he takes the cookie in
 "You're all right," he tells her.
 
 > **You got: the wifi password.**  
+> **+1 relationship with a sysadmin**  
 > **+2 relationship with a sysadmin**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
