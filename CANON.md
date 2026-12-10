@@ -5,6 +5,11 @@ Everything in this file is officially true. If anything else disagrees with it, 
 > **Human approval required:** no commit may change this file
 > until a human has seen the exact change and said yes.
 
+## Book Framing
+
+- **Opening phrase:** “Life begins at 40”
+- **Closing phrase:** “Det bliver mahogni med tiden”
+
 ## The World
 
 ### Fundamental Premises
