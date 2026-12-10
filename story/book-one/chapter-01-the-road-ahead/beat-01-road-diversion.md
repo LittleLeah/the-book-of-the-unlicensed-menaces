@@ -20,7 +20,7 @@ The exact scene prose, road layout, and reason for the diversion remain in devel
 
 The player chooses whether Nadia attempts to turn the car around.
 
-- **Success:** Nadia turns around, returns to the original road, and drives home safely. Unlock the **HOME SAFE** achievement and end the story on this secret route. See [EE-001 — Home Safe](../../../../secrets/easter-eggs/EE-001-home-safe.md).
+- **Success:** Nadia turns around, returns to the original road, and drives home safely. Unlock the **HOME SAFE** achievement and end the story on this secret route. See [EE-001 — Home Safe](../../../secrets/easter-eggs/EE-001-home-safe.md).
 - **Failure:** Nadia cannot complete the manoeuvre. The player chooses what she does next.
 
 The exact dice system, target number, modifiers, and probability are not yet defined.
