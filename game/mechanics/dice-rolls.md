@@ -38,6 +38,15 @@ Beat 4. No stat; the target is **12**. The modifier depends on what Kristina too
 | Coffee | +2 | She is actually watching Karim. | 55% |
 | Crochet (still sober-ish) | -1 | She is in no state to pay attention. | 40% |
 
+## The server room
+
+Beat 5, quiet shift only.
+
+| Roll | Stat | Target | Chance of success | Status |
+|---|---|---|---|---|
+| Notice Polling | Perception +3 | 12 | 60% | Agreed |
+| Chat the sysadmins into giving up the wifi password | Charm +2 | 12 | 55% | Proposed |
+
 ## Open questions
 
 - What other stats does Kristina have?

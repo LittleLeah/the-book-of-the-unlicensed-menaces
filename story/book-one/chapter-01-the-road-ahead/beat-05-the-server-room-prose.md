@@ -15,12 +15,108 @@ Meanwhile, a long way downstairs, Nadia has found a warm room full of humming ca
 
 It is also full of demons. They have horns, black T-shirts with the sleeves cut off, and the look of people who have been on call since 1998. These are the ones who keep Hell's servers running.
 
-It is a quiet shift. Somebody has their hooves up on a desk.
+It is a quiet shift. Somebody has their hooves up on a desk. Nobody has noticed her yet, so she has a moment to look around.
+
+→ [Have a look around](#look-around)
+
+---
+
+## Look around
+
+Cables. Cabinets. A calendar that stopped in 2003.
+
+→ [The roll succeeds](#the-corner)  
+→ [The roll fails](#just-cabinets)
+
+---
+
+## The corner
+
+Cables. Cabinets. A calendar that stopped in 2003.
+
+And in the corner, in an otherwise empty office chair, an inflatable demon. He has a lanyard of his own. He is very slightly deflated on one side.
+
+Nobody else seems to find this worth mentioning.
+
+→ [Now get somebody's attention](#get-their-attention)
+
+---
+
+## Just cabinets
+
+It's a server room. It looks like a server room.
+
+→ [Get somebody's attention](#get-their-attention)
+
+---
+
+## Get their attention
+
+Nobody is going to offer. She'll have to start.
 
 → ["Hi. Sorry. Quick question."](#nobody-looks-up) *(only if she has no lanyard)*  
+→ [Pull up a chair and chat them up for the wifi password.](#chat-them-up) *(only if she has no password)*  
 → [Offer the cookie. Ask for the wifi password.](#cookie-for-the-password) *(only if she has the cookie but no password)*  
 → [Offer the cookie. Ask if anyone has a charger.](#cookie-for-a-charger) *(only if she has the cookie and the password)*  
 → [Hold up your visitor's lanyard.](#the-auditor) *(only if she has the lanyard)*
+
+---
+
+## Chat them up
+
+Nadia drags a chair over, sits on it backwards and asks the nearest demon how his night's going.
+
+→ [The roll succeeds](#chatted-up)  
+→ [The roll fails](#crickets)
+
+---
+
+## Chatted up
+
+There is a long pause. It is possible nobody has ever asked him this.
+
+"...Not bad," he says. "Bit of a thing with a disk on Tuesday."
+
+"Oh no. What happened?"
+
+Twenty minutes later there are four of them round her, she has a mug in her hand, somebody is showing her pictures of his hellhound, and the wifi password is written up her arm.
+
+> **You got: the wifi password.**
+
+→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
+→ [Admire the hellhound](#the-reunion)
+
+---
+
+## Crickets
+
+"How's your night going?"
+
+"Busy."
+
+His hooves are on the desk. He does not move them.
+
+→ [Give up and wait](#the-reunion)
+
+---
+
+## Polling
+
+"So who's that in the corner?"
+
+"That's Polling."
+
+"What does he do?"
+
+"Substitutes. Whenever somebody's out."
+
+"Who's out?"
+
+Every demon in the room becomes extremely interested in their own keyboard.
+
+Polling squeaks gently in the air conditioning.
+
+→ [Drop it. For now.](#the-reunion)
 
 ---
 
@@ -72,6 +168,7 @@ He writes it down. It takes both sides of the paper. Then he takes the cookie in
 > **You got: the wifi password.**  
 > **+2 relationship with a sysadmin**
 
+→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
 → [Start typing](#the-reunion)
 
 ---
@@ -91,6 +188,7 @@ He takes the cookie in both hands, like it's a baby bird, and pulls out a chair 
 > **Phone charged.**  
 > **+2 relationship with a sysadmin**
 
+→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
 → [Sit down and watch the percentage go up](#the-reunion)
 
 ---
@@ -137,8 +235,32 @@ It's Kristina, in her coat, with Bobby behind her and a very angry man covered i
 
 Halfway through, Kristina digs in her bag, pulls out the spare she brought and shoves it at her. Nadia takes it without asking why.
 
-→ [Breathe](#two-of-them) *(only if she never bumped into him)*  
-→ [Breathe](#you-again) *(only if she bumped into him)*
+→ [Breathe](#my-sysadmins) *(only if she chatted them up)*  
+→ [Breathe](#two-of-them) *(only if she did not chat them up)* *(only if she never bumped into him)*  
+→ [Breathe](#you-again) *(only if she did not chat them up)* *(only if she bumped into him)*
+
+---
+
+## My sysadmins
+
+Crowley is not looking at the reunion. He is looking at the demon who is topping up Nadia's mug.
+
+"Are you making her a *coffee*?"
+
+"She asked about my hellhound."
+
+"I have been asking you for a status report since Monday."
+
+"Yeah," the demon says. "But you didn't ask about the hellhound."
+
+"I am your *King*."
+
+"She's got pictures of her cat," someone at the back says, and three of them go to look.
+
+A vein is doing something on Crowley's forehead.
+
+→ [Let him recover](#two-of-them) *(only if she never bumped into him)*  
+→ [He hasn't finished](#you-again) *(only if she bumped into him)*
 
 ---
 

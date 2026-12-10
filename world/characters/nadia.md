@@ -23,6 +23,7 @@ Used for [dice rolls](../../game/mechanics/dice-rolls.md). These are permanent.
 |---|---|
 | Sense of Direction | -3 |
 | Intellect | +2 |
+| Perception | +3 |
 
 ## Relationships
 - **Kristina:** Her closest friend and fellow Twisted Sister. Their friendship is the emotional heart of the story.

@@ -20,6 +20,22 @@ How she arrives depends on what happened to Karim in [Beat 4](beat-04-the-rescue
 | Karim was caught | A quiet shift. |
 | Karim took down production | Alarms are going off everywhere. |
 
+## Looking around
+
+Only on a quiet shift. While nobody has noticed her yet, Nadia looks around: a [Perception roll](../../../game/mechanics/dice-rolls.md#the-server-room). If it succeeds, she notices [Polling](../../../world/creatures/polling.md), an inflatable demon sitting in an otherwise empty chair in the corner.
+
+With alarms going off, she does not get the chance.
+
+## Chatting them up
+
+Only on a quiet shift, and only if she does not have the wifi password yet: she can roll to chat the sysadmins into giving it to her. Success gets her the password and a conversation. Failure gets her nowhere.
+
+If she succeeds, Crowley arrives to find his sysadmins fussing over her, and is deliciously irritated.
+
+## Asking about Polling
+
+She can ask only if she noticed him **and** got a conversation going (by chatting them up, or by trading the cookie). They say he substitutes whenever somebody is out. Nobody says who he is substituting for, or why.
+
 ## Decision: The sysadmins
 
 What happens depends on what Nadia is carrying. See [Inventory](../../../game/mechanics/inventory.md).
@@ -45,6 +61,8 @@ If she met him in [Beat 3](beat-03-reception.md) by asking for the wifi password
 
 ## Open design questions
 
+- Who is Polling substituting for, and why?
+- Is Charm +2 against 12 right for chatting them up? (Proposed.)
 - What is the sysadmin's name?
 - Where does the +2 relationship pay off?
 - How does Kristina find Nadia?
