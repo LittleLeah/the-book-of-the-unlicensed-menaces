@@ -65,7 +65,25 @@ She disappears into the house, still talking, and comes back with a cookie. She 
 
 > **You got: a cookie.**
 
-→ [Say thank you](#sent-off-nicely)
+It is still warm.
+
+**What does Nadia do with it?**
+
+→ [Eat it now.](#eat-the-cookie)  
+→ [Say thank you and save it for later.](#sent-off-nicely)
+
+---
+
+## Eat the cookie
+
+It has been a very long night. Nadia eats the whole thing, right there on the doorstep.
+
+It is the best cookie she has ever had. For about a minute, nothing is wrong at all.
+
+> **+1 Comfort**  
+> **-1 Cookie**
+
+→ [Wipe off the crumbs](#sent-off-nicely)
 
 ---
 
