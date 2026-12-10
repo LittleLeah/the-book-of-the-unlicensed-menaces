@@ -7,8 +7,60 @@ Everything in this file is officially true. If anything else disagrees with it, 
 
 ## The World
 
+### Fundamental Premises
+
+### Realms and Cosmology
+
+### Interdimensional Connections
+
 ## Characters
 
-## Places
+### Kristina
+
+### Nadia
+
+### Important Character Boundaries
+
+## Relationships
+
+### The Twisted Sisters
+
+### Nadia and Crowley
+
+### Other Important Relationships
+
+## Places and Organisations
+
+### The Academy
+
+### Bobby's Library
+
+### Hell and its Governance
+
+## Creatures
+
+### Chomper
+
+### Pancake
+
+### Dragons
+
+## Narrative Principles
+
+### Protagonist and Agency
+
+### Branching and Consequences
+
+### Tone and Themes
+
+## Game Principles
+
+### Chaos
+
+### HellNet
+
+### Journal Integration
 
 ## Chapters
+
+### Book One

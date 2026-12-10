@@ -3,7 +3,7 @@ status: developing
 canon: false
 ---
 
-# Pandekake
+# Pancake
 
 ## Appearance
 ## Background
