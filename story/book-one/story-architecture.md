@@ -50,7 +50,9 @@ Beat 1's exact branch logic is in [Beat 1 — The Road Diversion](chapter-01-the
 
 **Working title:** *The Stanley Parable: Infernal Edition*.
 
-Kristina and Nadia become trapped in a narrative pocket dimension where a Narrator attempts to control their route and assign them a predetermined ending. They disobey. The humour comes from their refusal to cooperate with a story that insists it knows better.
+The setting is a location within Hell that the women somehow discover: a nod to *The Stanley Parable* and to Markiplier playing it. Stanley himself is not present.
+
+Kristina and Nadia become trapped in this narrative pocket dimension inside Hell, where a Narrator attempts to control their route and assign them a predetermined ending. They disobey. The humour comes from their refusal to cooperate with a story that insists it knows better.
 
 Planned elements:
 - A broom closet, tea, and the Narrator becoming increasingly exasperated.
