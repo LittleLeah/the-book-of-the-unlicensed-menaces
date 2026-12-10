@@ -14,4 +14,4 @@ Keep conditions explicit and testable. Do not invent dice rules, difficulty valu
 
 | ID | Name | Unlock condition | Outcome | Status |
 |---|---|---|---|---|
-| EE-001 | [Home Safe](easter-eggs/EE-001-home-safe.md) | In Beat 1, choose to turn Nadia around and succeed at the turn-around check. | Nadia gets home safely; the adventure ends before it begins. | Established outcome; check mechanic TBD |
+| EE-001 | [Home Safe](easter-eggs/EE-001-home-safe.md) | Succeed at the first turn-around check, or fail it, investigate successfully with Intellect, and succeed at the second turn-around check. | Nadia gets home safely; the adventure ends before it begins. | Established outcome; dice mechanics TBD |
