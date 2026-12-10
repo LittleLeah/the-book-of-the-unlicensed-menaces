@@ -5,7 +5,7 @@ canon: false
 
 # The Road Diversion
 
-*Story text for [Beat 1](beat-01-road-diversion.md). Each heading is one screen. Dice rules are not decided yet, so rolls only show success and failure.*
+*Story text for [Beat 1](beat-01-road-diversion.md). Each heading is one screen. Dice rules are in [Dice Rolls](../../../game/mechanics/dice-rolls.md).*
 
 ---
 
