@@ -22,6 +22,8 @@ The library has a printer that had never printed anything, until it printed Hell
 Bobby does not work for Hell or for Crowley.
 
 ## Connections
+Bobby has a cabin in the mortal world. A door there that looks like a broom cupboard opens into the library.
+
 A door at the back of the library opens onto a corridor in the Academy's restricted archives. The connection is peculiar, poorly documented, and disputed by the people who might be responsible for it.
 
 ## Constraints

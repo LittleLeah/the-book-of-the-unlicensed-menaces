@@ -20,6 +20,11 @@ Bobby's Library is a comfortable, rustic space with a fireplace, coffee, old boo
 
 A door at the back of the library connects to a corridor in the Academy's restricted archives. The connection is peculiar and poorly documented; Bobby denies responsibility for it.
 
+## Kristina and Nadia
+Bobby was in their lives before any of this, but he is not family. He and Crowley end up calling the two of them the **Mayhem Magnets**.
+
+He calls people "idjit".
+
 ## Character constraints
 - Bobby is not the Academy's teacher.
 - He should not solve every mystery or explain the entire cosmology at once.
