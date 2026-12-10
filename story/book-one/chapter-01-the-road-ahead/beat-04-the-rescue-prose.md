@@ -323,7 +323,7 @@ You catch him an inch above the keys. You are now holding a damp, purring pensio
 
 Crowley will never know how close that was.
 
-*To be continued.*
+→ [Meanwhile, downstairs...](beat-05-the-server-room-prose.md#a-quiet-shift)
 
 ---
 
@@ -343,4 +343,4 @@ Bobby has never been happier.
 > **THE KEYBOARD INCIDENT**  
 > Root cause: Cat.
 
-*To be continued.*
+→ [Meanwhile, downstairs...](beat-05-the-server-room-prose.md#alarms-everywhere)

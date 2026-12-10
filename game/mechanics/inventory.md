@@ -11,7 +11,10 @@ Nadia and Kristina each have their own inventory. Items do not move between them
 
 | Item | Gained | Lost |
 |---|---|---|
-| Cookie | Beat 2, ringing the doorbell | Eating it, or offering it at the front desk |
+| Cookie | Beat 2, ringing the doorbell | Eating it, offering it at the front desk, or trading it to the sysadmins |
+| Wifi password | Beat 3, asking at the desk; or Beat 5, trading the cookie | — |
+| Charged phone | Beat 5, trading the cookie when she already has the password | — |
+| The spare of whatever Kristina brought | Beat 5, the reunion | — |
 | Visitor's lanyard | Beat 3, offering the cookie | — |
 
 ## Kristina
