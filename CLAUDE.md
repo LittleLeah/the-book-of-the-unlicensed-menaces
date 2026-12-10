@@ -25,15 +25,14 @@ Do not assume a conversation summary overrides the repository. If a conversation
 
 - INCs are important records of significant chaotic events in the story, not disposable flavour text or optional jokes.
 - Each substantial incident must have its own directory under `journal/incident-reports/`, containing its report and any related supporting artefacts.
-- Start every new report from `journal/incident-reports/INC-TEMPLATE.md`. Keep the template's section order and headings consistent; use "Unknown", "Not applicable", or "To be established" rather than silently omitting a section when information is missing.
+- Start every new report from `journal/incident-reports/INC-TEMPLATE.md`. INCs use a compact, metadata-first Hunters' Journal format: journal heading, incident number and title, classification line, concise labelled fields, Bobby's handwritten notes, and later annotations. Keep this pattern consistent; do not expand reports into long multi-section narratives.
 - Keep the incident register in `journal/incident-reports/README.md` up to date with links to each report. The register should also link to the template.
-- An INC should preserve what happened, where and why it happened (when known), who was involved, consequences or damage, response and resolution, evidence, witness notes, and outstanding questions.
-- Record unresolved causes, uncertain details, and open continuity questions explicitly. Clearly distinguish confirmed facts from working theories. Do not invent answers or turn working theories into established canon.
-- Keep chronology clear. Where events happen in parallel, identify the parallel threads rather than forcing them into a misleading sequence.
-- Preserve the original report when adding later information. Add dated and attributed annotations or addenda instead of silently rewriting history.
+- Keep entries quick to scan. Use short factual fields and concise notes; include only relevant operational status fields for the incident, but preserve the template's overall visual pattern.
+- Record unknown causes and unresolved details explicitly. Clearly distinguish confirmed facts from possibilities; do not invent answers or turn working theories into established canon.
+- Bobby's handwritten notes are a defining part of the archive. Preserve his first-person voice, dry humour, observations, and uncertainty.
+- Later annotations should be clearly separated from Bobby's original notes, with handwriting or author attribution where known. Preserve the original entry when adding later information.
 - INCs are part of the journal's in-universe historical record and should be considered when writing later chapters, tracking continuity, consequences, recurring chaos, and character accountability.
 - When a later event refers to an earlier incident, consult its report rather than relying on memory or a loose summary.
-
 ## Core creative constraints
 
 - Kristina is the protagonist. Nadia is her companion and co-conspirator, not the main character.
