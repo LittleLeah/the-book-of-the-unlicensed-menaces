@@ -10,18 +10,22 @@ canon: false
 
 ## Scene setup
 
-Nadia encounters a road diversion and considers turning around. The player makes decisions on Nadia's behalf at this point because the narrative is focused on her immediate actions. Kristina remains the protagonist; this temporary decision perspective does not change that.
+Nadia has just turned 40 and is driving home from Kristina's 40th birthday celebration. Ordinary roadworks have closed her usual route, and she is sent along an unmapped diversion.
 
-The exact scene prose, road layout, and reason for the diversion remain in development. Do not explain the larger interdimensional or dragon-road mystery here.
+Her Google Maps device ends up on the passenger-side floor. When Nadia reaches over to retrieve it, she veers onto an unfamiliar road. She does not know what the road is or where it leads. The warning signs become progressively stranger and more alarming, culminating in flaming signs telling her to turn around.
+
+The road is narrow, with no safe place to turn around where she first realises she should leave. The road is later connected to the ancient dragon-road network, but neither Nadia nor the reader should be given that explanation here. At this stage it is simply an increasingly unsettling, unidentified road.
+
+The player makes decisions on Nadia's behalf during this beat because the narrative is focused on her immediate actions. Kristina remains the protagonist; this temporary decision perspective does not change that.
 
 ## Decision flow
 
 ### Initial choice: Turn around
 
-The player chooses whether Nadia attempts to turn the car around.
+The player chooses whether Nadia attempts to turn the car around despite the narrow road.
 
-- **Success:** Nadia turns around, returns to the original road, and drives home safely. Unlock the **HOME SAFE** achievement and end the story on this secret route. See [EE-001 — Home Safe](../../../secrets/easter-eggs/EE-001-home-safe.md).
-- **Failure:** Nadia cannot complete the manoeuvre. The player chooses what she does next.
+- **Success:** Nadia manages to turn around, returns to the original road, and drives home safely. Unlock the **HOME SAFE** achievement and end the story on this secret route. See [EE-001 — Home Safe](../../../secrets/easter-eggs/EE-001-home-safe.md).
+- **Failure:** The road is too narrow or the manoeuvre otherwise cannot be completed safely. Nadia remains on the diversion. The player chooses what she does next.
 
 The exact dice system, target number, modifiers, and probability are not yet defined.
 
@@ -48,11 +52,11 @@ This attempt is available only after a successful Intellect check.
 
 ## Main route
 
-Any route that does not unlock HOME SAFE continues towards Nadia's arrival in Hell. Details of the arrival and subsequent beats are documented separately.
+Any route that does not unlock HOME SAFE continues towards Nadia's arrival in Hell. The official arrival incident is archived as [INC-001 — The Unregistered Arrival](../../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md). Consult that record for its established details; do not assume the precise arrival mechanism is understood.
 
 ## Open design questions
 
 - When and how does calling Kristina fit into this opening? It has been raised as a possible player choice but is not yet resolved in this branch structure.
-- What physical feature makes the first turning manoeuvre fail?
+- What exact sequence and wording do the increasingly strange warning signs use?
 - What does Nadia notice during a successful investigation, beyond the creepy atmosphere and the alternative turning point?
 - What is the final dice system and how are Intellect and turn-around checks resolved?
