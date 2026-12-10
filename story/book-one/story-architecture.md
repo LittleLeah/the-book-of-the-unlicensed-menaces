@@ -166,7 +166,7 @@ The physical journal may have an odd, unreliable or mildly magical quality: a pa
 - Full branch maps and scene-level choices for Chapters 2–6.
 - How the Academy is introduced and the teacher's identity and character.
 - Exact limits and rules for Pancake's realm navigation.
-- What Chomper is, beyond its established packet-eating behaviour, and what it can or cannot consume.
+- How and when Chomper's established divine nature is revealed (nobody knows it is a deity at the start), and what it can or cannot consume.
 - The exact history and cause of the Dragon Realm's fracture.
 - How much of the dragon-road mystery should be revealed in Book One.
 - The journal's precise magical/unreliable behaviour.
