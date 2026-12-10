@@ -6,8 +6,8 @@ This repository is the source of truth for **The Book of the Unlicensed Menaces*
 
 1. Read `CANON.md` first. It contains the authoritative high-level canon and its approval rule.
 2. Read `world/cosmology.md` when working on realms, nano-realms, Interdimensional Space, cross-reality connections, or the dragon-road mystery. Read the relevant files under `world/` before writing or changing anything involving a character, realm, creature, place, organisation, or piece of lore.
-3. For story work, read `story/book-one/outline.md` and the relevant chapter files.
-4. For interactive mechanics, read the relevant files under `game/`.
+3. For Book One story work, read `story/book-one/outline.md`, `story/book-one/story-architecture.md`, and the relevant chapter/beat files. The architecture document records current direction and guardrails; its open questions and proposals are not settled canon.
+4. For interactive mechanics, read `game/README.md`, `game/player-agency-and-chaos.md`, and any relevant detailed files under `game/`.
 5. For secrets, hidden outcomes, achievements, and Easter eggs, read `secrets/README.md` and the relevant entry under `secrets/easter-eggs/`.
 6. For journal pages and artefacts, read the relevant files under `journal/`.
 
@@ -60,4 +60,4 @@ Do not assume a conversation summary overrides the repository. If a conversation
 
 Use the English name **Pancake** consistently. The character's original rescue/background details are recorded in `world/creatures/pancake.md`.
 
-Keep realms distinct from locations and biomes. In particular, The Quietus is a realm; the Blood Ocean is a biome within it; *Iron Lung* is the game setting associated with that realm.
+Keep realms distinct from locations and biomes. In particular, The Quietus is a realm; the Blood Ocean is a biome within it; `Iron Lung` is the game setting associated with that realm.
