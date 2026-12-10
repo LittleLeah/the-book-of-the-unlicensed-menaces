@@ -1,22 +1,34 @@
 ---
-status: developing
-canon: false
+status: established
+canon: true
 ---
 
 # Nadia
 
 ## Overview
+Nadia is one of the two Twisted Sisters and Kristina's close friend. She is an ordinary mortal woman when she arrives in Hell, having followed a road diversion into it. She has no pre-existing magical powers, hidden lineage, prophecy, or assigned destiny.
 
-## Appearance
+She works for an internet service provider (ISP). She is curious about Hell's infrastructure and asks questions, but she is not a network engineer or an expert in diagnosing backbone, routing, or BGP problems.
 
 ## Personality
+Nadia is curious, funny, impulsive, empathetic, and prone to getting lost. She can be mischievous and chaotic, but she is also caring and capable of building genuine relationships. Her curiosity often gets her into trouble; it also helps her notice people and details others overlook.
 
 ## Background and skills
+Nadia studied Datamatiker. Her professional background is with an ISP, not as Hell's infrastructure architect. Her technical familiarity should not be inflated into specialist competence she does not have.
 
 ## Relationships
+- **Kristina:** Her closest friend and fellow Twisted Sister. Their friendship is the emotional heart of the story.
+- **Crowley:** Their relationship develops slowly from obligation and repeated encounters into familiarity, trust, attachment, and eventually love. Crowley calls her “darling”; she sometimes calls him “Growley” when his jaw tightens.
+- **Pancake:** Nadia rescued Pancake as a little kitten from a freezing stable, tucking the kitten under her jacket. Pancake is Nadia's cat.
 
-## Character arc
+## Long-term character direction
+Nadia may eventually become Queen of Hell. This is a gradual, earned outcome rooted in finding a home, building relationships, and becoming part of Hell—not conquest, inheritance, or prophecy.
 
-## Important events
+Her relationship with Crowley is a slow burn. Crowley is not a romance option at the beginning of the story; trust and attachment must develop over time.
 
-## Canon constraints
+## Agency and narrative constraints
+- Nadia has independent agency and can have her own adventures while Kristina follows another route.
+- Neither sister is permanently the sensible one or the chaotic one; both can encourage, resist, or escalate mischief.
+- Do not make Nadia a technical expert simply because she works for an ISP.
+- Do not give her pre-existing magical powers, secret ancestry, or a predetermined destiny.
+- Do not rush her relationship with Crowley or make him instantly romantically available.
