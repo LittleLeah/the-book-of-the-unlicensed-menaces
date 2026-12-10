@@ -69,7 +69,7 @@ The chapter may end with a door briefly opening onto somewhere else — and some
 
 ### 3. The Winchester Incident
 
-**Must happen:** Dean flirts with Kristina, as obviously as a man can. She rolls [Reading People](../../world/characters/kristina.md#stats), fails to notice, and asks if he has something in his eye.
+**Must happen:** Dean flirts with Kristina, as obviously as a man can. She rolls [Reading People](../../world/characters/kristina.md#stats), fails to notice, and asks if he has something in his eye. On a natural 1, she offers him eye drops.
 
 Castiel brings Sam and Dean into Hell by dropping them from the sky into the palace courtyard, without permission. He believes he is being helpful. He also brings the Goblin Pack into Hell without asking. Cas is an instigator, not a reliable logistics service.
 
