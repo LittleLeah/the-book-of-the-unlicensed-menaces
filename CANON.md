@@ -74,6 +74,22 @@ Nano-realms may connect to other realms or nano-realms through Interdimensional 
 
 ## Game Principles
 
+### Player Agency and Decision-Making
+
+- Kristina is always the protagonist of the story.
+- The player primarily makes decisions as Kristina.
+- When it fits the narrative, the player may temporarily make decisions on behalf of another character, such as Nadia. This does not change who the protagonist is.
+- Decisions made on another character's behalf should feel narratively motivated, not like arbitrary character switching.
+- Characters retain their own personalities, knowledge, motivations and agency. The player makes decisions for them only within the scope established by the narrative.
+
+### Character Stats and Rolls
+
+- Character stats and dice rolls are core game mechanics.
+- Rolls determine the outcome of uncertain actions and can reveal information, create complications or unlock opportunities.
+- A failed roll should not automatically mean that the story stops. Where appropriate, failure should create a different choice, consequence or route.
+- Successful rolls may reveal information or opportunities that would otherwise remain hidden.
+- The relevant stat, difficulty, modifiers and dice system should be defined by the game mechanics, not improvised inconsistently from scene to scene.
+
 ### Chaos
 
 ### HellNet
