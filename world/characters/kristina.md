@@ -11,7 +11,16 @@ Kristina is one of the two Twisted Sisters and the protagonist of *The Book of t
 Her story is about the possibilities she creates through her own choices, relationships, persistence, and ability to bring people together.
 
 ## Personality
-Kristina is funny, capable, creative, socially perceptive, and very much a willing participant in the sisters' mischief. She is not simply the sensible one standing beside Nadia's chaos. She has her own curiosity, impulses, opinions, and appetite for adventure.
+Kristina is funny, capable, creative, brilliant with people as a group, and very much a willing participant in the sisters' mischief. She is not simply the sensible one standing beside Nadia's chaos. She has her own curiosity, impulses, opinions, and appetite for adventure.
+
+She is awesome with groups, but hopeless at reading one person: she cannot spot someone flirting to save her life.
+
+## Stats
+Used for [dice rolls](../../game/mechanics/dice-rolls.md). These are permanent.
+
+| Stat | Modifier |
+|---|---|
+| Reading People | -3 |
 
 ## Background and skills
 Kristina studied service economics (serviceøkonom). She is skilled in social media, communication, and related SoMe work. These are genuine capabilities that can matter in community-building, public relations, communication, experience design, hospitality, and helping rebuild services and relationships.

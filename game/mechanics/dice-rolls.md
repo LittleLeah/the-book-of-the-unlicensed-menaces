@@ -16,7 +16,7 @@ A failed roll leads somewhere else; it does not stop the story.
 
 ## Stats
 
-Permanent stats live on each character's sheet. See [Nadia](../../world/characters/nadia.md#stats).
+Permanent stats live on each character's sheet. See [Nadia](../../world/characters/nadia.md#stats) and [Kristina](../../world/characters/kristina.md#stats).
 
 ## Rolls so far
 
@@ -30,5 +30,5 @@ A player who takes every chance to get home reaches **HOME SAFE** a little under
 
 ## Open questions
 
-- What are Kristina's stats?
+- What other stats does Kristina have?
 - Do items, Comfort or Chaos ever change a roll?
