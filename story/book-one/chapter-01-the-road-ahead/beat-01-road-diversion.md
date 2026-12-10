@@ -93,6 +93,8 @@ After Nadia passes the last sign, the car moves into a dense fog. The band of fo
 
 On the other side is a seemingly ordinary farmhouse. Nadia is now in Hell, and her phone has no service.
 
+Google Maps is the exception, sort of. The phone is no longer connected to the mortal mobile network, but Google being Google, it has peering with HellNet. Google Maps gets extremely confused, and announces: "You have arrived."
+
 ### Arrival
 
 The official arrival incident is archived as [INC-001 — The Unregistered Arrival](../../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md). Consult that record for its established details; do not assume the precise arrival mechanism is understood.
