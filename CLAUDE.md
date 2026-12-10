@@ -23,16 +23,19 @@ Do not assume a conversation summary overrides the repository. If a conversation
 
 ## Incident reports (INCs)
 
-- INCs are important records of significant chaotic events in the story, not disposable flavour text or optional jokes.
-- Each substantial incident must have its own directory under `journal/incident-reports/`, containing its report and any related supporting artefacts.
-- Start every new report from `journal/incident-reports/INC-TEMPLATE.md`. INCs use a compact, metadata-first Hunters' Journal format: journal heading, incident number and title, classification line, concise labelled fields, Bobby's handwritten notes, and later annotations. Keep this pattern consistent; do not expand reports into long multi-section narratives.
-- Keep the incident register in `journal/incident-reports/README.md` up to date with links to each report. The register should also link to the template.
+- INCs are Hell's official incident notification/report system: they are created and numbered centrally by Hell, not by Bobby.
+- INC numbers are global Hell-system identifiers, not a sequence within Bobby's journal. There may be thousands of unrelated INCs between the incidents relevant to the protagonists. Never renumber, close gaps, or imply that the journal contains every incident.
+- Bobby's Hunters' Journal is his curated archive of copies of selected official Hell INCs: the incidents relevant to his investigations, the protagonists, or the wider story. Its entries are therefore selective and non-consecutive.
+- Each substantial story incident that belongs in this archive must have its own directory under `journal/incident-reports/`, containing the copied official record and any related supporting artefacts.
+- Start every new archived copy from `journal/incident-reports/INC-TEMPLATE.md`. Preserve the compact, metadata-first format: journal/archive heading, Hell's original INC number and title, classification line, concise labelled fields, and clearly separated annotations. Do not expand reports into long multi-section narratives.
+- The formal incident record and Bobby's personal notes are distinct. The labelled fields and classification are part of Hell's official record; Bobby's handwritten notes are his annotations attached to the copy, not the official report itself. Later annotations by other people must also be clearly separated and attributed where known.
+- Keep the incident register in `journal/incident-reports/README.md` up to date with links to the selected reports in Bobby's archive. The register should also link to the template; it is not Hell's master incident register.
 - Keep entries quick to scan. Use short factual fields and concise notes; include only relevant operational status fields for the incident, but preserve the template's overall visual pattern.
 - Record unknown causes and unresolved details explicitly. Clearly distinguish confirmed facts from possibilities; do not invent answers or turn working theories into established canon.
-- Bobby's handwritten notes are a defining part of the archive. Preserve his first-person voice, dry humour, observations, and uncertainty.
-- Later annotations should be clearly separated from Bobby's original notes, with handwriting or author attribution where known. Preserve the original entry when adding later information.
-- INCs are part of the journal's in-universe historical record and should be considered when writing later chapters, tracking continuity, consequences, recurring chaos, and character accountability.
-- When a later event refers to an earlier incident, consult its report rather than relying on memory or a loose summary.
+- Preserve Bobby's first-person voice, dry humour, observations, and uncertainty in his annotations.
+- Preserve the original official record when adding later information; never rewrite Bobby's annotations as if they were part of Hell's formal report.
+- Archived INCs are part of the journal's in-universe historical record and should be considered when writing later chapters, tracking continuity, consequences, recurring chaos, and character accountability.
+- When a later event refers to an earlier incident, consult its archived copy rather than relying on memory or a loose summary.
 ## Core creative constraints
 
 - Kristina is the protagonist. Nadia is her companion and co-conspirator, not the main character.
