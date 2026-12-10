@@ -32,8 +32,6 @@ Working sequence (wording can still change):
 
 The first choice comes about halfway down the road, when it dawns on even the most stubborn that maybe she should turn around, and that arguing with the signs is not helping her find a better place to do it. The road is narrow, with no safe place to turn.
 
-The final sign comes only if she carries on: a big burning sign reading **NADIA TURN AROUND**. Hell's infrastructure has identified her.
-
 The player makes decisions on Nadia's behalf during this beat because the narrative is focused on her immediate actions. Kristina remains the protagonist; this temporary decision perspective does not change that.
 
 ## Decision flow
@@ -70,7 +68,9 @@ This attempt is available only after a successful Intellect check.
 
 ## Main route
 
-Any route that does not unlock HOME SAFE passes the burning **NADIA TURN AROUND** sign and continues towards Nadia's arrival in Hell. The official arrival incident is archived as [INC-001 — The Unregistered Arrival](../../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md). Consult that record for its established details; do not assume the precise arrival mechanism is understood.
+Only after every chance to turn around has passed does the final sign appear: a big burning sign reading **NADIA TURN AROUND**. Hell's infrastructure has identified her. This is the first unmistakable sign that something impossible is happening, so a player who gets Nadia home safely never sees it and never learns that Hell is real. That is the whole point of the Easter egg.
+
+From there, Nadia continues towards her arrival in Hell. The official arrival incident is archived as [INC-001 — The Unregistered Arrival](../../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md). Consult that record for its established details; do not assume the precise arrival mechanism is understood.
 
 ## Open design questions
 
