@@ -32,13 +32,28 @@ Working sequence (wording can still change):
 
 The first choice comes about halfway down the road, when it dawns on even the most stubborn that maybe she should turn around, and that arguing with the signs is not helping her find a better place to do it. The road is narrow, with no safe place to turn.
 
-The player makes decisions on Nadia's behalf during this beat because the narrative is focused on her immediate actions. Kristina remains the protagonist; this temporary decision perspective does not change that.
+The player makes decisions on Nadia's behalf during this beat because the narrative is focused on her immediate actions. If Nadia calls Kristina, the player makes Kristina's decision on the other end of the phone. Kristina remains the protagonist; the temporary decision perspective does not change that.
 
 ## Decision flow
 
-### Initial choice: Turn around
+### First choice
 
-About halfway down the road, the player chooses whether Nadia attempts to turn the car around despite how narrow it is.
+About halfway down the road, the player chooses what Nadia does:
+
+1. **Continue along the road.** Nadia keeps driving towards the main arrival sequence.
+2. **Try to turn around.** Nadia attempts it despite how narrow the road is. This triggers a turn-around check.
+3. **Call Kristina.** Kristina decides what Nadia should do.
+
+### Call Kristina: enable or play it safe
+
+The player decides as Kristina: does she enable the adventure or play it safe?
+
+- **Enable the adventure:** Kristina joins in on the idea of continuing. Their logic: "The road has to stop somewhere, and maybe I can turn there." Nadia keeps driving.
+- **Play it safe:** Kristina tells Nadia to turn around. Nadia still has to pass the turn-around check.
+
+### Turn-around check
+
+This applies whether the player chose to turn around directly or Kristina told Nadia to.
 
 - **Success:** Nadia manages to turn around, returns to the original road, and drives home safely. Unlock the **HOME SAFE** achievement and end the story on this secret route. See [EE-001 — Home Safe](../../../secrets/easter-eggs/EE-001-home-safe.md).
 - **Failure:** The road is too narrow or the manoeuvre otherwise cannot be completed safely. Nadia remains on the diversion. The player chooses what she does next.
@@ -70,11 +85,25 @@ This attempt is available only after a successful Intellect check.
 
 Only after every chance to turn around has passed does the final sign appear: a big burning sign reading **NADIA TURN AROUND**. Hell's infrastructure has identified her. This is the first unmistakable sign that something impossible is happening, so a player who gets Nadia home safely never sees it and never learns that Hell is real. That is the whole point of the Easter egg.
 
-From there, Nadia continues towards her arrival in Hell. The official arrival incident is archived as [INC-001 — The Unregistered Arrival](../../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md). Consult that record for its established details; do not assume the precise arrival mechanism is understood.
+### Hell's boundary
+
+After Nadia passes the last sign, the car moves into a dense fog. The band of fog is not wide, but it is so dense that it feels as if she has to push the car through it. This is Hell's boundary.
+
+### The farmhouse
+
+On the other side is a seemingly ordinary farmhouse. Nadia is now in Hell, and her phone has no service.
+
+Google Maps is the exception, sort of. The phone is no longer connected to the mortal mobile network, but Google being Google, it has peering with HellNet. Google Maps gets extremely confused, and announces: "You have arrived."
+
+### Arrival
+
+The official arrival incident is archived as [INC-001 — The Unregistered Arrival](../../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md). Consult that record for its established details; do not assume the precise arrival mechanism is understood.
 
 ## Open design questions
 
-- When and how does calling Kristina fit into this opening? It has been raised as a possible player choice but is not yet resolved in this branch structure.
+- If Nadia keeps driving (by choice or with Kristina's encouragement), does she get any later chance to turn around?
+- If Nadia called, how does that affect the scene where Bobby comes to get Kristina?
+- How does the farmhouse relate to Infernal Reception and Processing in INC-001?
 - Is the working sequence and wording of the warning signs final?
 - What does Nadia notice during a successful investigation, beyond the creepy atmosphere and the alternative turning point?
 - What is the final dice system and how are Intellect and turn-around checks resolved?
