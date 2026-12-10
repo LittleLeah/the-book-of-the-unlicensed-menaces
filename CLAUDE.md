@@ -5,7 +5,7 @@ This repository is the source of truth for **The Book of the Unlicensed Menaces*
 ## Context-loading order
 
 1. Read `CANON.md` first. It contains the authoritative high-level canon and its approval rule.
-2. Read the relevant files under `world/` before writing or changing anything involving a character, realm, creature, place, organisation, or piece of lore.
+2. Read `world/cosmology.md` when working on realms, nano-realms, Interdimensional Space, cross-reality connections, or the dragon-road mystery. Read the relevant files under `world/` before writing or changing anything involving a character, realm, creature, place, organisation, or piece of lore.
 3. For story work, read `story/book-one/outline.md` and the relevant chapter files.
 4. For interactive mechanics, read the relevant files under `game/mechanics/`.
 5. For journal pages and artefacts, read the relevant files under `journal/`.
