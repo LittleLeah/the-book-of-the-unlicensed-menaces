@@ -14,12 +14,9 @@ The player rolls one twenty-sided die (d20) and adds the character's stat. If th
 
 A failed roll leads somewhere else; it does not stop the story.
 
-## Nadia's stats
+## Stats
 
-| Stat | Modifier |
-|---|---|
-| Sense of Direction | -3 |
-| Intellect | +2 |
+Permanent stats live on each character's sheet. See [Nadia](../../world/characters/nadia.md#stats).
 
 ## Rolls so far
 
