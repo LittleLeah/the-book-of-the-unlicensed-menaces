@@ -6,7 +6,9 @@ canon: true
 # Academy of Unfinished Discoveries
 
 ## Overview
-The Academy of Unfinished Discoveries is a safe, warm community for young people whose lives are connected to supernatural, unusual, or interdimensional circumstances. It is a place to belong, explore, learn, and grow—not a punishment facility.
+The Academy of Unfinished Discoveries is its own nano realm, existing in a kind of in-between.
+
+It is a safe, warm community for young people whose lives are connected to supernatural, unusual, or interdimensional circumstances: a place to belong, explore, learn, and grow—not a punishment facility.
 
 ## Learning philosophy
 The Academy is not a conventional school built around standard lessons and homework. Learning is driven by curiosity and an **Unfinished Discoveries** board, reading, exploration, creative projects, problem-solving, writing quests, designing creatures and places, and collaborative adventures.

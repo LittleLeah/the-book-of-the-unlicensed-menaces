@@ -6,7 +6,7 @@ canon: true
 # Bobby's Library
 
 ## Overview
-Bobby's Library is its own unusual realm: a warm, cluttered refuge between places and a repository for books, records, maps, hunter journals, and strange histories.
+Bobby's Library is its own nano realm, existing in a kind of in-between: a warm, cluttered refuge between places and a repository for books, records, maps, hunter journals, and strange histories.
 
 ## Atmosphere
 The library feels lived-in and comfortable: fireplace, coffee, old books, maps, well-used chairs, and cats. It is a place to sit, recover, read, and feel at home—not simply an archive to visit when the plot needs an answer.
