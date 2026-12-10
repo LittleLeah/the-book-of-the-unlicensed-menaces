@@ -89,21 +89,12 @@ Only after every chance to turn around has passed does the final sign appear: a 
 
 After Nadia passes the last sign, the car moves into a dense fog. The band of fog is not wide, but it is so dense that it feels as if she has to push the car through it. This is Hell's boundary.
 
-### The farmhouse
-
-On the other side is a seemingly ordinary farmhouse. Nadia is now in Hell, and her phone has no service.
-
-Google Maps is the exception, sort of. The phone is no longer connected to the mortal mobile network, but Google being Google, it has peering with HellNet. Google Maps gets extremely confused, and announces: "You have arrived."
-
-### Arrival
-
-The official arrival incident is archived as [INC-001 — The Unregistered Arrival](../../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md). Consult that record for its established details; do not assume the precise arrival mechanism is understood.
+The story continues in [Beat 2 — Arrival in Hell](beat-02-arrival-in-hell.md).
 
 ## Open design questions
 
 - If Nadia keeps driving (by choice or with Kristina's encouragement), does she get any later chance to turn around?
 - If Nadia called, how does that affect the scene where Bobby comes to get Kristina?
-- How does the farmhouse relate to Infernal Reception and Processing in INC-001?
 - Is the working sequence and wording of the warning signs final?
 - What does Nadia notice during a successful investigation, beyond the creepy atmosphere and the alternative turning point?
 - What is the final dice system and how are Intellect and turn-around checks resolved?
