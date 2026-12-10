@@ -19,7 +19,11 @@ Kristina is the protagonist throughout. The player normally chooses Kristina's a
 
 ### 1. The Road Ahead
 
-Nadia encounters a road diversion and follows a chain of choices that may, if she is both observant and lucky, let her turn around and go home. The **HOME SAFE** route is a genuine secret ending: Nadia never arrives in Hell, Bobby is not involved, Kristina is never summoned, and the main adventure does not begin.
+Nadia has just turned 40 and is driving home from Kristina's 40th birthday celebration. Roadworks close her normal route, sending her onto an unmapped diversion. Her Google Maps device ends up on the passenger-side floor; reaching for it causes her to veer onto an unfamiliar road. Warning signs become progressively stranger, culminating in flaming signs telling her to turn around. The road is too narrow to turn around safely at the first point where she realises she should leave.
+
+The unfamiliar road is later connected to the ancient dragon-road network, but neither Nadia nor the reader should be told that at this stage. It should initially feel like an ordinary wrong turn that becomes increasingly impossible to explain.
+
+The **HOME SAFE** route is a genuine secret ending: Nadia turns around successfully and gets home. She never arrives in Hell, Bobby is not involved, Kristina is never summoned, and the main adventure does not begin. See [Beat 1 — The Road Diversion](chapter-01-the-road-ahead/beat-01-road-diversion.md) for the exact decision flow and [EE-001 — Home Safe](../../secrets/easter-eggs/EE-001-home-safe.md) for its unlock conditions.
 
 On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival and contacts Kristina because Nadia needs her specifically. The intended exchange is:
 
@@ -44,13 +48,11 @@ Crowley asks Bobby whether they're always like this. Bobby: "You have no idea." 
 
 Keep the opening focused on Kristina, Nadia, Bobby and Crowley. Do not introduce the entire ensemble at once.
 
-Beat 1's exact branch logic is in [Beat 1 — The Road Diversion](chapter-01-the-road-ahead/beat-01-road-diversion.md).
-
 ### 2. Narrative Compliance
 
 **Working title:** *The Stanley Parable: Infernal Edition*.
 
-The setting is a location within Hell that the women somehow discover: a nod to *The Stanley Parable* and to Markiplier playing it. Stanley himself is not present.
+This is a location within Hell that Kristina and Nadia somehow discover, inspired by *The Stanley Parable* and Markiplier's playthrough of it. Stanley himself is not present. The chapter is a nod to the game and its narrative-control humour, not a crossover in which Stanley becomes a character.
 
 Kristina and Nadia become trapped in this narrative pocket dimension inside Hell, where a Narrator attempts to control their route and assign them a predetermined ending. They disobey. The humour comes from their refusal to cooperate with a story that insists it knows better.
 
@@ -163,7 +165,7 @@ The physical journal may have an odd, unreliable or mildly magical quality: a pa
 
 ## Open questions and unresolved implementation
 
-- Exact prose, geography and physical mechanics of Nadia's road diversion.
+- Exact prose and the precise sequence/wording of the road-warning signs.
 - Whether and when Nadia calls Kristina during the opening.
 - Full branch maps and scene-level choices for Chapters 2–6.
 - How the Academy is introduced and the teacher's identity and character.
