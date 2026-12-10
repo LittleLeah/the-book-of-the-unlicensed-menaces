@@ -72,7 +72,7 @@ A failed roll should not automatically halt the story. Where appropriate, failur
 
 The opening road-diversion beat uses an initial turn-around check, an Intellect check when Nadia investigates after the first failure, and a conditional second turn-around check after a successful investigation.
 
-The full stat list, dice system, target numbers, modifiers, probabilities and failure bands are not yet defined. Do not invent these values or retroactively imply they have been agreed.
+Rolls use a d20; the rules and numbers agreed so far are in [Dice Rolls](mechanics/dice-rolls.md). The full stat list, other modifiers and failure bands are not yet defined. Do not invent these values or retroactively imply they have been agreed.
 
 ## Design principles
 

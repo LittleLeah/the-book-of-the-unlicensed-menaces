@@ -58,7 +58,7 @@ This applies whether the player chose to turn around directly or Kristina told N
 - **Success:** Nadia manages to turn around, returns to the original road, and drives home safely. Unlock the **HOME SAFE** achievement and end the story on this secret route. See [EE-001 — Home Safe](../../../secrets/easter-eggs/EE-001-home-safe.md).
 - **Failure:** The road is too narrow or the manoeuvre otherwise cannot be completed safely. Nadia remains on the diversion. The player chooses what she does next.
 
-The exact dice system, target number, modifiers, and probability are not yet defined.
+Stats and target numbers for this beat are in [Dice Rolls](../../../game/mechanics/dice-rolls.md).
 
 ### After a failed first attempt
 
@@ -97,4 +97,3 @@ The story continues in [Beat 2 — Arrival in Hell](beat-02-arrival-in-hell.md).
 - If Nadia called, how does that affect the scene where Bobby comes to get Kristina?
 - Is the working sequence and wording of the warning signs final?
 - What does Nadia notice during a successful investigation, beyond the creepy atmosphere and the alternative turning point?
-- What is the final dice system and how are Intellect and turn-around checks resolved?

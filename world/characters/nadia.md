@@ -16,6 +16,14 @@ Nadia is curious, funny, impulsive, empathetic, and prone to getting lost. She c
 ## Background and skills
 Nadia studied Datamatiker. Her professional background is with an ISP, not as Hell's infrastructure architect. Her technical familiarity should not be inflated into specialist competence she does not have.
 
+## Stats
+Used for [dice rolls](../../game/mechanics/dice-rolls.md). These are permanent.
+
+| Stat | Modifier |
+|---|---|
+| Sense of Direction | -3 |
+| Intellect | +2 |
+
 ## Relationships
 - **Kristina:** Her closest friend and fellow Twisted Sister. Their friendship is the emotional heart of the story.
 - **Sofus:** Nadia's son. See `sofus.md` for his individual character details.

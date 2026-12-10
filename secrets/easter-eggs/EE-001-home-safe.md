@@ -19,7 +19,7 @@ There are three ways to unlock this ending:
 2. **Second chance:** Nadia's first turn-around check fails; the player chooses to get out and investigate; the Intellect check succeeds and reveals a possible alternative turning point; the player chooses to try again, and the second turn-around check succeeds.
 3. **Phone a friend:** The player chooses **Call Kristina**, decides as Kristina to play it safe, and Nadia's turn-around check succeeds.
 
-The exact dice system, target numbers, modifiers, and probabilities are **not yet defined**. Do not assume a particular die or difficulty. The required successful checks are the conditions until the game mechanics are agreed.
+Stats and target numbers are in [Dice Rolls](../../game/mechanics/dice-rolls.md).
 
 ## Outcome
 

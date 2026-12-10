@@ -28,6 +28,7 @@ He is arrogant, witty, exacting, theatrical, and highly capable. He enjoys being
 
 ## Character constraints
 - Crowley is not romanceable at the beginning of Nadia's story.
+- Crowley is never a romance option for Kristina.
 - Do not rush the slow burn or make his feelings an instant revelation.
 - His competence is genuine; Hell's infrastructure is not a constant joke or incompetent mess.
 - He can be exasperated by the sisters without treating their independence as something to extinguish.
