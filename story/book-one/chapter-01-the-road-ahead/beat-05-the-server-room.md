@@ -59,6 +59,10 @@ Every route ends with Kristina finding Nadia. The shouting is taken from [Story 
 
 If she met him in [Beat 3](beat-03-reception.md) by asking for the wifi password, she has -1 relationship with him, and he is snarky with her as soon as he recognises her. Otherwise this moment is skipped.
 
+## If Syslog sells a password during the outage
+
+If production is down and Syslog trades Nadia the wifi password for her cookie, Crowley is displeased with him: not a major blow-up, but dark and gloomy about it.
+
 ## Open design questions
 
 - Who is Polling substituting for, and why?
