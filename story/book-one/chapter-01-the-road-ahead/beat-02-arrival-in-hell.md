@@ -33,6 +33,13 @@ The player chooses on Nadia's behalf.
 | **Look through the window** | Nadia sees that the old lady's shadow has horns. The old lady is nice and offers her a cookie, but Nadia refuses it. | Nadia knows she is not human. No cookie. |
 | **Try the door** | Nadia lets herself in. | +2 Chaos. |
 
+### The doorbell: eat the cookie?
+
+If Nadia rang the doorbell and got the cookie, the player chooses whether she eats it.
+
+- **Eat it:** +1 Comfort, -1 Cookie.
+- **Save it:** she keeps the cookie.
+
 ## To the elevator
 
 The demon senses that she cannot just push Nadia back through the boundary. At a loss for what else to do, she sends Nadia to reception, which is reached by an elevator going down.
