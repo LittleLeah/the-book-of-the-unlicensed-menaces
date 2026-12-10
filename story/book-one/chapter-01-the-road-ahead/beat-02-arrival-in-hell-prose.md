@@ -195,4 +195,4 @@ It goes down for much longer than any farmhouse has basement.
 
 Then it slows.
 
-*To be continued.*
+→ [Step out](beat-03-reception-prose.md#the-queue)
