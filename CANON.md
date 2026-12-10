@@ -14,6 +14,14 @@ Everything in this file is officially true. If anything else disagrees with it, 
 
 ### Fundamental Premises
 
+#### The First Breach
+
+Before Nadia crossed the boundary, Hell was a perfectly functioning machine. Its systems, infrastructure, governance and services operated without incident. The boundary between Hell and the outside realities had never been breached.
+
+Nadia was the first breach, the first anomaly, and the first incident in Hell's history. Everything that followed began as a consequence of that crossing: a butterfly effect set in motion by one entirely unauthorised mortal arrival.
+
+Hell was not already falling apart when Nadia arrived. She was the beginning of it.
+
 ### Realms and Cosmology
 
 #### Interdimensional Space
