@@ -18,6 +18,7 @@ Nadia studied Datamatiker. Her professional background is with an ISP, not as He
 
 ## Relationships
 - **Kristina:** Her closest friend and fellow Twisted Sister. Their friendship is the emotional heart of the story.
+- **Sofus and Anna:** Nadia's children. Both are members of the Goblin Pack and are part of the children's adventures in Hell and beyond.
 - **Crowley:** Their relationship develops slowly from obligation and repeated encounters into familiarity, trust, attachment, and eventually love. Crowley calls her “darling”; she sometimes calls him “Growley” when his jaw tightens.
 - **Pancake:** Nadia rescued Pancake as a little kitten from a freezing stable, tucking the kitten under her jacket. Pancake is Nadia's cat.
 
@@ -32,3 +33,4 @@ Her relationship with Crowley is a slow burn. Crowley is not a romance option at
 - Do not make Nadia a technical expert simply because she works for an ISP.
 - Do not give her pre-existing magical powers, secret ancestry, or a predetermined destiny.
 - Do not rush her relationship with Crowley or make him instantly romantically available.
+- Sofus and Anna are her children; do not omit them from relevant family or character context.
