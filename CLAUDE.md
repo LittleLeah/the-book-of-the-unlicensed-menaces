@@ -21,6 +21,16 @@ Do not assume a conversation summary overrides the repository. If a conversation
 - If a detail is unknown, leave it unknown or label it as a proposal. Never fill gaps by inventing certainty.
 - Do not change `CANON.md` unless a human has reviewed the exact proposed text and explicitly approved it. A PR alone is not that approval.
 
+## Incident reports (INCs)
+
+- INCs are important records of significant chaotic events in the story, not disposable flavour text or optional jokes.
+- Each substantial incident should have its own directory under `journal/incident-reports/`, containing its report and any related supporting artefacts.
+- Keep the incident register in `journal/incident-reports/README.md` up to date with links to each report.
+- An INC should preserve what happened, where and why it happened (when known), who was involved, consequences or damage, and relevant witness notes or annotations.
+- Record unresolved causes, uncertain details, and open continuity questions explicitly. Do not invent answers or turn working theories into established canon.
+- INCs are part of the journal's in-universe historical record and should be considered when writing later chapters, tracking continuity, consequences, recurring chaos, and character accountability.
+- When a later event refers to an earlier incident, consult its report rather than relying on memory or a loose summary.
+
 ## Core creative constraints
 
 - Kristina is the protagonist. Nadia is her companion and co-conspirator, not the main character.
