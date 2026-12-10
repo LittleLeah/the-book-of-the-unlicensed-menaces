@@ -1,6 +1,8 @@
 **BOBBY'S HUNTERS' JOURNAL**
 
-INC [NUMBER]
+*Bobby's archive copy of Hell's official incident record.*
+
+INC [HELL-SYSTEM NUMBER]
 
 # **[INCIDENT TITLE]**
 
