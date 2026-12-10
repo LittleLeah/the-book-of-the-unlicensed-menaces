@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Book of the Unlicensed Menaces</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #15110f radial-gradient(circle at 50% 0, #33241d, #15110f 70%); color: #2b2019; font: 18px/1.6 Georgia, "Times New Roman", serif; padding: 16px; }
+  header { max-width: 34rem; margin: 4px auto 14px; text-align: center; color: #d9c4a0; font-variant: small-caps; letter-spacing: .08em; font-size: 15px; }
+  main { max-width: 34rem; margin: 0 auto; background: #ecdfc3; border-radius: 6px; padding: 26px 22px 28px; box-shadow: 0 0 0 1px #6b4a2f, inset 0 0 60px rgba(110,70,30,.35), 0 12px 40px rgba(0,0,0,.6); }
+  h1 { margin: 0 0 18px; font-size: 24px; font-weight: normal; font-variant: small-caps; text-align: center; border-bottom: 1px solid #8a6a48; padding-bottom: 10px; }
+  h1:focus { outline: none; }
+  p { margin: 0 0 1em; }
+  .sign { margin: 22px auto; width: fit-content; max-width: 100%; background: #f4f1e8; border: 3px solid #222; border-radius: 4px; padding: 8px 18px; font: bold 18px/1.3 Arial, sans-serif; letter-spacing: .06em; text-align: center; box-shadow: 0 3px 0 rgba(0,0,0,.35); }
+  .sign.burning { background: #1b0d08; color: #ffd27a; border-color: #ff7a1a; font-size: 22px; animation: burn 1.1s infinite alternate; }
+  @keyframes burn { from { box-shadow: 0 0 10px 2px #ff6a00, 0 -6px 22px #ff3000; } to { box-shadow: 0 0 22px 6px #ff8c1a, 0 -12px 34px #ff2000; } }
+  @media (prefers-reduced-motion: reduce) { .sign.burning { animation: none; box-shadow: 0 0 18px 4px #ff6a00; } }
+  blockquote { margin: 20px 0; padding: 10px 14px; border: 2px dashed #7a1f16; color: #7a1f16; text-align: center; }
+  .choices { margin-top: 26px; display: grid; gap: 10px; }
+  button { font: inherit; font-size: 17px; text-align: left; width: 100%; padding: 12px 14px; background: #3a271c; color: #f2e4c6; border: 1px solid #1d120b; border-radius: 5px; cursor: pointer; }
+  button:hover, button:focus-visible { background: #5a2a1c; }
+  button.restart { margin: 14px auto 0; display: block; width: auto; background: none; border: 0; color: #a8906c; font-size: 14px; text-decoration: underline; }
+  .end { text-align: center; margin-top: 22px; font-style: italic; }
+</style>
+</head>
+<body>
+<header>Bobby's Hunters' Journal</header>
+<main id="page" aria-live="polite"></main>
+<button class="restart" id="restart">Start over</button>
+<script>
+const SOURCES = ["---\nstatus: draft\ncanon: false\n---\n\n# The Road Diversion\n\n*Story text for [Beat 1](beat-01-road-diversion.md). Each heading is one screen. Dice rules are not decided yet, so rolls only show success and failure.*\n\n---\n\n## Start\n\nLife begins at 40.\n\nNadia has been 40 for a little while now, and so far life mostly involves roadworks.\n\nShe is driving home from Kristina\u0027s 40th. She is full of cake, the night is very dark, and the road she needs is closed. A big yellow arrow says **DIVERSION** and points somewhere she has never been.\n\n\"Fine,\" says Nadia. \"How hard can it be?\"\n\n→ [Follow the diversion](#the-diversion)\n\n---\n\n## The diversion\n\nFor Nadia: very.\n\nSome people have a good sense of direction. Nadia has the other thing. It is a gift. She could get lost in a lift.\n\n\"In two hundred metres, turn right,\" says Google Maps.\n\n\"There is no right.\"\n\n\"Turn right.\"\n\n\"It\u0027s a *field*.\"\n\n\"Recalculating.\"\n\n\"Don\u0027t you recalculate at me.\"\n\nShe brakes a bit too hard in the middle of the argument, and the phone slides off the seat and onto the floor on the passenger side.\n\n\"Turn right,\" says the floor.\n\nNadia leans over. Her fingers brush the phone. The car drifts, only a little.\n\nWhen she sits up again, she is on a different road.\n\n→ [Keep driving](#the-signs)\n\n---\n\n## The signs\n\nIt is a perfectly ordinary road. Narrow. Hedges on both sides. No lights, no houses, no other cars.\n\n**PRIVATE ROAD**\n\n\"I\u0027m only borrowing it.\"\n\n**NO THROUGH ROAD**\n\n\"I\u0027m not going through. I\u0027m going *home*.\"\n\n**RESIDENTS ONLY**\n\nNadia looks left. Hedge. She looks right. More hedge.\n\n\"*What* residents?\"\n\n**NO STOPPING**\n\n\"Wasn\u0027t going to.\"\n\nShe has been arguing with signs for quite some time now, and it has not produced a single place to turn the car. It is beginning to occur to her, stubborn as she is, that maybe she should.\n\n**What does Nadia do?**\n\n→ [Keep going. The road has to end somewhere.](#keep-going)  \n→ [Turn around, right here.](#turn-around) *(roll)*  \n→ [Call Kristina.](#call-kristina)\n\n---\n\n## Call Kristina\n\nIt rings twice.\n\n\"Are you okay? Did something happen?\"\n\n\"I\u0027m fine. I\u0027m lost.\"\n\n\"Oh, thank God.\" A pause. \"You absolute muppet. How lost?\"\n\n\"There\u0027s a sign that says Residents Only and there are no residents.\"\n\nYou can hear Kristina sitting up. \"Okay. Okay. Tell me everything.\"\n\nNadia tells her everything: the diversion, the field, the hedges, the signs. It does not sound better out loud.\n\n**You are Kristina now. What do you tell her?**\n\n→ [\"Turn around. Right now. I mean it.\"](#play-it-safe)  \n→ [\"I mean... the road has to stop somewhere.\"](#enable-the-adventure)\n\n---\n\n## Play it safe\n\n\"Nadia. Listen to me. Turn the car around.\"\n\n\"There\u0027s no room.\"\n\n\"Then make room. I\u0027m staying on the phone until you do.\"\n\n\"You\u0027re very bossy for someone in pyjamas.\"\n\n\"*Turn. The car.*\"\n\n→ [Try to turn around](#turn-around) *(roll)*\n\n---\n\n## Enable the adventure\n\n\"I mean, the road has to stop somewhere,\" says Kristina. \"Maybe you can turn there.\"\n\n\"That\u0027s what *I* said.\"\n\n\"Well, there you go. Two against one.\"\n\n\"Against who?\"\n\n\"The signs.\"\n\nThis is flawless logic. Neither of them can find anything wrong with it.\n\n→ [Keep driving](#keep-going)\n\n---\n\n## Turn around\n\nNadia puts the car in reverse.\n\nForward a bit. Back a bit. Hedge. Forward. Hedge. Steering wheel all the way round. A noise from the bumper that she decides was already there.\n\n→ [The roll succeeds](#home-safe)  \n→ [The roll fails](#stuck)\n\n---\n\n## Home safe\n\nOn the ninth go, the car pops round.\n\nNadia drives back the way she came, finds the main road, finds a petrol station she recognises, and is home before the kettle has any right to expect her.\n\nShe never does find out where that road went. Probably a farm.\n\n\u003e **HOME SAFE**  \n\u003e Nadia got home safely. The adventure ended before it began.\n\n**The End.**\n\n---\n\n## Stuck\n\nIt is not happening. The car is now exactly where it started, only slightly more scratched.\n\n**What does Nadia do?**\n\n→ [Stay in the car and keep driving.](#keep-going)  \n→ [Get out and have a look.](#get-out-and-look) *(Intellect roll)*\n\n---\n\n## Get out and look\n\nNadia gets out. The air is completely still. The car door sounds much too loud.\n\nShe uses the torch on her phone.\n\n→ [The roll succeeds](#something-is-not-right)  \n→ [The roll fails](#nothing-to-see)\n\n---\n\n## Something is not right\n\nNo birds. No wind. No distant traffic. The hedges are very neat, and there is nobody here to trim them.\n\nSomething is wrong with this place, and every hair on her arms agrees.\n\nBut a little way back, half hidden, there is a gap in the hedge. It might just be wide enough to turn in.\n\n→ [Try again at the gap](#second-try) *(roll)*  \n→ [Leave it and keep driving](#keep-going)\n\n---\n\n## Nothing to see\n\nHedge. Road. Hedge.\n\n\"Great,\" Nadia tells the hedge. \"Really helpful.\"\n\nShe gets back in the car.\n\n→ [Keep driving](#keep-going)\n\n---\n\n## Second try\n\nShe backs up to the gap, holds her breath and swings the wheel.\n\n→ [The roll succeeds](#home-safe)  \n→ [The roll fails](#keep-going)\n\n---\n\n## Keep going\n\nSo she keeps going.\n\n**PRIVATE ROAD**\n\n\"We\u0027ve *done* you.\"\n\n**NO SERVICES BEYOND THIS POINT**\n\n\"Wasn\u0027t expecting a Starbucks.\"\n\n**TURN AROUND**\n\n\"I would *love* to.\"\n\n→ [Keep going](#the-last-sign)\n\n---\n\n## The last sign\n\nThe next sign is much bigger than the others.\n\nIt is also on fire.\n\n**NADIA TURN AROUND**\n\nShe reads it. She reads it again. The car rolls slowly past, and the heat comes through the window.\n\n\"...How does it know my name?\"\n\n→ [Keep going](#the-fog)\n\n---\n\n## The fog\n\nThe fog is not wide. She can very nearly see the other side of it.\n\nBut it is thick. The engine strains. The wheels turn and the car barely moves, and Nadia finds herself rocking in her seat, shoving at the steering wheel, as if she is pushing the whole car through by hand.\n\n\"Come on. Come *on*.\"\n\nSomething gives.\n\n→ [Keep pushing](beat-02-arrival-in-hell-prose.md#the-farmhouse)\n",
+"---\nstatus: draft\ncanon: false\n---\n\n# Arrival\n\n*Story text for [Beat 2](beat-02-arrival-in-hell.md). Follows [The Road Diversion](beat-01-road-diversion-prose.md). Each heading is one screen.*\n\n---\n\n## The farmhouse\n\nThe car pops out of the fog like a cork.\n\nIn front of her is a farmhouse. A nice one. There is a light in the window, a pair of wellies by the door and a flowerpot that could really use some water.\n\nNadia has never been so happy to see a flowerpot.\n\nShe grabs her phone to tell Kristina she is alive. No signal. Not one bar. Not even the little sad one.\n\nGoogle Maps, however, has found *something*. It has no idea what. It spins the map to the left. It spins it to the right. The little blue dot goes somewhere there is no map at all, and stays there.\n\n\"You have arrived,\" says Google Maps.\n\n\"Arrived *where?*\"\n\nGoogle Maps does not wish to discuss it.\n\n→ [Go and ask someone](#say-hello)\n\n---\n\n## Say hello\n\nSomebody is home. Somebody will have wifi.\n\n**How does Nadia say hello?**\n\n→ [Ring the doorbell, like a civilised person.](#the-doorbell)  \n→ [Have a little look through the window first.](#the-window)  \n→ [Try the door. It\u0027s probably open.](#the-door)\n\n---\n\n## The doorbell\n\n*Ding dong.*\n\nInside, something falls over. Then something else.\n\nThe door opens on a very small old lady in a cardigan. She looks at Nadia. She looks past Nadia, at the fog. She looks at Nadia again.\n\n\"No,\" she says.\n\n\"Hi! Sorry, I know it\u0027s late. I\u0027m a bit lost.\"\n\n\"No, no, no. You can\u0027t be lost *here*. Nobody\u0027s lost here. I\u0027ve been doing this five hundred years.\"\n\n\"Doing what?\"\n\n\"*Telling people to go away!*\" She is flapping a tea towel. \"And not one of them has ever turned up!\"\n\nShe disappears into the house, still talking, and comes back with a cookie. She presses it firmly into Nadia\u0027s hand. It seems to be what you do.\n\n\u003e **You got: a cookie.**\n\nIt is still warm.\n\n**What does Nadia do with it?**\n\n→ [Eat it now.](#eat-the-cookie)  \n→ [Say thank you and save it for later.](#sent-off-nicely)\n\n---\n\n## Eat the cookie\n\nIt has been a very long night. Nadia eats the whole thing, right there on the doorstep.\n\nIt is the best cookie she has ever had. For about a minute, nothing is wrong at all.\n\n\u003e **+1 Comfort**  \n\u003e **-1 Cookie**\n\n→ [Wipe off the crumbs](#sent-off-nicely)\n\n---\n\n## Sent off nicely\n\nThe old lady looks at the fog for a long time. You can see her working out whether she can simply push Nadia back into it.\n\nShe can\u0027t. She knows she can\u0027t.\n\n\"Reception,\" she decides. \"Reception will know. Reception has a *desk*.\"\n\nShe walks Nadia to an elevator, which is a strange thing to find in a farmhouse, and presses the button for her. There is only one, and it points down.\n\n\"Mind the doors, dear. Tell them I did everything right.\"\n\n→ [Go down](#going-down)\n\n---\n\n## The window\n\nNadia creeps up to the glass.\n\nIt is the cosiest kitchen she has ever seen. A kettle. A plate of cookies. A very small old lady in a cardigan, pottering about, humming.\n\nOn the wall behind her, her shadow potters too.\n\nHer shadow has horns.\n\nNadia looks at the old lady. No horns. She looks at the shadow. *Horns.*\n\nShe is still looking when the front door opens beside her.\n\n\"Oh!\" says the old lady. \"Oh, no. Oh, you\u0027re not supposed to be here at all. Five hundred years, and nobody\u0027s ever...\" She pulls herself together and smiles, very kindly, and holds out the plate. \"Cookie?\"\n\nNadia has read enough fairy tales.\n\n\"No,\" she says, in a very small voice. \"Thank you.\"\n\n\u003e **You know something: she isn\u0027t human.**\n\n→ [Back away politely](#sent-down-scared)\n\n---\n\n## Sent down scared\n\nThe old lady looks at the fog, and then at Nadia, and sighs. Whatever she was hoping to do, she can\u0027t.\n\n\"Reception,\" she says. \"They\u0027ll sort you out.\"\n\nShe is lovely about it. She holds the elevator door. She asks if Nadia is warm enough. Her shadow stretches all the way up the wall and across the ceiling.\n\nNadia steps into the elevator without turning her back once.\n\n→ [Go down](#going-down)\n\n---\n\n## The door\n\nIt\u0027s open.\n\n\"Hello?\" Nadia lets herself in. \"Sorry, your door was...\"\n\nA very small old lady in a cardigan and one slipper comes round the corner holding a mug.\n\nThe old lady screams. Nadia screams. The mug does not survive.\n\n\"WHO ARE YOU?\"\n\n\"I\u0027M LOST!\"\n\n\"YOU CAN\u0027T BE LOST IN MY KITCHEN!\"\n\n\"WELL, I AM!\"\n\n\u003e **+2 Chaos**\n\n→ [Try to explain](#shoved)\n\n---\n\n## Shoved\n\nThere is no time to explain. The old lady is spinning in circles. \"Five hundred years. *Five hundred years*, and they just walk *in*.\"\n\nShe grabs Nadia, steers her at the front door, gets a look at the fog, and stops. No. Can\u0027t put her back.\n\n\"Reception. You can be reception\u0027s problem.\"\n\nFor someone so small, she is extremely strong. Nadia is frogmarched across the kitchen and posted into an elevator.\n\n\"Can I at least use your wif...\"\n\nThe doors shut.\n\n→ [Go down](#going-down)\n\n---\n\n## Going down\n\nThe elevator hums.\n\nThere are no floor numbers. Just an arrow, pointing down, and some very calm music.\n\nIt goes down for much longer than any farmhouse has basement.\n\nThen it slows.\n\n*To be continued.*\n"];
+
+function slug(t) { return t.toLowerCase().replace(/[^a-z0-9 -]/g, "").trim().replace(/ +/g, "-"); }
+function inline(t) {
+  return t.replace(/&/g, "&amp;").replace(/</g, "&lt;")
+          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g, "<em>$1</em>");
+}
+
+const scenes = {};
+for (const src of SOURCES) {
+  for (const chunk of src.replace(/\r/g, "").split(/^## /m).slice(1)) {
+    const lines = chunk.split("\n");
+    const title = lines.shift().trim();
+    const body = lines.join("\n").replace(/^---$/gm, "").trim();
+    scenes[slug(title)] = { title, body };
+  }
+}
+
+const page = document.getElementById("page");
+
+function show(id, focus) {
+  const scene = scenes[id] || scenes.start;
+  page.innerHTML = "";
+  const h = document.createElement("h1");
+  h.textContent = scene.title;
+  h.tabIndex = -1;
+  page.appendChild(h);
+  const choices = document.createElement("div");
+  choices.className = "choices";
+
+  for (const block of scene.body.split(/\n\s*\n/)) {
+    if (block.startsWith("→")) {
+      for (const line of block.split("\n")) {
+        const m = line.match(/\[(.+?)\]\([^)#]*#([^)]+)\)\s*(.*)$/);
+        if (!m) continue;
+        const b = document.createElement("button");
+        b.innerHTML = inline(m[1] + (m[3] ? " " + m[3] : ""));
+        b.onclick = () => { location.hash = m[2]; };
+        choices.appendChild(b);
+      }
+      continue;
+    }
+    let el;
+    const sign = block.match(/^\*\*([A-Z ]+)\*\*$/);
+    if (sign) {
+      el = document.createElement("div");
+      el.className = "sign" + (sign[1].startsWith("NADIA") ? " burning" : "");
+      el.textContent = sign[1];
+    } else if (block.startsWith(">")) {
+      el = document.createElement("blockquote");
+      el.innerHTML = block.split("\n").map(l => inline(l.replace(/^>\s?/, "").trim())).join("<br>");
+    } else {
+      el = document.createElement("p");
+      el.innerHTML = inline(block.replace(/\n/g, " "));
+    }
+    page.appendChild(el);
+  }
+
+  if (choices.children.length) page.appendChild(choices);
+  window.scrollTo(0, 0);
+  if (focus) h.focus({ preventScroll: true });
+}
+
+window.addEventListener("hashchange", () => show(location.hash.slice(1), true));
+document.getElementById("restart").onclick = () => { location.hash = "start"; };
+show(location.hash.slice(1) || "start", false);
+</script>
+</body>
+</html>
