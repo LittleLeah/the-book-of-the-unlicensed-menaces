@@ -11,6 +11,15 @@ Crowley is King of Hell and its highly competent Infernal Systems Architect. Thi
 ## Appearance and manner
 Crowley is theatrical, impeccably dressed, sharp-tongued, vain in entertaining ways, and quietly formidable. He is broad-shouldered and carries himself like someone accustomed to being obeyed. His confidence is real, but so is his competence.
 
+## Physical appearance and working attire
+Crowley is tall, broad-shouldered, and solidly built, with substantial physical presence. He is strong and muscular without being bulky or heavily built; his proportions are neither slender nor wiry, and he does not have a lean endurance-athlete or marathon-runner physique. His height and frame should be immediately apparent in his silhouette.
+
+He has prominent, elegant infernal horns, swept back rather than reduced to small decorative points. He wears a black crown designed around the horns. The crown is refined, low-profile, and practical enough for a working administrator: it does not obstruct his view, interfere with a headset, or get in the way when he is seated at a desk or working around server racks. Its quality is expressed through excellent fit, materials, and craftsmanship rather than impractical size or ostentation. His vanity is compatible with functionality; he expects to look impeccable while doing his job.
+
+Hell's bureaucracy requires staff identification, and Crowley wears an official lanyard with an ID badge. Being King of Hell does not exempt him from the paperwork or identification procedures. The lanyard is an intentional part of his visual character design, not a joke accessory that appears only once.
+
+His usual presentation combines his imposing build and horns with immaculate, well-tailored formal clothing. He should look like a powerful, attractive man with real physical substance, not a slender fashion model or an exaggerated bodybuilder.
+
 ## Role in Hell
 Crowley governs Hell and takes its operations and infrastructure seriously. Hell is organised and surprisingly well-serviced: reliable infrastructure, portals, interdimensional routing, mobile connectivity, excellent climate control, warm showers, and good water pressure are matters of pride.
 
