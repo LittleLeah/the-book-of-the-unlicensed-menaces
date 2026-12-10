@@ -39,6 +39,10 @@ The +2 relationship is saved for use later.
 
 Every route ends with Kristina finding Nadia. The shouting is taken from [Story Architecture](../story-architecture.md#1-the-road-ahead). Kristina hands Nadia the spare of whatever she brought.
 
+## If Nadia bumped into Crowley
+
+If she met him in [Beat 3](beat-03-reception.md) by asking for the wifi password, she has -1 relationship with him, and he is snarky with her as soon as he recognises her. Otherwise this moment is skipped.
+
 ## Open design questions
 
 - What is the sysadmin's name?

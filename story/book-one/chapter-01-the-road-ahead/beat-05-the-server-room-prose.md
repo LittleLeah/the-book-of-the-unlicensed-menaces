@@ -137,7 +137,28 @@ It's Kristina, in her coat, with Bobby behind her and a very angry man covered i
 
 Halfway through, Kristina digs in her bag, pulls out the spare she brought and shoves it at her. Nadia takes it without asking why.
 
-→ [Breathe](#two-of-them)
+→ [Breathe](#two-of-them) *(only if she never bumped into him)*  
+→ [Breathe](#you-again) *(only if she bumped into him)*
+
+---
+
+## You again
+
+The man covered in cat hair has stopped brushing at his suit. He is staring at Nadia.
+
+"You."
+
+"Me?"
+
+"Forehead." He points at his lapel. "Do you ever look where you're going, or do you simply wait for the world to get out of your way?"
+
+Nadia squints at him. "Oh, it's Rude Guy."
+
+"It's *King*."
+
+"King Rude Guy."
+
+→ [Let him recover](#two-of-them)
 
 ---
 
