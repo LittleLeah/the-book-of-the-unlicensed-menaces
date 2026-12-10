@@ -13,11 +13,12 @@ id: EE-001
 
 ## Unlock conditions
 
-1. The player chooses **Turn around** for Nadia in Beat 1.
-2. Nadia makes the turn-around attempt.
-3. The turn-around check succeeds.
+There are two ways to unlock this ending:
 
-The exact dice system, target number, modifiers, and probability are **not yet defined**. Do not assume a particular die or difficulty. Record the successful check as the condition until the game mechanics are agreed.
+1. **First attempt:** The player chooses **Turn around** for Nadia, and her turn-around check succeeds.
+2. **Second chance:** Nadia's first turn-around check fails; the player chooses to get out and investigate; the Intellect check succeeds and reveals a possible alternative turning point; the player chooses to try again, and the second turn-around check succeeds.
+
+The exact dice system, target numbers, modifiers, and probabilities are **not yet defined**. Do not assume a particular die or difficulty. The required successful checks are the conditions until the game mechanics are agreed.
 
 ## Outcome
 
@@ -36,5 +37,7 @@ Then end the story on this route.
 
 - This is a genuine alternate ending, not a joke choice that secretly funnels the player back into the main plot.
 - The player must be allowed to avoid the main adventure entirely.
-- The successful turn-around is the Easter egg. A failed attempt does not unlock this ending; it continues according to the consequences established for Beat 1.
+- A failed first turn-around attempt does not unlock this ending by itself. It creates a choice: continue along the road or investigate.
+- Only a successful Intellect check during the investigation reveals the alternative turning point and unlocks the second turn-around attempt.
 - Keep this ending separate from the main-story incident chronology. No Hell INC is created for an arrival that never happened.
+- The scene flow is documented in [Beat 1 — The Road Diversion](../../story/book-one/chapter-01-the-road-ahead/beat-01-road-diversion.md).
