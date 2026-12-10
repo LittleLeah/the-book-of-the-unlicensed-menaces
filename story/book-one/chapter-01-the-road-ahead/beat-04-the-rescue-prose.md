@@ -172,7 +172,7 @@ You take a Monster out of the fridge. You look at it. You take a second one.
 
 "That's it *helping*, Bobby."
 
-"Idjit," says Bobby.
+"Idjit," Bobby says.
 
 → [Grab your bag and go](#the-bag)
 
@@ -256,7 +256,7 @@ He looks at his screen. He looks at Bobby's token.
 
 "Oh, for fuck's sake."
 
-"Evening," says Bobby.
+"Evening," Bobby says.
 
 "Three unregistered arrivals."
 
@@ -266,7 +266,7 @@ He looks at his screen. He looks at Bobby's token.
 
 "Your system's busted. There's me, and there's her."
 
-"My system," says Crowley, deeply offended, "is *never*..."
+"My system," Crowley says, deeply offended, "is *never*..."
 
 *Mrrp.*
 

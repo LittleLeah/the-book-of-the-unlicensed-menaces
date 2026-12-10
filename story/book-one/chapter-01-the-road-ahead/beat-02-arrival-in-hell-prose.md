@@ -21,7 +21,7 @@ She grabs her phone to tell Kristina she is alive. No signal. Not one bar. Not e
 
 Google Maps, however, has found *something*. It has no idea what. It spins the map to the left. It spins it to the right. The little blue dot goes somewhere there is no map at all, and stays there.
 
-"You have arrived," says Google Maps.
+"You have arrived," Google Maps says.
 
 "Arrived *where?*"
 
@@ -117,7 +117,7 @@ Nadia looks at the old lady. No horns. She looks at the shadow. *Horns.*
 
 She is still looking when the front door opens beside her.
 
-"Oh!" says the old lady. "Oh, no. Oh, you're not supposed to be here at all. Five hundred years, and nobody's ever..." She pulls herself together and smiles, very kindly, and holds out the plate. "Cookie?"
+"Oh!" the old lady says. "Oh, no. Oh, you're not supposed to be here at all. Five hundred years, and nobody's ever..." She pulls herself together and smiles, very kindly, and holds out the plate. "Cookie?"
 
 Nadia has read enough fairy tales.
 

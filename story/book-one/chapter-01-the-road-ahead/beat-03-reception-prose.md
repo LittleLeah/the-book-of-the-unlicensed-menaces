@@ -87,7 +87,7 @@ They talk about films until the queue runs out. It is the nicest part of her nig
 
 ## What are you in for
 
-"Long story," says the man. "You?"
+"Long story," the man says. "You?"
 
 "Roadworks."
 
@@ -131,7 +131,7 @@ Left out of the queue. Past the desk, where somebody is busy stamping something.
 
 The map says there should be a car park. There is a very long corridor. The map says roundabout. There is a staircase, going down.
 
-"Must've changed it," says Nadia, and turns the map the other way up.
+"Must've changed it," Nadia says, and turns the map the other way up.
 
 Nobody stops her. It has not occurred to anybody that a person might simply walk past.
 
@@ -149,7 +149,7 @@ She types it. She frowns. She types it again. Then she looks up, properly, for w
 
 "You're not supposed to be here."
 
-"I *know*," says Nadia. "I'm supposed to be at home."
+"I *know*," Nadia says. "I'm supposed to be at home."
 
 "No. You're not supposed to be **here**."
 
@@ -181,7 +181,7 @@ She is on character forty-one when she walks forehead first into somebody.
 
 He is broad, beautifully dressed and deeply unimpressed. He brushes off his lapel, decides that she is somebody else's problem, and walks away.
 
-"Rude," says Nadia, and types character forty-two.
+"Rude," Nadia says, and types character forty-two.
 
 > **Met Crowley**  
 > **-1 Crowley relationship**
@@ -192,7 +192,7 @@ He is broad, beautifully dressed and deeply unimpressed. He brushes off his lape
 
 ## Offer the cookie
 
-"Here," says Nadia. "You look like you've had a day."
+"Here," Nadia says. "You look like you've had a day."
 
 The woman looks at the cookie. Then at Nadia. Then, very carefully, at the cookie again.
 
@@ -206,7 +206,7 @@ Five hundred years, and that old lady has never given anybody a cookie. Whoever 
 
 Suddenly there is a chair. There is a cup of tea. There is a lanyard, which is placed over Nadia's head with both hands.
 
-"I'll fetch someone," says the woman. "Please don't write anything down."
+"I'll fetch someone," the woman says. "Please don't write anything down."
 
 Nadia has no idea why everyone is being so nice. She takes her lanyard and goes to look for signal.
 
@@ -219,7 +219,7 @@ Nadia has no idea why everyone is being so nice. She takes her lanyard and goes 
 
 ## Wait there
 
-"Sure," says Nadia.
+"Sure," Nadia says.
 
 The woman hurries off.
 
