@@ -85,7 +85,28 @@ Twenty minutes later there are four of them round her, she has a mug in her hand
 > **+1 relationship with Syslog**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
-→ [Admire the hellhound](#the-reunion)
+→ [Admire the hellhound](#the-hellhound)
+
+---
+
+## The hellhound
+
+Syslog gets his phone out. He has clearly been waiting a very long time for somebody to ask.
+
+The hellhound is the size of a small van. It has three rows of teeth, eyes like hot coals and, in this picture, a bobble hat.
+
+"Oh my *god*," Nadia says. "Look at his little face."
+
+"Right?" Syslog's whole face lights up. "Nobody gets it. They just see the teeth."
+
+Swipe. The hellhound asleep on his back with his paws in the air.
+
+Swipe. The hellhound looking very sorry, next to half a sofa.
+
+Swipe. Swipe. Swipe. There are four hundred and twelve pictures, and she wants to see every single one.
+
+→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
+→ ["Next one."](#the-reunion)
 
 ---
 
