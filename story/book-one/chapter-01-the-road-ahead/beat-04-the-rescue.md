@@ -79,6 +79,10 @@ If Karim takes down production:
 
 If Karim is caught, there is no INC-002, and Chomper is noticed early while still small.
 
+## Next
+
+The story moves to [Beat 5 — The Server Room](beat-05-the-server-room.md).
+
 ## Open design questions
 
 - What happens after "Offer him to Bobby"?

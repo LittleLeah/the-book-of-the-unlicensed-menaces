@@ -25,7 +25,7 @@ The unfamiliar road is later connected to the ancient dragon-road network, but n
 
 The **HOME SAFE** route is a genuine secret ending: Nadia turns around successfully and gets home. She never arrives in Hell, Bobby is not involved, Kristina is never summoned, and the main adventure does not begin. See [Beat 1 — The Road Diversion](chapter-01-the-road-ahead/beat-01-road-diversion.md) for the exact decision flow and [EE-001 — Home Safe](../../secrets/easter-eggs/EE-001-home-safe.md) for its unlock conditions.
 
-See [Beat 4 — The Rescue](chapter-01-the-road-ahead/beat-04-the-rescue.md) for how Kristina gets to Hell and what happens at the border.
+See [Beat 4 — The Rescue](chapter-01-the-road-ahead/beat-04-the-rescue.md) for how Kristina gets to Hell and what happens at the border. The chapter ends in [Beat 5](chapter-01-the-road-ahead/beat-05-the-server-room.md): Nadia is with the demons who run Hell's servers, and Kristina finds her there.
 
 On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival when a printer in his library, which has never printed anything before, prints Hell's INC-001 with Nadia's name on it. He does not work for Hell. He contacts Kristina because Nadia needs her specifically. The intended exchange is:
 
@@ -79,7 +79,7 @@ Castiel brings Sam and Dean into Hell by dropping them from the sky into the pal
 
 Kristina is involved with the Winchesters as they try to understand disturbances and what Castiel knows. Her decisions must materially shape the investigation and rescue, not leave her watching Nadia and the men act.
 
-Nadia wanders into Hell's infrastructure department out of curiosity. She asks questions and gets to know the people; she is not secretly an expert at diagnosing Hell's network. The infrastructure staff warm to her because she notices people, listens, remembers them, brings coffee or pastries, and appreciates their work.
+Nadia wanders into Hell's infrastructure department out of curiosity (she has been there once before, in [Beat 5](chapter-01-the-road-ahead/beat-05-the-server-room.md)). She asks questions and gets to know the people; she is not secretly an expert at diagnosing Hell's network. The infrastructure staff warm to her because she notices people, listens, remembers them, brings coffee or pastries, and appreciates their work.
 
 The operational problem begins with Hell's climate control. Hell normally has excellent air conditioning and takes service reliability seriously. The AC starts behaving strangely, then stops. A technician traces the immediate problem to packet loss and loss of communication with a central relay. This gives the group a practical reason to investigate the infrastructure.
 
