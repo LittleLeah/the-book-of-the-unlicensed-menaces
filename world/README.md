@@ -10,6 +10,8 @@ The world bible. Each significant realm, character, creature, location, organisa
 - [Organisations](organisations/)
 - [Lore](lore/)
 
+See [Cosmology](cosmology.md) for how realms, nano-realms, and Interdimensional Space fit together.
+
 A realm is an independently bounded place or reality. Locations are places within a realm. Biomes are parts of a realm, not separate realms.
 
 ## Canon status
