@@ -39,7 +39,7 @@ Only after asking about the time. Once Bobby has said that Nadia is in Hell:
 Whatever Kristina takes for herself, she also takes one for Nadia.
 
 - **Coffee.**
-- **Crochet** (with a spare hook for Nadia).
+- **Crochet** (with a spare hook and yarn, so Nadia has her own).
 - **Monster.** Bobby does not approve.
 
 On every route she also grabs her bag. Neither she nor the player knows that Karim is in it.

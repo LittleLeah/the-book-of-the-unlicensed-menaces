@@ -17,7 +17,7 @@ Nadia has been 40 for a little while now, and so far life mostly involves roadwo
 
 She is driving home from Kristina's 40th. She is full of cake, the night is very dark, and the road she needs is closed. A big yellow arrow says **DIVERSION** and points somewhere she has never been.
 
-"Fine," says Nadia. "How hard can it be?"
+"Fine," Nadia says. "How hard can it be?"
 
 → [Follow the diversion](#the-diversion)
 
@@ -29,7 +29,7 @@ For Nadia: very.
 
 Some people have a good sense of direction. Nadia has the other thing. It is a gift. She could get lost in a lift.
 
-"In two hundred metres, turn right," says Google Maps.
+"In two hundred metres, turn right," Google Maps says.
 
 "There is no right."
 
@@ -43,7 +43,7 @@ Some people have a good sense of direction. Nadia has the other thing. It is a g
 
 She brakes a bit too hard in the middle of the argument, and the phone slides off the seat and onto the floor on the passenger side.
 
-"Turn right," says the floor.
+"Turn right," the floor says.
 
 Nadia leans over. Her fingers brush the phone. The car drifts, only a little.
 
@@ -126,7 +126,7 @@ Nadia tells her everything: the diversion, the field, the hedges, the signs. It 
 
 ## Enable the adventure
 
-"I mean, the road has to stop somewhere," says Kristina. "Maybe you can turn there."
+"I mean, the road has to stop somewhere," Kristina says. "Maybe you can turn there."
 
 "That's what *I* said."
 

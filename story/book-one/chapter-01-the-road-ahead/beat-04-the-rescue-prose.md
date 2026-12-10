@@ -148,11 +148,11 @@ Bobby nods, and holds the door for you.
 
 ## Crochet
 
-You take your crochet. Then you dig out a spare hook.
+You take your crochet. Then you dig out a spare hook and a second ball of yarn.
 
 "Who's that for?"
 
-"Nadia. She's not allowed to touch anything of mine."
+"Nadia. It's not really a two-person job, so she gets her own."
 
 Bobby nods as if that makes sense.
 
@@ -172,7 +172,7 @@ You take a Monster out of the fridge. You look at it. You take a second one.
 
 "That's it *helping*, Bobby."
 
-"Idjit," says Bobby.
+"Idjit," Bobby says.
 
 → [Grab your bag and go](#the-bag)
 
@@ -256,7 +256,7 @@ He looks at his screen. He looks at Bobby's token.
 
 "Oh, for fuck's sake."
 
-"Evening," says Bobby.
+"Evening," Bobby says.
 
 "Three unregistered arrivals."
 
@@ -266,7 +266,7 @@ He looks at his screen. He looks at Bobby's token.
 
 "Your system's busted. There's me, and there's her."
 
-"My system," says Crowley, deeply offended, "is *never*..."
+"My system," Crowley says, deeply offended, "is *never*..."
 
 *Mrrp.*
 
@@ -289,6 +289,8 @@ He goes straight up the expensive suit.
 "He *smells*."
 
 Karim headbutts him on the chin, purrs like a failing hard drive, and then turns his attention to the keyboard.
+
+> **You got: +1 Familiar.**
 
 **He's going to sit on it.**
 
