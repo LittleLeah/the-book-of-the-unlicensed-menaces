@@ -30,18 +30,18 @@ The player chooses on Nadia's behalf.
 | Choice | What happens | Result |
 |---|---|---|
 | **Ring the doorbell** | Nadia is polite. The demon panics. | The demon gives Nadia a cookie. |
-| **Look through the window** | Nadia sees that the old lady's shadow has horns. | Nadia knows she is not human. |
+| **Look through the window** | Nadia sees that the old lady's shadow has horns. The old lady is nice and offers her a cookie, but Nadia refuses it. | Nadia knows she is not human. No cookie. |
 | **Try the door** | Nadia lets herself in. | +2 Chaos. |
 
 ## To the elevator
 
 The demon senses that she cannot just push Nadia back through the boundary. At a loss for what else to do, she sends Nadia to reception, which is reached by an elevator going down.
 
-How she does it depends on the player's choice: she either sends Nadia nicely to the elevator, or shoves her in, in a greater or lesser state of disarray.
+How the trip goes depends on the player's choice.
 
 - **Ring the doorbell:** she sends Nadia off nicely.
-- **Try the door:** she shoves her in.
-- **Look through the window:** not yet decided.
+- **Look through the window:** the old lady is nice about it, but Nadia knows she is not human and is scared as she is sent down in the elevator.
+- **Try the door:** in a state of disarray, she shoves Nadia in.
 
 ## Reception
 
@@ -49,7 +49,6 @@ The official arrival incident is archived as [INC-001 — The Unregistered Arriv
 
 ## Open design questions
 
-- How does the demon send Nadia to the elevator after she has looked through the window?
 - Does the cookie matter later?
 - Does knowing the demon is not human matter later?
 - What is the demon's name?
