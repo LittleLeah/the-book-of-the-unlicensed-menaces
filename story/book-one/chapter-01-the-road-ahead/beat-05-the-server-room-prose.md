@@ -226,7 +226,7 @@ It's Kristina, in her coat, with Bobby behind her and a very angry man covered i
 
 "APPARENTLY!"
 
-"DID YOU NOT THINK IT WAS ODD THAT THE ROAD WAS ON FIRE?"
+"DID YOU NOT THINK IT WAS ODD THAT THE SIGN WAS ON FIRE?"
 
 "I THOUGHT IT WAS ROADWORKS!"
 

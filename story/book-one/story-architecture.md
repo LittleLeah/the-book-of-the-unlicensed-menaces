@@ -41,7 +41,7 @@ The reunion should sound like the two women: loud, funny, affectionate and mutua
 - Nadia: "I followed the diversion!"
 - Kristina: "YOU DROVE INTO HELL!"
 - Nadia: "APPARENTLY!"
-- Kristina: "DID YOU NOT THINK IT WAS ODD THAT THE ROAD WAS ON FIRE?"
+- Kristina: "DID YOU NOT THINK IT WAS ODD THAT THE SIGN WAS ON FIRE?"
 - Nadia: "I THOUGHT IT WAS ROADWORKS!"
 - Kristina: "WHOSE DIVERSION?"
 - Nadia: "I DON'T KNOW, KRISTINA, I DIDN'T STOP TO INTERVIEW THE SIGN!"
