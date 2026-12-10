@@ -28,7 +28,7 @@ With alarms going off, she does not get the chance.
 
 ## Chatting them up
 
-Only on a quiet shift, and only if she does not have the wifi password yet: she can roll to chat the sysadmins into giving it to her. Success gets her the password, a conversation and +1 relationship with a sysadmin. Failure gets her nowhere.
+Only on a quiet shift, and only if she does not have the wifi password yet: she can roll to chat the sysadmins into giving it to her. Success gets her the password, a conversation and +1 relationship with Syslog. Failure gets her nowhere.
 
 If she succeeds, Crowley arrives to find his sysadmins fussing over her, and is deliciously irritated.
 
@@ -43,13 +43,13 @@ What happens depends on what Nadia is carrying. See [Inventory](../../../game/me
 | Nadia has | Choice | What happens | Gains |
 |---|---|---|---|
 | Nothing, or only the wifi password | Say hello | They have no time for her. | — |
-| The cookie, no wifi password | Trade the cookie | She barters it for the wifi password. | Wifi password. +2 relationship with one sysadmin. |
-| The cookie and the wifi password | Trade the cookie | They charge her phone. | Phone charged. +2 relationship with one sysadmin. |
+| The cookie, no wifi password | Trade the cookie | She barters it for the wifi password. | Wifi password. +2 relationship with Syslog. |
+| The cookie and the wifi password | Trade the cookie | They charge her phone. | Phone charged. +2 relationship with Syslog. |
 | The visitor's lanyard | Show the lanyard | They are more wary of her than friendly: they take her for an auditor. | — |
 
 A player with the cookie can also just say hello, and keep it.
 
-The +2 relationship is saved for use later. The sysadmin is [this demon](../../../world/characters/sysadmin-demon.md).
+The +2 relationship is saved for use later. The sysadmin is [Syslog](../../../world/characters/syslog.md).
 
 ## The reunion
 
@@ -62,6 +62,5 @@ If she met him in [Beat 3](beat-03-reception.md) by asking for the wifi password
 ## Open design questions
 
 - Who is Polling substituting for, and why?
-- What is the sysadmin's name?
 - Where does the +2 relationship pay off?
 - How does Kristina find Nadia?

@@ -3,10 +3,10 @@ status: established
 canon: true
 ---
 
-# The Sysadmin Demon
+# Syslog
 
 ## Overview
-A demon on the team that runs Hell's servers. His name has not been decided.
+Syslog is a demon on the team that runs Hell's servers.
 
 ## Appearance
 A kind face and short dark hair. A burly build: not chunky, not fat, and not slim either.

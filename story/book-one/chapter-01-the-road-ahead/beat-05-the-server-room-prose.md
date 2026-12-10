@@ -75,14 +75,14 @@ Nadia drags a chair over, sits on it backwards and asks the nearest demon how hi
 
 There is a long pause. It is possible nobody has ever asked him this.
 
-"...Not bad," he says. "Bit of a thing with a disk on Tuesday."
+"...Not bad," he says. "I'm Syslog, by the way." "Bit of a thing with a disk on Tuesday."
 
 "Oh no. What happened?"
 
 Twenty minutes later there are four of them round her, she has a mug in her hand, somebody is showing her pictures of his hellhound, and the wifi password is written up her arm.
 
 > **You got: the wifi password.**  
-> **+1 relationship with a sysadmin**
+> **+1 relationship with Syslog**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
 → [Admire the hellhound](#the-reunion)
@@ -164,11 +164,11 @@ Every head in the room turns.
 
 He writes it down. It takes both sides of the paper. Then he takes the cookie in both hands, like it's a baby bird.
 
-"You're all right," he tells her.
+"You're all right," he tells her. "I'm Syslog."
 
 > **You got: the wifi password.**  
-> **+1 relationship with a sysadmin**  
-> **+2 relationship with a sysadmin**
+> **+1 relationship with Syslog**  
+> **+2 relationship with Syslog**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
 → [Start typing](#the-reunion)
@@ -185,10 +185,10 @@ A burly demon with short dark hair, a kind face and a chipped horn opens a drawe
 
 He takes the cookie in both hands, like it's a baby bird, and pulls out a chair for her.
 
-"You're all right," he tells her.
+"You're all right," he tells her. "I'm Syslog."
 
 > **Phone charged.**  
-> **+2 relationship with a sysadmin**
+> **+2 relationship with Syslog**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
 → [Sit down and watch the percentage go up](#the-reunion)
@@ -245,7 +245,7 @@ Halfway through, Kristina digs in her bag, pulls out the spare she brought and s
 
 ## My sysadmins
 
-Crowley is not looking at the reunion. He is looking at the demon who is topping up Nadia's mug.
+Crowley is not looking at the reunion. He is looking at Syslog, who is topping up Nadia's mug.
 
 "Are you making her a *coffee*?"
 
@@ -253,7 +253,7 @@ Crowley is not looking at the reunion. He is looking at the demon who is topping
 
 "I have been asking you for a status report since Monday."
 
-"Yeah," the demon says. "But you didn't ask about the hellhound."
+"Yeah," Syslog says. "But you didn't ask about the hellhound."
 
 "I am your *King*."
 
