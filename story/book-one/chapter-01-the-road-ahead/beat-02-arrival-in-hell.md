@@ -59,4 +59,4 @@ The official arrival incident is archived as [INC-001 — The Unregistered Arriv
 - Does the cookie matter later?
 - Does knowing the demon is not human matter later?
 - What is the demon's name?
-- What happens between the elevator and Nadia going missing from reception?
+- What happens at reception is covered in [Beat 3 — Reception](beat-03-reception.md).
