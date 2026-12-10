@@ -45,7 +45,7 @@ Beat 5, quiet shift only.
 | Roll | Stat | Target | Chance of success | Status |
 |---|---|---|---|---|
 | Notice Polling | Perception +3 | 12 | 60% | Agreed |
-| Chat the sysadmins into giving up the wifi password | Charm +2 | 12 | 55% | Proposed |
+| Chat the sysadmins into giving up the wifi password | Charm +2 | 12 | 55% | Agreed |
 
 ## Open questions
 

@@ -62,7 +62,6 @@ If she met him in [Beat 3](beat-03-reception.md) by asking for the wifi password
 ## Open design questions
 
 - Who is Polling substituting for, and why?
-- Is Charm +2 against 12 right for chatting them up? (Proposed.)
 - What is the sysadmin's name?
 - Where does the +2 relationship pay off?
 - How does Kristina find Nadia?
