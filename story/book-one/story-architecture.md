@@ -19,7 +19,7 @@ Kristina is the protagonist throughout. The player normally chooses Kristina's a
 
 ### 1. The Road Ahead
 
-Nadia has just turned 40 and is driving home from Kristina's 40th birthday celebration. Roadworks close her normal route, sending her onto an unmapped diversion. Her Google Maps device ends up on the passenger-side floor; reaching for it causes her to veer onto an unfamiliar road. Warning signs become progressively stranger, culminating in flaming signs telling her to turn around. The road is too narrow to turn around safely at the first point where she realises she should leave.
+Nadia has just turned 40 and is driving home from Kristina's 40th birthday celebration. Roadworks close her normal route, sending her onto an unmapped diversion where she gets lost and argues with Google Maps. The phone ends up on the passenger-side floor; reaching for it causes her to veer off the main road onto an unnoticeable road. Eerily ordinary warning signs pile up, and about halfway down the narrow road she can try to turn around. Only after every chance to turn around has passed does a burning sign read "NADIA TURN AROUND", so on the HOME SAFE route she never learns that Hell is real.
 
 The unfamiliar road is later connected to the ancient dragon-road network, but neither Nadia nor the reader should be told that at this stage. It should initially feel like an ordinary wrong turn that becomes increasingly impossible to explain.
 
