@@ -247,4 +247,4 @@ Nothing like this has ever happened before. Somewhere, somebody blows the dust o
 
 *"In my defence, I was looking for reception." (Nadia)*
 
-*To be continued.*
+→ [Meanwhile, at Kristina's...](beat-04-the-rescue-prose.md#the-knock)

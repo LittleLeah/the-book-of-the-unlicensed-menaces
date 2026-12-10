@@ -24,7 +24,8 @@ He is arrogant, witty, exacting, theatrical, and highly capable. He enjoys being
 ## Relationships
 - **Nadia:** A slow-developing relationship. At first she is an unauthorised mortal nuisance in his kingdom, not an instant love interest. Over time, familiarity and trust grow into attachment. He does not want her to become quiet or predictable.
 - **Kristina:** A fellow source of trouble and a person whose agency he must respect.
-- **Bobby:** An established source of friction, commentary, and reluctant cooperation.
+- **Bobby:** An established source of friction, commentary, and reluctant cooperation. Both of them call Kristina and Nadia the **Mayhem Magnets**. Hell was a smooth machine before they arrived.
+- **Karim:** Adores him. It is not mutual.
 
 ## Character constraints
 - Crowley is not romanceable at the beginning of Nadia's story.

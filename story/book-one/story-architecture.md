@@ -25,7 +25,9 @@ The unfamiliar road is later connected to the ancient dragon-road network, but n
 
 The **HOME SAFE** route is a genuine secret ending: Nadia turns around successfully and gets home. She never arrives in Hell, Bobby is not involved, Kristina is never summoned, and the main adventure does not begin. See [Beat 1 — The Road Diversion](chapter-01-the-road-ahead/beat-01-road-diversion.md) for the exact decision flow and [EE-001 — Home Safe](../../secrets/easter-eggs/EE-001-home-safe.md) for its unlock conditions.
 
-On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival and contacts Kristina because Nadia needs her specifically. The intended exchange is:
+See [Beat 4 — The Rescue](chapter-01-the-road-ahead/beat-04-the-rescue.md) for how Kristina gets to Hell and what happens at the border.
+
+On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival when a printer in his library, which has never printed anything before, prints Hell's INC-001 with Nadia's name on it. He does not work for Hell. He contacts Kristina because Nadia needs her specifically. The intended exchange is:
 
 - Bobby: "It's Nadia."
 - Kristina: "Where is she?"
@@ -68,6 +70,8 @@ Planned elements:
 The chapter may end with a door briefly opening onto somewhere else — and something on the other side seeming to look back. This is a mystery seed, not an explanation.
 
 ### 3. The Winchester Incident
+
+**Butterfly effect from chapter 1:** if Karim took down production, monitoring never fully came back, so nobody notices Chomper eating packets until the problem is much bigger. If he was caught, it is noticed while Chomper is still small.
 
 **Must happen:** Dean flirts with Kristina, as obviously as a man can. She rolls [Reading People](../../world/characters/kristina.md#stats), fails to notice, and asks if he has something in his eye. On a natural 1, she offers him eye drops.
 
