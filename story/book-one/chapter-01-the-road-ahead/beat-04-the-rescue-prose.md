@@ -290,6 +290,8 @@ He goes straight up the expensive suit.
 
 Karim headbutts him on the chin, purrs like a failing hard drive, and then turns his attention to the keyboard.
 
+> **You got: +1 Familiar.**
+
 **He's going to sit on it.**
 
 → [Grab him!](#grab-him) *(roll)*  
