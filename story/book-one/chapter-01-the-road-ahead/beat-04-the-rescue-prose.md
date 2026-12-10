@@ -292,7 +292,7 @@ Karim headbutts him on the chin, purrs like a failing hard drive, and then turns
 
 **He's going to sit on it.**
 
-→ [Grab him!](#caught)  
+→ [Grab him!](#grab-him) *(roll)*  
 → [Let him. He's earned a sit down.](#production-is-down)  
 → [Offer him to Bobby.](#offer-him-to-bobby)
 
@@ -303,6 +303,15 @@ Karim headbutts him on the chin, purrs like a failing hard drive, and then turns
 "Don't you point that thing at me."
 
 *To be continued.*
+
+---
+
+## Grab him
+
+You lunge.
+
+→ [The roll succeeds](#caught)  
+→ [The roll fails](#production-is-down)
 
 ---
 

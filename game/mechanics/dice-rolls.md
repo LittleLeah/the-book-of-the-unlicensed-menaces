@@ -28,6 +28,16 @@ Permanent stats live on each character's sheet. See [Nadia](../../world/characte
 
 A player who takes every chance to get home reaches **HOME SAFE** a little under one time in four.
 
+## Catching Karim
+
+Beat 4. No stat; the target is **12**. The modifier depends on what Kristina took with her.
+
+| Kristina took | Modifier | Why | Chance of catching him |
+|---|---|---|---|
+| Monster | +4 | Wired. | 65% |
+| Coffee | +2 | She is actually watching Karim. | 55% |
+| Crochet (still sober-ish) | -1 | She is in no state to pay attention. | 40% |
+
 ## Open questions
 
 - What other stats does Kristina have?

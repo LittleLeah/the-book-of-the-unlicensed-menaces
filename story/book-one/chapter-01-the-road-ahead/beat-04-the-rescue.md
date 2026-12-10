@@ -64,11 +64,11 @@ Karim is heading for Crowley's keyboard.
 
 | Choice | What happens |
 |---|---|
-| **Grab him** | If Kristina catches him in time, production stays up. |
+| **Grab him** | Dice roll. If Kristina catches him in time, production stays up; if not, he takes it down. See [Dice Rolls](../../../game/mechanics/dice-rolls.md#catching-karim). |
 | **Let him** | He flops on the keyboard and takes down production. |
 | **Offer him to Bobby** | Bobby will not touch him. |
 
-How the catch is resolved, and what happens after Bobby refuses, are not yet decided.
+What happens after Bobby refuses is not yet decided.
 
 ## Butterfly effect
 
@@ -81,7 +81,6 @@ If Karim is caught, there is no INC-002, and Chomper is noticed early while stil
 
 ## Open design questions
 
-- Is catching Karim a dice roll, and with which stat and target?
 - What happens after "Offer him to Bobby"?
 - Where did Bobby get the authorisation token? Proposed: he won it off Crowley in a card game.
 - What is the way from the library into Hell?
