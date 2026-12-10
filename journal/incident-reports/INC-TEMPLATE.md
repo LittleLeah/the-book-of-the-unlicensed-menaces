@@ -1,66 +1,37 @@
-# INC-[NUMBER] — [Incident title]
+**BOBBY'S HUNTERS' JOURNAL**
 
-**Archive:** Bobby Singer's Hunters' Journal  
-**Date / story position:** [Date, chapter, or "Undetermined"]  
-**Location:** [Realm, site, and relevant sub-location]  
-**Status:** [Open / Monitoring / Resolved / Archived]  
-**Classification:** [Short incident category]  
-**Severity:** [Optional; use only if meaningful]
+*Bobby's archive copy of Hell's official incident record.*
 
-## Summary
+INC [HELL-SYSTEM NUMBER]
 
-[One concise paragraph describing what happened and why this incident matters. Keep confirmed facts separate from assumptions.]
+# **[INCIDENT TITLE]**
 
-## Initial conditions
+INFERNAL INCIDENT RECORD · [CLASSIFICATION / STATUS]
 
-[What was happening immediately before the incident? Include relevant context and known triggers.]
+**Location:** [Realm, site, and relevant sub-location]
 
-## Incident chronology
+**Incident type:** [Short category]
 
-1. [First confirmed event.]
-2. [Next event.]
-3. [Continue in chronological order. Note parallel events separately where needed.]
+**Individuals involved:** [Known individuals or entities]
 
-## People, entities, and organisations involved
+**Initial cause:** [Known cause, or Unknown. Include clearly labelled possibilities only if useful.]
 
-- **[Name]:** [Role, actions, and relevant knowledge.]
-- **[Name]:** [Role, actions, and relevant knowledge.]
+**Infrastructure impact:** [Known impact, Unknown, or Not applicable.]
 
-## Cause and mechanism
+**[Relevant operational status]:** [Status, if applicable.]
 
-- **Confirmed cause:** [What is established, or "Unknown."]
-- **Mechanism:** [How the incident occurred, if known.]
-- **Contributing factors:** [Relevant circumstances.]
-- **Working theories:** [Clearly label anything not yet confirmed.]
+**[Subject / affected party] status:** [Current status.]
 
-## Impact and consequences
+**Recovery status:** [Pending / In progress / Complete / Not applicable.]
 
-- **People / creatures affected:** [Known effects.]
-- **Damage or disruption:** [Physical, magical, infrastructural, administrative, relational, or other consequences.]
-- **Ongoing risks:** [What may still happen as a result.]
-- **Follow-up required:** [Actions, investigations, repairs, or decisions.]
+**Assigned investigator:** [Name or Unassigned]
 
-## Response and resolution
+*Bobby's handwritten notes:*
 
-[Who responded, what they did, what worked or failed, and how the incident ended. If unresolved, state the current situation.]
+"[Bobby's concise first-person account. Preserve his voice, observations, dry humour, and uncertainty. This is an in-universe note, not a formal summary.]"
 
-## Evidence and supporting artefacts
+*Later annotation, [handwriting / name if known]:*
 
-- [Links to maps, photographs, messages, forms, logs, witness accounts, or related records.]
-- [If none are available, say so.]
+"[Later comment, correction, witness note, or response.]"
 
-## Witness accounts and notes
-
-> [Optional direct witness statement. Attribute it clearly.]
-
-[Additional observations. Keep personal commentary distinguishable from the factual account.]
-
-## Outstanding questions
-
-- [Unanswered question.]
-- [Unverified detail.]
-- [Continuity point that must remain open.]
-
-## Later annotations
-
-*Reserved for subsequent witness accounts, corrections, addenda, and developments. Preserve the original report; date and attribute additions.*
+— [Attribution]
