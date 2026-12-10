@@ -167,7 +167,6 @@ He writes it down. It takes both sides of the paper. Then he takes the cookie in
 "You're all right," he tells her. "I'm Syslog."
 
 > **You got: the wifi password.**  
-> **+1 relationship with Syslog**  
 > **+2 relationship with Syslog**
 
 → ["So who's that in the corner?"](#polling) *(only if she noticed him)*  

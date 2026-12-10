@@ -304,7 +304,12 @@ Karim headbutts him on the chin, purrs like a failing hard drive, and then turns
 
 "Don't you point that thing at me."
 
-*To be continued.*
+Bobby puts both hands behind his back.
+
+While you were negotiating, Karim has got one paw on the space bar.
+
+→ [Grab him!](#grab-him) *(roll)*  
+→ [Let him. You tried.](#production-is-down)
 
 ---
 
