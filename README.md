@@ -11,6 +11,7 @@ We are building the world first. This repository separates established canon fro
 - **[story/](story/)** — book outlines, chapters, scenes, and branching narrative.
 - **[game/](game/)** — interactive mechanics and game-system design.
 - **[journal/](journal/)** — the in-universe journal, artefacts, and visual direction.
+- **[secrets/](secrets/)** — Easter eggs, achievements, hidden outcomes, and secret endings, with their unlock conditions.
 - **[production/](production/)** — planning, open questions, and project history.
 
 ## Working principles
