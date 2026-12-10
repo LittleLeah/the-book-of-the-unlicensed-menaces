@@ -16,6 +16,11 @@ Bobby keeps the library and acts as a lore consultant. Its collections include h
 
 Bobby's knowledge is extensive but not omniscient. He helps people investigate rather than handing them a complete explanation.
 
+## The printer
+The library has a printer that had never printed anything, until it printed Hell's record of [INC-001](../../journal/incident-reports/INC-001-the-unregistered-arrival/README.md), the first incident Hell has ever had. Bobby put the page in his journal and added his own notes to it.
+
+Bobby does not work for Hell or for Crowley.
+
 ## Connections
 A door at the back of the library opens onto a corridor in the Academy's restricted archives. The connection is peculiar, poorly documented, and disputed by the people who might be responsible for it.
 

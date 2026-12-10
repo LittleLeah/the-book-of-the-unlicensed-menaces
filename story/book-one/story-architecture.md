@@ -25,7 +25,7 @@ The unfamiliar road is later connected to the ancient dragon-road network, but n
 
 The **HOME SAFE** route is a genuine secret ending: Nadia turns around successfully and gets home. She never arrives in Hell, Bobby is not involved, Kristina is never summoned, and the main adventure does not begin. See [Beat 1 — The Road Diversion](chapter-01-the-road-ahead/beat-01-road-diversion.md) for the exact decision flow and [EE-001 — Home Safe](../../secrets/easter-eggs/EE-001-home-safe.md) for its unlock conditions.
 
-On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival and contacts Kristina because Nadia needs her specifically. The intended exchange is:
+On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival when a printer in his library, which has never printed anything before, prints Hell's INC-001 with Nadia's name on it. He does not work for Hell. He contacts Kristina because Nadia needs her specifically. The intended exchange is:
 
 - Bobby: "It's Nadia."
 - Kristina: "Where is she?"

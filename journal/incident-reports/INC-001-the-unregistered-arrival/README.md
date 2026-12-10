@@ -22,11 +22,13 @@ INFERNAL INCIDENT RECORD · CLASSIFICATION PENDING
 
 **Recovery status:** Pending.
 
-**Assigned investigator:** Bobby Singer
+**Assigned investigator:** Unassigned
 
 *Bobby's handwritten notes:*
 
-"A living human crossed an ancient boundary, arrived in Hell by car, and subsequently went missing inside the reception department.
+"Oh, for Christ's sake. Me, then.
+
+A living human crossed an ancient boundary, arrived in Hell by car, and subsequently went missing inside the reception department.
 
 Nobody has any idea how she got here.
 
