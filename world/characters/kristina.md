@@ -37,6 +37,16 @@ The three children are affectionately nicknamed **the Goblin Pack** as a group, 
 - **Bobby:** A trusted, steady presence. Bobby values Kristina as a person, not for a title or a destiny.
 - **Dragons:** Her relationship with dragon communities develops through trust, work, and mutual choices rather than ancestry or entitlement.
 
+## Romance
+The player chooses whether Kristina has a romance, and with whom:
+
+- **Dean Winchester**
+- **Sam Winchester**
+- **Markiplier** (Mark)
+- **No romance**, which is a valid choice of its own
+
+Crowley is deliberately **not** one of her options: he is a mix of several men the author knows.
+
 ## Long-term character direction
 Kristina may eventually become Dragon Queen, also associated with the title **Kristina of the Mended Wings**. This is earned, not inherited or foretold. She helps restore a fractured dragon civilisation and its communities, archives, sanctuaries, relationships, and connections between realms.
 
