@@ -7,8 +7,9 @@ This repository is the source of truth for **The Book of the Unlicensed Menaces*
 1. Read `CANON.md` first. It contains the authoritative high-level canon and its approval rule.
 2. Read `world/cosmology.md` when working on realms, nano-realms, Interdimensional Space, cross-reality connections, or the dragon-road mystery. Read the relevant files under `world/` before writing or changing anything involving a character, realm, creature, place, organisation, or piece of lore.
 3. For story work, read `story/book-one/outline.md` and the relevant chapter files.
-4. For interactive mechanics, read the relevant files under `game/mechanics/`.
-5. For journal pages and artefacts, read the relevant files under `journal/`.
+4. For interactive mechanics, read the relevant files under `game/`.
+5. For secrets, hidden outcomes, achievements, and Easter eggs, read `secrets/README.md` and the relevant entry under `secrets/easter-eggs/`.
+6. For journal pages and artefacts, read the relevant files under `journal/`.
 
 Do not assume a conversation summary overrides the repository. If a conversation appears to contradict the repository, flag the discrepancy and ask which version should win.
 
@@ -36,6 +37,15 @@ Do not assume a conversation summary overrides the repository. If a conversation
 - Preserve the original official record when adding later information; never rewrite Bobby's annotations as if they were part of Hell's formal report.
 - Archived INCs are part of the journal's in-universe historical record and should be considered when writing later chapters, tracking continuity, consequences, recurring chaos, and character accountability.
 - When a later event refers to an earlier incident, consult its archived copy rather than relying on memory or a loose summary.
+
+## Secrets and Easter eggs
+
+- Store secrets, Easter eggs, achievements, and optional endings under `secrets/`, with one Markdown file per distinct entry under `secrets/easter-eggs/`.
+- Maintain `secrets/README.md` as the index. Every entry must state its exact unlock conditions, outcome, status, and continuity effects.
+- Conditions must be explicit and testable. Do not invent dice systems, target numbers, modifiers, probabilities, hidden flags, or thresholds before they have been agreed.
+- A secret ending may genuinely end the story or bypass the main adventure. Do not force every branch back onto the main route unless that reconvergence has been deliberately designed.
+- Keep secret outcomes consistent with the story and game-design files. A choice that prevents an event must also prevent the downstream incidents, alerts, and character encounters that depend on that event.
+
 ## Core creative constraints
 
 - Kristina is the protagonist. Nadia is her companion and co-conspirator, not the main character.
