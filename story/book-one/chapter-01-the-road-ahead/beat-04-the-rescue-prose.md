@@ -148,11 +148,11 @@ Bobby nods, and holds the door for you.
 
 ## Crochet
 
-You take your crochet. Then you dig out a spare hook.
+You take your crochet. Then you dig out a spare hook and a second ball of yarn.
 
 "Who's that for?"
 
-"Nadia. She's not allowed to touch anything of mine."
+"Nadia. It's not really a two-person job, so she gets her own."
 
 Bobby nods as if that makes sense.
 

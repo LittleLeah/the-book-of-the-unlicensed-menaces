@@ -22,6 +22,6 @@ What she takes depends on the player's choice in Beat 4. She always takes one fo
 |---|---|
 | Monster ×2 | Beat 4, choosing the Monster |
 | Flask of coffee ×2 | Beat 4, choosing coffee |
-| Crochet and a spare hook | Beat 4, choosing the crochet |
+| Crochet, plus a hook and yarn for Nadia | Beat 4, choosing the crochet |
 | Paracetamol | Beat 4, going to get her glasses, water and paracetamol |
 | Familiar: [Karim](../../world/creatures/karim.md) (+1) | Beat 4, when he gets out of the bag |
