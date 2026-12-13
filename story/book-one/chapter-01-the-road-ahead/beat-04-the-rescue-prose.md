@@ -302,7 +302,7 @@ Hell has a front desk for this sort of thing.
 
 The receptionist looks as if she has been having a very bad night. Her eyes keep flicking between her screen and the empty space beside the desk.
 
-"The human," he says. "She was right here. The first live human ever to come through reception, and now she's—"
+"The human," she says. "She was right here. The first live human ever to come through reception, and now she's—"
 
 "Missing," Bobby says. "We know."
 
