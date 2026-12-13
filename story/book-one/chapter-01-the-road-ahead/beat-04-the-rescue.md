@@ -84,7 +84,7 @@ Bobby leads Kristina through the Library's route into Hell. They arrive at Infer
 
 Bobby presents his exceptional authorisation token.
 
-The receptionist recognises it immediately. Only select entities carry a token of this level, and its authority is far beyond anything reception is equipped to assess or override. The receptionist does not treat it as an ordinary visitor pass, nor does it grant Bobby and Kristina unrestricted access.
+The receptionist, a woman, recognises it immediately. Only select entities carry a token of this level, and its authority is far beyond anything reception is equipped to assess or override. The receptionist does not treat it as an ordinary visitor pass, nor does it grant Bobby and Kristina unrestricted access.
 
 Unsure what else to do, the receptionist follows procedure and summons a demon escort. The escort is assigned to take Bobby and Kristina directly to the infrastructure hub, where the missing-human incident is being handled.
 

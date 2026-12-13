@@ -300,7 +300,7 @@ He checks that you are still behind him.
 
 Hell has a front desk for this sort of thing.
 
-The receptionist looks as if he has been having a very bad night. His eyes keep flicking between his screen and the empty space beside the desk.
+The receptionist looks as if she has been having a very bad night. Her eyes keep flicking between her screen and the empty space beside the desk.
 
 "The human," he says. "She was right here. The first live human ever to come through reception, and now she's—"
 
@@ -308,13 +308,13 @@ The receptionist looks as if he has been having a very bad night. His eyes keep 
 
 The receptionist looks at Bobby, then at the token Bobby takes from his pocket.
 
-His expression changes.
+Her expression changes.
 
 "Where did you—"
 
 "Not important. We need to find her."
 
-The receptionist does not take the token from him. He barely seems willing to touch it. Whatever its exact permissions, he recognises that it belongs to a level of authority far above reception.
+The receptionist does not take the token from him. She barely seems willing to touch it. Whatever its exact permissions, she recognises that it belongs to a level of authority far above reception.
 
 "I'll have to get an escort."
 
