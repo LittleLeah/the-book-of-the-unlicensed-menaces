@@ -98,7 +98,9 @@ Karim has remained concealed in Kristina's bag throughout Beat 4 and the journey
 Karim makes a beeline for the nearest keyboard. Syslog is the person at the keyboard and attempts to catch him.
 
 - **If Syslog catches Karim:** production stays up. The later monitoring state allows Chomper to be noticed while it is still small.
-- **If Syslog misses, or the player lets Karim reach the keyboard:** Karim takes production down. This creates the next Hell incident, unlocks [EE-013 — Change Request Denied](../../../secrets/easter-eggs/EE-013-change-request-denied.md), and means monitoring is restored only partially. Chomper's packet-eating goes unnoticed until the problem is much larger in Chapter 3. Crowley gives an involuntary, low growl when production goes down.
+- **If Syslog misses, or the player lets Karim reach the keyboard:** Karim takes production down, creating [INC-002 — The Keyboard Incident](../../../journal/incident-reports/INC-002-the-keyboard-incident/README.md) and unlocking [EE-013 — Change Request Denied](../../../secrets/easter-eggs/EE-013-change-request-denied.md). Chomper's packet-eating goes unnoticed until the problem is much larger in Chapter 3. Crowley gives an involuntary, low growl when production goes down.
+
+The existing INC-002 archive currently records monitoring as **"Restored. All green."** The later Chomper blind spot must be explained consistently with that record; do not silently change the archived incident report.
 
 The catch attempt is now Syslog's, not Kristina's. The existing item modifiers were designed for Kristina as the catcher and must not be transferred to Syslog without redesign. See the open mechanics question below.
 
