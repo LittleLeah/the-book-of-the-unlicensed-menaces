@@ -210,8 +210,6 @@ He hands your phone back.
 
 > **+1 relationship with Syslog.**
 
-Your phone is on three percent.
-
 ---
 
 ## A small configuration change
@@ -322,13 +320,22 @@ There are four hundred and twelve pictures, and you want to see every single one
 
 *Only if you still have the cookie.*
 
-Your phone is on three percent.
+Your phone is on three percent. Syslog notices.
 
-"I don't suppose you've got a charger?"
+"Want a charger?"
 
-Syslog opens a drawer. It contains every charger that has ever gone missing, from anyone, anywhere.
+He opens a drawer. It contains every charger that has ever gone missing, from anyone, anywhere.
 
 He finds yours on the first go.
+
+You look at the charger. Then at the cookie.
+
+→ [Trade the cookie for the charger](#the-charger)
+→ [Keep the cookie](#keep-the-cookie)
+
+---
+
+## The charger
 
 You offer him the cookie.
 
@@ -338,7 +345,15 @@ He takes it in both hands, like it's a baby bird.
 
 > **Phone charged. +2 relationship with Syslog. Cookie lost.**
 
-If you do not have the cookie, the phone connection and conversation have already earned +1 relationship with Syslog.
+---
+
+## Keep the cookie
+
+You tuck it away.
+
+Syslog slides the charger back into the drawer.
+
+You have already earned +1 relationship with him.
 
 ---
 
