@@ -55,7 +55,7 @@ The door opens onto a warm room full of humming cabinets.
 
 It is also full of demons. Horns, black T-shirts, lanyards, mugs that have seen things. They are gathered around screens and terminals, talking quietly. Someone has their hooves up on a desk.
 
-Nobody has noticed you yet.
+Most of the team haven't noticed you yet. At the far end of the floor, Crowley is already there, jaw set, dealing with the situation on his screens.
 
 It is a quiet shift. Everything appears to be working.
 
