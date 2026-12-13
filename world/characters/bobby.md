@@ -25,6 +25,15 @@ Bobby was in their lives before any of this, but he is not family. He and Crowle
 
 He calls people "idjit".
 
+## Crowley and the Winchesters
+- Crowley calls Dean Winchester **“Squirrel”** and Sam Winchester **“Moose.”** Preserve these nicknames in dialogue and in Crowby's notes or annotations when referring to Crowley.
+- Nadia's established nickname for Crowley is **“King Broomstick Up His Arse.”** Kristina finds it hilarious and cackles rather than reprimanding Nadia.
+- Crowley objects: **“THAT IS NOT MY TITLE.”**
+- Bobby's agreed response in the related incident-report exchange is: **“Could be worse. Could be false.”**
+- When Crowley later demands, **“WHY DID NOBODY TELL ME?”**, Bobby answers: **“We did. Idjit.”**
+
+These lines should retain their exact wording when used. Bobby's annotations remain distinct from Hell's formal incident record.
+
 ## Character constraints
 - Bobby is not the Academy's teacher.
 - He should not solve every mystery or explain the entire cosmology at once.
