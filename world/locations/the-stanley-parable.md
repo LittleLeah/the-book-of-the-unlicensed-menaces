@@ -8,25 +8,37 @@ canon: false
 **Parent realm:** Hell
 
 ## Overview
-A location within Hell that the women somehow discover: a narrative pocket dimension where a Narrator tries to control their route and assign them a predetermined ending. It is a nod to *The Stanley Parable* and to Markiplier playing it. Stanley himself is not present.
 
-Working title for the chapter: *The Stanley Parable: Infernal Edition*.
+A location within Hell that Kristina and Nadia somehow discover: a narrative pocket dimension where a Narrator tries to control their route and assign them a predetermined ending. It is inspired by *The Stanley Parable* and Markiplier's playthrough. Stanley himself is not present.
+
+The detailed proposed chapter structure is in [Chapter 2 — Narrative Compliance](../../story/book-one/chapter-02-narrative-compliance.md).
 
 ## Areas and rooms
-- **The broom closet:** where the visit is meant to end up, until Castiel smashes it with his wings.
-- **The exit:** a sign reads "EXIT — DO NOT USE", with a handwritten "Seriously. We mean it."
-- **The Department of Narrative Compliance:** endless desks, forms and bureaucracy, revealed by investigating the exit sign.
+
+- **The office floor:** An ordinary-looking office environment with several rooms to explore. The player may investigate or leave; no individual room is mandatory.
+- **The broom closet:** An optional small closet containing cleaning supplies and an ordinary yellow bucket. The bucket is not essential to the main story.
+- **The lever room:** A discoverable room containing a large red lever labelled **RELEASE THE EMPLOYEES**. Pulling it is optional and causes an operational disruption.
+- **The exit:** A sign reads "EXIT — DO NOT USE", with a handwritten "Seriously. We mean it."
+- **The Department of Narrative Compliance:** An optional exploration route through an enormous bureaucratic office. Its records may reveal that the Narrator is constrained by an assigned role.
 
 ## Inhabitants and staff
-- **The Narrator:** untrustworthy, and his rules do not have to be obeyed. He is frightened of the Department of Narrative Compliance and may be trapped in the system too.
+
+- **The Narrator:** Initially composed, confident and dryly humorous. He attempts to guide the protagonists through a predetermined story. He is uncomfortable with the Department and may himself be bound by its system. His possible liberation is an optional storyline; the women do not choose his future for him.
+- **Castiel:** Arrives intending to help. His wings physically damage the narrative environment because he does not understand its structure. His intent is not malicious.
+- **Karim:** Accompanies Kristina and becomes attached to Castiel.
 
 ## Atmosphere and peculiarities
+
 - The humour comes from the women refusing to cooperate with a story that insists it knows better.
-- Tea unexpectedly stabilises the dimension.
+- Hidden Markiplier references are discoverable through specific optional actions; there is no collection counter or requirement to find them all.
+- Tea has an unexpected stabilising effect on the dimension. It must not be the sole reward of an optional discovery if it is required for the main escape.
 
 ## Connections
-- Leaving involves an Infernal Exit Permit, which the Narrator eventually signs with considerable reluctance.
+
+- The main escape route must work without investigating the Department, freeing the Narrator, taking the bucket, pulling the lever or discovering any Easter egg.
+- An Infernal Exit Permit remains a possible story element; its precise role is unresolved.
 - Possible mystery seed: a door briefly opens onto somewhere else, and something on the other side seems to look back.
 
 ## Story appearances
-- Book One, Chapter 2 — [Narrative Compliance](../../story/book-one/story-architecture.md#2-narrative-compliance) (in development).
+
+- Book One, Chapter 2 — [Narrative Compliance](../../story/book-one/chapter-02-narrative-compliance.md) (in development).
