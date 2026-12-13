@@ -3,11 +3,185 @@ status: developing
 canon: false
 ---
 
-# Narrative Compliance
+# Chapter 2 — Narrative Compliance
+
+> **Working design document.** This is a proposed chapter structure, not locked canon or a final scene script. Optional routes, secrets, achievements and the Narrator's possible liberation remain optional. See the global progression rule in [CANON.md](../../CANON.md#optional-content-and-main-story-progression).
 
 ## Purpose
-## Narrative
-## Choices and branches
-## Consequences and state changes
-## Journal artefacts
-## Continuity notes
+
+Kristina and Nadia discover a narrative pocket dimension inside Hell, inspired by *The Stanley Parable* and Markiplier's playthrough. Stanley himself is not present.
+
+A Narrator assumes he is guiding a conventional story with two employees. Kristina and Nadia gradually demonstrate that they are not interested in following his script. The comedy comes from their curiosity, their friendship, their willingness to press suspicious buttons, and the Narrator's increasingly desperate attempts to maintain narrative order.
+
+The chapter has a complete main-story route. Optional exploration can add jokes, discoveries, achievements, consequences and relationships, but no optional discovery, secret, item, achievement, room or companion route may be required to escape or understand the main storyline.
+
+## Proposed beat lineup
+
+### 1. The Door in the Palace Corridor
+
+Crowley escorts Bobby, Kristina and Nadia through the Infernal Palace while delivering a long rules-and-regulations lecture. Several similar dark wood doors line the corridor. One is subtly different, but not conspicuously magical or labelled as dangerous.
+
+Kristina tries to ask Crowley about it. He does not hear her. She gets Nadia's attention; they exchange a silent look and stop listening.
+
+The player can:
+- Open the unusual door and investigate.
+- Keep following Crowley.
+
+Opening the door reveals an ordinary-looking office hallway: fluorescent lights, computers, no visible people. Kristina puts Karim back in the bag; the women step through and the door quietly closes. The Narrator begins speaking.
+
+If the player follows Crowley, the opportunity to find the door must remain available later. This first choice is not a one-time trap.
+
+### 2. Welcome to Your New Office
+
+The Narrator begins composed, confident and dryly humorous. He believes the situation is a normal office story with a minor administrative irregularity: two protagonists instead of one.
+
+His introduction includes the new office, their desks and the expectation that they will go to work. He asks both women to proceed down the hallway. He does not yet know what sort of people he is dealing with.
+
+### 3. The Office Floor
+
+The women can explore the office floor before finding the broom closet. Possible destinations include:
+- Open-plan office.
+- Meeting room.
+- Manager's office.
+- Break room.
+- Other ordinary office spaces and small environmental details.
+
+The Narrator comments on their choices and assumes they are within the expected story. The player can leave a room whenever they wish. No room is compulsory merely because it contains a clue or joke.
+
+The Markiplier references described below are distributed through the environment and are discoverable only through specific player actions.
+
+### 4. The Broom Closet and the Bucket
+
+The broom closet is an ordinary small closet containing a broom, mop and cleaning supplies. It is not the required destination and is not highlighted as important.
+
+On first entering, the Narrator describes it as unremarkable and suggests they leave. The initial choices are to leave or stay and explore. Only if the player stays does the yellow bucket become noticeable.
+
+The player may inspect the bucket, pick it up, inspect other supplies or leave. Every interaction keeps an option to leave. If picked up, the ordinary bucket becomes an inventory item and travels with the player. It is not magical or secretly essential.
+
+The Narrator's irritation grows only if the player persists:
+- "There is no reason to pick up the bucket."
+- "I really must insist that you put the bucket down."
+- "The bucket is not part of the story."
+- Eventually: "WHY ARE YOU STILL CARRYING THE BUCKET?"
+
+If the bucket is not taken, there is no later handback scene. Nothing in the main story depends on it.
+
+### 5. Hidden Markiplier References
+
+Four optional references are hidden in the office. Each requires the player to choose to investigate the relevant object or interaction:
+
+1. **Onboarding video:** Find an old computer and turn it on. A recording begins, "Hello everybody, my name is Markiplier—" The Narrator interrupts and shuts it down as unapproved onboarding material.
+2. **Visitor register:** Find the visitor log and choose to open/read it. One entry says "Mark Fischbach — Visitor." If asked, the Narrator refuses to discuss him.
+3. **Bucket ownership:** Pick up the bucket and inspect its underside. A battered label reads "PROPERTY OF MARK FISCHBACH" / "DO NOT REMOVE FROM PREMISES." The Narrator reacts with disproportionate alarm.
+4. **Welcome mat:** Choose to inspect an ordinary welcome mat. It reads: "HELLO EVERYBODY, MY NAME IS WELCOME."
+
+There is no objective, counter, progress display, hint or pressure to find all four. Each discovery is its own small surprise. Missing any or all of them has no effect on main-story progression.
+
+The achievement rules are documented in [EE-015 — Gremlin Archaeologist](../../secrets/easter-eggs/EE-015-gremlin-archaeologist.md) and [EE-016 — Senior Gremlin Archaeologist](../../secrets/easter-eggs/EE-016-senior-gremlin-archaeologist.md).
+
+**Yoga with Friends is reserved for Chapter 4** and is not a Chapter 2 reference.
+
+### 6. The Release-the-Employees Lever
+
+A separate discoverable room contains a large red lever labelled **RELEASE THE EMPLOYEES**.
+
+The player may inspect it, ask the Narrator about it, pull it or leave it alone. Pulling it releases the employees and causes an operational disruption: alarms announce that the employees have been released, computers shut down or become unavailable, doors open, and employees scatter.
+
+The Narrator tries to warn the player, but the achievement notification appears outside his narrative control. He does not understand what achievements are or why the system is announcing them.
+
+The lever is optional. Not pulling it does not block the story. See [EE-017 — FREEDOM!](../../secrets/easter-eggs/EE-017-freedom.md) and the separate [Chapter 2 incident proposals](../../production/chapter-02-incident-proposals.md).
+
+### 7. Castiel Arrives
+
+Castiel arrives because he has identified a problem and sincerely wants to help. He does not understand the pocket dimension's rules or structure. When its walls prevent him reaching the women, he uses his wings to get through.
+
+The damage is physical and substantial: walls, ceilings and corridors tear or distort. He has no malicious intent and is not trying to destroy the place. His attempt to help creates a larger problem.
+
+The women are delighted by the mayhem. The Narrator is horrified and has no prepared commentary. Castiel remains sincere, observant and compassionate; he is not stupid or the butt of the joke.
+
+This is a distinct incident from the employee release. See the separate incident proposals.
+
+### 8. Karim Chooses His Person
+
+Karim emerges from the bag and decides Castiel is his person. He climbs him, grooms him, settles on his shoulder and expects to be picked up whenever Castiel puts him down.
+
+Castiel is puzzled by some of the cat's behaviour but accepts it. The women treat Karim's grooming, demands for uppies, foul breath and occasional flatulence as ordinary cat behaviour. Castiel never shames Karim.
+
+Preserve the sincere exchange:
+
+> **Castiel:** "I think he trusts me."
+>
+> **Nadia:** "Yeah. He does."
+>
+> *Karim farts.*
+>
+> **Castiel:** "I trust him too."
+
+The Narrator is the one who finds this arrangement inexplicable.
+
+### 9. The Narrator Tries to Recover
+
+The Narrator attempts to restore the office and resume the story. The reconstruction is imperfect: rooms and objects return in the wrong places, doors lead somewhere unexpected, and the environment behaves inconsistently.
+
+Castiel offers to help repair the damage. The Narrator is understandably reluctant to let the angel near anything structural.
+
+Let the women explore the consequences and choose what to investigate. Do not send them directly into the Department before the Narrator has had a chance to pretend he is back in control.
+
+### 10. The Department of Narrative Compliance — Optional Route
+
+The Department is an enormous bureaucratic office: endless desks, forms, filing cabinets, counters and waiting areas. Its plaque reads **DEPARTMENT OF NARRATIVE COMPLIANCE**, with smaller text about ensuring every story reaches its intended conclusion.
+
+The Narrator becomes noticeably uncomfortable and tries to discourage the women from investigating. The Department may reveal that he is not the all-powerful author of the story. His assigned role, identity and permitted behaviour may be constrained by the system.
+
+This is an optional exploration route. The player may leave without investigating the Department and continue the main story.
+
+If the women discover that the Narrator is trapped in an assigned role, they may choose to help free him. The emotional point is not merely releasing him from a job; it is giving him the ability to decide who and what he wants to be.
+
+The women must not choose his new identity for him or replace one set of instructions with another. They remove the restriction; the decision belongs to him. He may choose to narrate, explore, tell different stories, stay, join them if invited, decline the invitation, or not know yet.
+
+Freeing the Narrator is not a transaction, recruitment reward or requirement. If the player does not investigate or does not help, he remains in his assigned role and the main story continues normally. If invited to join, he decides for himself.
+
+### 11. Breaking Narrative Control — Main Route
+
+The main story reaches its turning point without requiring the Department, the Narrator's liberation, the bucket, the lever, any Markiplier reference or any achievement.
+
+Kristina and Nadia refuse to accept the Narrator's predetermined ending. Castiel's sincere perspective may help expose the simple contradiction in trying to force people through a story they do not choose. His kindness and willingness to listen contribute to the solution, but he does not suddenly understand every mechanism or solve the dimension by force.
+
+The exact scene mechanics remain open. The route must work whether or not the optional Department storyline was explored.
+
+### 12. Getting Out
+
+The women escape the narrative pocket dimension. Tea has an unexpected stabilising effect on the environment, but access to an optional room or discovery must not become the sole way to leave. If tea remains part of the main escape, it must be available on a non-optional route or have an alternative.
+
+An Infernal Exit Permit and the Narrator's signature remain possible story elements, but the permit must not require the player to investigate the Department or free the Narrator. The precise exit mechanism remains to be designed.
+
+A door may briefly open onto somewhere else, and something on the other side may seem to look back. This is an optional or closing mystery seed, not an explanation of the wider cosmology.
+
+## Global player-agency guardrails
+
+- The main route must be completable without exploring every room, finding any Markiplier reference, taking the bucket, pulling the lever, visiting the Department, freeing the Narrator or unlocking any achievement.
+- Optional discoveries reward curiosity; they do not punish the player for leaving them alone.
+- Do not display progress counters, undiscovered-secret prompts or reminders that the player missed optional content.
+- Choices may have consequences. A skipped event simply does not happen, and its dependent rewards or later interactions do not occur.
+- The Narrator cannot control achievement notifications. Achievements exist outside his narrative system.
+- The women may help the Narrator because he deserves agency, not because they expect him to join or provide something in return.
+- Kristina remains the protagonist. Nadia is her companion and co-conspirator; both retain their personalities and agency.
+
+## Proposed achievements and related secrets
+
+- [EE-015 — Gremlin Archaeologist](../../secrets/easter-eggs/EE-015-gremlin-archaeologist.md)
+- [EE-016 — Senior Gremlin Archaeologist](../../secrets/easter-eggs/EE-016-senior-gremlin-archaeologist.md)
+- [EE-017 — FREEDOM!](../../secrets/easter-eggs/EE-017-freedom.md)
+- [EE-018 — Return to Sender](../../secrets/easter-eggs/EE-018-return-to-sender.md)
+
+All four are proposals, not established canon.
+
+## Open design questions
+
+- Exact office-floor layout and the placement of the four hidden references.
+- Exact timing of Castiel's arrival relative to the lever and broom-closet discoveries.
+- The detailed structure and records of the Department.
+- How the Narrator's assigned identity is constrained, and the exact way the women can offer him freedom without deciding his future.
+- The main escape mechanism, including how tea stabilises the dimension without becoming an optional progression gate.
+- Whether the Infernal Exit Permit remains part of the main route, and how it can be obtained without visiting the Department or freeing the Narrator.
+- The exact form of the closing mystery seed.
