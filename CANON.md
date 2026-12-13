@@ -90,6 +90,22 @@ Nano-realms may connect to other realms or nano-realms through Interdimensional 
 - Decisions made on another character's behalf should feel narratively motivated, not like arbitrary character switching.
 - Characters retain their own personalities, knowledge, motivations and agency. The player makes decisions for them only within the scope established by the narrative.
 
+### Optional Content and Main-Story Progression
+
+No optional discovery may be the sole source of information, an item, or an ability required to complete the main storyline.
+
+The following rules apply across all chapters:
+
+- Optional content may enrich the story, reveal lore, create relationships, unlock achievements and introduce additional consequences, but must never gate main-story progression.
+- Any information, item or ability essential to completing the main storyline must be obtainable through a non-optional route or an alternative means.
+- Skipping optional content must never make the main storyline impossible to complete.
+- Players must not be required to investigate every location, discover every secret, complete every side quest, collect every item or recruit every companion.
+- Optional choices may have consequences. A player who skips an optional discovery may miss its rewards, information, relationships or later interactions. These consequences must not make the main storyline unwinnable.
+- Optional companion recruitment and character liberation must remain genuinely optional. The main storyline must be completable whether or not the player chooses to help them.
+- Different combinations of player choices must remain viable paths through the main storyline.
+
+Optional content exists to reward curiosity, not to punish its absence.
+
 ### Character Stats and Rolls
 
 - Character stats and dice rolls are core game mechanics.
