@@ -9,15 +9,39 @@ canon: false
 
 ---
 
-## A quiet shift
+## Down the corridor
 
-Meanwhile, a long way downstairs, Nadia has found a warm room full of humming cabinets.
+The corridor is warmer than the rest of the building. Somewhere behind the walls, something hums steadily.
 
-It is also full of demons. They have horns, black T-shirts with the sleeves cut off, and the look of people who have been on call since 1998. These are the ones who keep Hell's servers running.
+Your phone catches one bar of signal.
 
-It is a quiet shift. Somebody has their hooves up on a desk. Nobody has noticed her yet, so she has a moment to look around.
+Then two.
 
-→ [Have a look around](#look-around)
+Then none.
+
+You look at it.
+
+"Helpful."
+
+There are signs overhead. Most of them are perfectly ordinary. One points towards **INFRASTRUCTURE**.
+
+You follow it.
+
+---
+
+## The server room
+
+The door opens onto a warm room full of humming cabinets.
+
+It is also full of demons. Horns, black T-shirts, lanyards, mugs that have seen things. They are gathered around screens and terminals, talking quietly. Someone has their hooves up on a desk.
+
+Nobody has noticed you yet.
+
+It is a quiet shift. Everything appears to be working.
+
+You take a moment to look around.
+
+→ [Look around](#look-around)
 
 ---
 
@@ -25,20 +49,30 @@ It is a quiet shift. Somebody has their hooves up on a desk. Nobody has noticed 
 
 Cables. Cabinets. A calendar that stopped in 2003.
 
-→ [The roll succeeds](#the-corner)  
+There is a Perception check.
+
+→ [The roll succeeds](#the-corner)
 → [The roll fails](#just-cabinets)
 
 ---
 
 ## The corner
 
-Cables. Cabinets. A calendar that stopped in 2003.
+You notice an otherwise empty office chair in the corner.
 
-And in the corner, in an otherwise empty office chair, an inflatable demon. He has a lanyard of his own. He is very slightly deflated on one side.
+There is an inflatable demon sitting in it.
+
+He has a lanyard of his own. He is very slightly deflated on one side.
 
 Nobody else seems to find this worth mentioning.
 
-→ [Now get somebody's attention](#get-their-attention)
+You look at him for a moment.
+
+He squeaks gently in the air conditioning.
+
+<text-placeholder>
+
+→ [Go and talk to someone](#syslog)
 
 ---
 
@@ -46,87 +80,171 @@ Nobody else seems to find this worth mentioning.
 
 It's a server room. It looks like a server room.
 
-→ [Get somebody's attention](#get-their-attention)
+You are fairly sure you are in the right place.
+
+→ [Go and talk to someone](#syslog)
 
 ---
 
-## Get their attention
+## Syslog
 
-Nobody is going to offer. She'll have to start.
+You spot him a little further along.
 
-→ ["Hi. Sorry. Quick question."](#nobody-looks-up) *(only if she has no lanyard)*  
-→ [Pull up a chair and chat them up for the wifi password.](#chat-them-up) *(only if she has no password)*  
-→ [Offer the cookie. Ask for the wifi password.](#cookie-for-the-password) *(only if she has the cookie but no password)*  
-→ [Offer the cookie. Ask if anyone has a charger.](#cookie-for-a-charger) *(only if she has the cookie and the password)*  
-→ [Hold up your visitor's lanyard.](#the-auditor) *(only if she has the lanyard)*
+Burly. Short dark hair. A chipped horn. A really kind face.
 
----
+He looks up.
 
-## Chat them up
+Smiles.
 
-Nadia drags a chair over, sits on it backwards and asks the nearest demon how his night's going. He is burly, with short dark hair, a chipped horn and a really kind face.
+Oh.
 
-→ [The roll succeeds](#chatted-up)  
-→ [The roll fails](#crickets)
+Your brain, which has managed to get you across an interdimensional boundary and into Hell, is suddenly unable to produce a normal sentence.
 
----
+"Hi," you say.
 
-## Chatted up
+A beat.
 
-There is a long pause. It is possible nobody has ever asked him this.
+"Sorry. Um."
 
-"...Not bad," he says. "I'm Syslog, by the way." "Bit of a thing with a disk on Tuesday."
+He turns towards you, patient rather than suspicious.
 
-"Oh no. What happened?"
+"Hey. You all right?"
 
-Twenty minutes later there are four of them round her, she has a mug in her hand, somebody is showing her pictures of his hellhound, and the wifi password is written up her arm.
+"Mostly. I think."
 
-> **You got: the wifi password.**  
-> **+1 relationship with Syslog**
+His eyes flick down to your phone. The screen is still trying to connect.
 
-→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
-→ [Admire the hellhound](#the-hellhound)
+"You trying to get on HellNet?"
 
----
+"Trying. My phone keeps saying it is, and then it changes its mind."
 
-## The hellhound
+"Can I see?"
 
-Syslog gets his phone out. He has clearly been waiting a very long time for somebody to ask.
-
-The hellhound is the size of a small van. It has three rows of teeth, eyes like hot coals and, in this picture, a bobble hat.
-
-"Oh my *god*," Nadia says. "Look at his little face."
-
-"Right?" Syslog's whole face lights up. "Nobody gets it. They just see the teeth."
-
-Swipe. The hellhound asleep on his back with his paws in the air.
-
-Swipe. The hellhound looking very sorry, next to half a sofa.
-
-Swipe. Swipe. Swipe. There are four hundred and twelve pictures, and she wants to see every single one.
-
-→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
-→ ["Next one."](#the-reunion)
+You hand it over.
 
 ---
 
-## Crickets
+## The handshake
 
-"How's your night going?"
+Syslog turns the phone over once, then studies the screen.
 
-"Busy."
+"Ah."
 
-His hooves are on the desk. He does not move them.
+"That sounds ominous."
 
-→ [Give up and wait](#the-reunion)
+"It's not you. HellNet expects infernal credentials. Your phone can see the network, but it can't complete the authentication handshake."
+
+"Right."
+
+He glances at you.
+
+"That wasn't a criticism."
+
+"Good. I was about to apologise to it."
+
+He gives a small laugh and turns back to the phone.
+
+A few taps. A terminal window. A pause while he checks something.
+
+"Hang on."
+
+He creates a new guest network: a separate SSID, on an isolated VLAN, with outbound access and no route into production.
+
+He does it properly.
+
+He does it without asking anyone.
+
+"There."
+
+You look at the screen.
+
+**Connected.**
+
+"Oh! You fixed it!"
+
+"Yeah."
+
+"Just like that?"
+
+"Well, there were a few steps."
+
+"Thank you."
+
+"No problem."
+
+He hands your phone back.
 
 ---
 
-## Polling
+## A small configuration change
 
-"So who's that in the corner?"
+Across the room, Crowley looks up.
 
-"That's Polling."
+He has been watching the operational floor with the expression of a man who has already had a very long evening. His attention is now fixed on a new configuration event.
+
+"What did you just change?"
+
+Syslog looks at the screen.
+
+"Guest network."
+
+"There is no guest network."
+
+"There is now."
+
+Crowley's eyes narrow.
+
+"It's isolated."
+
+"I KNOW WHAT A VLAN IS, SYSLOG."
+
+Nobody moves.
+
+Crowley looks at you. Then at the phone in your hand. Then back at Syslog.
+
+"You gave an unregistered human access to HellNet?"
+
+"She's got a phone."
+
+"That is not an answer."
+
+"It's a separate network. No route to production."
+
+Crowley inhales through his nose.
+
+He is not reassured.
+
+---
+
+## Rude Guy
+
+If you met him at reception, you recognise him now.
+
+The well-dressed man from the corridor. The forehead incident.
+
+"Oh, it's you," you say. "Still got that broom up your arse?"
+
+A strangled noise comes from beside you.
+
+Crowley turns his head very slowly.
+
+"Syslog."
+
+"Sorry, sir."
+
+He is not sorry.
+
+---
+
+## The inflatable demon
+
+If you noticed the inflatable demon in the corner, you glance back towards him.
+
+"So who's that?"
+
+Syslog follows your gaze.
+
+"Oh. That's Polling."
 
 "What does he do?"
 
@@ -138,110 +256,61 @@ Every demon in the room becomes extremely interested in their own keyboard.
 
 Polling squeaks gently in the air conditioning.
 
-→ [Drop it. For now.](#the-reunion)
+You decide not to ask.
 
 ---
 
-## Alarms everywhere
+## The hellhound
 
-Meanwhile, a long way downstairs, Nadia has found a room where absolutely everything is screaming.
+At some point, Syslog gets his phone out.
 
-Red lights. Sirens. Every screen is black. Demons in black T-shirts are running between humming cabinets that have stopped humming, and one of them is shouting "WHO TOUCHED PROD?"
+He has clearly been waiting a very long time for somebody to ask.
 
-These are the ones who keep Hell's servers running. They are not having a good night.
+The hellhound is the size of a small van. It has three rows of teeth, eyes like hot coals and, in this picture, a bobble hat.
 
-→ ["Hi. Sorry. Quick question."](#nobody-looks-up) *(only if she has no lanyard)*  
-→ [Offer the cookie. Ask for the wifi password.](#cookie-for-the-password) *(only if she has the cookie but no password)*  
-→ [Offer the cookie. Ask if anyone has a charger.](#cookie-for-a-charger) *(only if she has the cookie and the password)*  
-→ [Hold up your visitor's lanyard.](#the-auditor) *(only if she has the lanyard)*
+"Oh my *god*," you say. "Look at his little face."
 
----
+"Right?" Syslog's whole face lights up. "Nobody gets it. They just see the teeth."
 
-## Nobody looks up
+Swipe.
 
-"Hi. Sorry. Quick question."
+The hellhound asleep on his back with his paws in the air.
 
-Nobody looks up.
+Swipe.
 
-"It's a really quick one."
+The hellhound looking very sorry, next to half a sofa.
 
-One of them puts on headphones without breaking eye contact with his keyboard.
+Swipe. Swipe. Swipe.
 
-Nadia sits down on an upside-down crate to wait for a good moment. There is not going to be one.
-
-→ [Wait anyway](#the-reunion)
+There are four hundred and twelve pictures, and you want to see every single one.
 
 ---
 
-## Cookie for the password
+## The cookie
 
-Nadia holds up the cookie.
+If you still have the cookie, you can offer it to Syslog.
 
-Every head in the room turns.
+He takes it in both hands, like it's a baby bird.
 
-"Is that from the farmhouse?" the nearest demon says, very quietly. He has a kind face, short dark hair, a burly set to him, a chipped horn and a mug that has never been washed.
+"You're all right," he says.
 
-"Wifi password," Nadia says, and moves the cookie slightly further away.
+You get the distinct impression that this is a very high compliment.
 
-He writes it down. It takes both sides of the paper. Then he takes the cookie in both hands, like it's a baby bird.
+> **+2 relationship with Syslog. Cookie lost.**
 
-"You're all right," he tells her. "I'm Syslog."
+If you do not have the cookie, the phone connection and conversation have already earned:
 
-> **You got: the wifi password.**  
-> **+2 relationship with Syslog**
-
-→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
-→ [Start typing](#the-reunion)
-
----
-
-## Cookie for a charger
-
-"I've already got the wifi," Nadia says. "But I'm on three percent."
-
-She holds up the cookie.
-
-A burly demon with short dark hair, a kind face and a chipped horn opens a drawer. It contains every charger that has ever gone missing, from anyone, anywhere. He finds hers on the first go.
-
-He takes the cookie in both hands, like it's a baby bird, and pulls out a chair for her.
-
-"You're all right," he tells her. "I'm Syslog."
-
-> **Phone charged.**  
-> **+2 relationship with Syslog**
-
-→ ["So who's that in the corner?"](#polling) *(only if she noticed him)*  
-→ [Sit down and watch the percentage go up](#the-reunion)
-
----
-
-## The auditor
-
-Nadia holds up her lanyard. **VISITOR**, it says.
-
-The whole room sits up straight.
-
-Somebody closes forty tabs. Somebody hides a kettle. A demon with a clipboard he has clearly just found asks if he can get her anything, in the voice of someone who very much hopes not.
-
-"Have you got a charger?"
-
-"Is that part of the audit?"
-
-"...Yes?"
-
-"We'll have to raise a ticket."
-
-→ [Wait for the ticket](#the-reunion)
+> **+1 relationship with Syslog.**
 
 ---
 
 ## The reunion
 
-The door bangs open.
+The door opens.
 
 It's Kristina, in her coat, with Bobby behind her and a very angry man covered in cat hair behind him.
 
-"I followed the diversion!" Nadia says, before anybody can start.
+"I followed the diversion!" you say, before anybody can start.
 
 "YOU DROVE INTO HELL!"
 
@@ -255,85 +324,85 @@ It's Kristina, in her coat, with Bobby behind her and a very angry man covered i
 
 "I DON'T KNOW, KRISTINA, I DIDN'T STOP TO INTERVIEW THE SIGN!"
 
-Halfway through, Kristina digs in her bag, pulls out the spare she brought and shoves it at her. Nadia takes it without asking why.
-
-→ [Breathe](#my-sysadmins) *(only if she chatted them up)*  
-→ [Breathe](#a-word-with-syslog) *(only if Syslog sold a password mid-outage)*  
-→ [Breathe](#two-of-them) *(only if she did not chat them up)* *(only if Syslog is not in trouble)* *(only if she never bumped into him)*  
-→ [Breathe](#you-again) *(only if she did not chat them up)* *(only if Syslog is not in trouble)* *(only if she bumped into him)*
+Halfway through, Kristina digs in her bag, pulls out the spare she brought and shoves it at you. You take it without asking why.
 
 ---
 
-## My sysadmins
+## The bag
 
-Crowley is not looking at the reunion. He is looking at Syslog, who is topping up Nadia's mug.
+Something moves.
 
-"Are you making her a *coffee*?"
+Kristina looks down.
 
-"She asked about my hellhound."
+The bag moves again.
 
-"I have been asking you for a status report since Monday."
+A paw emerges.
 
-"Yeah," Syslog says. "But you didn't ask about the hellhound."
+Then Karim.
 
-"I am your *King*."
+He has apparently decided that this is an excellent time to be somewhere else.
 
-"She's got pictures of her cat," someone at the back says, and three of them go to look.
+He spots the nearest keyboard.
 
-A vein is doing something on Crowley's forehead.
+Syslog spots him.
 
-→ [Let him recover](#two-of-them) *(only if she never bumped into him)*  
-→ [He hasn't finished](#you-again) *(only if she bumped into him)*
-
----
-
-## A word with Syslog
-
-Crowley isn't shouting. That's worse.
-
-He stands very still in the red light of the alarms, looking at the crumbs down Syslog's front.
-
-"My network," Crowley says, very quietly, "is on its knees."
-
-"Yeah, we're on it..."
-
-"And you are handing out passwords. For *biscuits*."
-
-"It was a cookie."
-
-The nearest light flickers and goes out.
-
-"We'll discuss it," Crowley says. "Later."
-
-Syslog puts his mug down. Nobody in the room likes the way that sounded.
-
-→ [Back away slowly](#two-of-them)
+"Oh, no you don't—"
 
 ---
 
-## You again
+## Change request denied
 
-The man covered in cat hair has stopped brushing at his suit. He is staring at Nadia.
+Karim makes a run for it.
 
-"You."
+Syslog moves to catch him.
 
-"Me?"
+→ [The catch succeeds](#caught)
+→ [The catch fails](#production-down)
+→ [Let Karim reach the keyboard](#production-down)
 
-"Forehead." He points at his lapel. "Do you ever look where you're going, or do you simply wait for the world to get out of your way?"
+---
 
-Nadia squints at him. "Oh, it's Rude Guy."
+## Caught
 
-"It's *King*."
+Syslog catches Karim before he reaches the keyboard.
 
-"King Rude Guy."
+The room exhales.
 
-→ [Let him recover](#two-of-them)
+Karim does not look remotely sorry.
+
+Production stays up.
+
+---
+
+## Production down
+
+Karim reaches the keyboard.
+
+For a fraction of a second, nothing happens.
+
+Then every screen goes black.
+
+The hum stops.
+
+A red light begins to flash.
+
+Somewhere, an alarm starts.
+
+Crowley makes a low, involuntary growling sound.
+
+Nobody says anything.
+
+Syslog is still holding Karim.
+
+Karim looks delighted.
+
+> **Achievement unlocked: Change Request Denied.**
 
 ---
 
 ## Two of them
 
-Crowley watches them for a long moment.
+Crowley watches you and Kristina for a long moment.
 
 "Are they always like this?"
 
