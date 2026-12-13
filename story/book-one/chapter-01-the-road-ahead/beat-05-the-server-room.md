@@ -43,9 +43,11 @@ HellNet's ordinary authentication expects infernal credentials. Nadia's phone ca
 
 The technical solution is sound. The change is not authorised: Syslog creates the network without a change request, approval or security review. He is trying to solve a small, immediate problem for a lost human, not knowingly expose production.
 
-Nadia's phone connects. She gains the **HellNet guest connection** state. She does not receive a Wi-Fi password or a charged-phone item.
+Nadia's phone connects. She gains the **HellNet guest connection** state. She does not receive a Wi-Fi password.
 
-Nadia gains **+1 relationship with Syslog** for the interaction. If she still has the farmhouse cookie, she may offer it to him after he helps; this raises the relationship gain to **+2** and consumes the cookie. The cookie is a thank-you, not payment for access.
+Nadia gains **+1 relationship with Syslog** for the interaction. If she still has the farmhouse cookie, she can trade it for a charger if her battery is low; the phone becomes charged and the relationship gain becomes **+2**. The cookie trade is separate from network access: Syslog has already connected her phone before she offers it.
+
+If Nadia has the visitor's lanyard, the team initially takes her for an auditor and becomes more guarded. This changes the room's response to her, but does not prevent the guaranteed Syslog interaction.
 
 Syslog's help leads naturally into conversation. He eventually shows Nadia pictures of his hellhound: the enormous animal has three rows of teeth, eyes like hot coals and, in one picture, a bobble hat. There are four hundred and twelve pictures. Nadia wants to see every single one.
 
