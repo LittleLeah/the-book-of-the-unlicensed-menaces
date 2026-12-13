@@ -26,7 +26,7 @@ Bobby was in their lives before any of this, but he is not family. He and Crowle
 He calls people "idjit".
 
 ## Crowley and the Winchesters
-- Crowley calls Dean Winchester **“Squirrel”** and Sam Winchester **“Moose.”** Preserve these nicknames in dialogue and in Crowby's notes or annotations when referring to Crowley.
+- Crowley calls Dean Winchester **“Squirrel”** and Sam Winchester **“Moose.”** Preserve these nicknames in dialogue and in Crowley's notes or annotations when referring to Crowley.
 - Nadia's established nickname for Crowley is **“King Broomstick Up His Arse.”** Kristina finds it hilarious and cackles rather than reprimanding Nadia.
 - Crowley objects: **“THAT IS NOT MY TITLE.”**
 - Bobby's agreed response in the related incident-report exchange is: **“Could be worse. Could be false.”**
