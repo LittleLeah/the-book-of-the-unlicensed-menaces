@@ -5,7 +5,7 @@ canon: false
 
 # Chapter 2 — Proposed Hell Incident Records
 
-These are design briefs for two distinct incidents in the narrative pocket dimension. They are **not official Hell INC records** and are not yet copied into Bobby's incident archive.
+These are design briefs for three distinct incidents associated with the narrative pocket dimension and the Twisted Sisters' conduct. They are **not official Hell INC records** and are not yet copied into Bobby's incident archive.
 
 Hell assigns INC identifiers centrally. The official numbers must be obtained from the Hell system before these are converted into archived reports. Do not infer the next number from the selected reports in Bobby's journal.
 
@@ -44,6 +44,29 @@ Hell assigns INC identifiers centrally. The official numbers must be obtained fr
 - The Narrator and Karim are complicating factors, not the primary cause.
 - Do not invent injuries, casualties, an assigned investigator or a recovery outcome that the story has not established.
 
+## Proposed incident: Improper Address of His Infernal Majesty
+
+**Proposed title:** The Royal Title Dispute  
+**Proposed classification:** Protocol / verbal conduct incident  
+**Location:** Hell; exact location and chapter placement to be established in the scene  
+**Individuals involved:** Nadia, Crowley, Kristina, Bobby  
+**Initial cause:** Nadia addresses the King of Hell by her established personal nickname for him: **“King Broomstick Up His Arse.”**  
+**Operational impact:** Crowley objects that this is not his title. Kristina finds the exchange hilarious and cackles rather than reprimanding Nadia. The incident becomes a recurring source of affront and commentary.
+
+**Proposed report annotations:**
+
+- **Crowley's objection:** “THAT IS NOT MY TITLE.”
+- **Bobby's annotation:** “Could be worse. Could be false.”
+- **Crowley's later complaint:** “WHY DID NOBODY TELL ME?”
+- **Bobby's response:** “We did. Idjit.”
+
+**Narrative notes:**
+- This is a proposed incident record for Nadia's use of the nickname; it does not make the nickname conditional or newly established. It is already part of her characterisation.
+- The incident may be recorded when the exchange occurs; exact placement remains open.
+- Preserve the exact wording of Bobby's annotation and response.
+- Do not assign an official INC number until Hell's central system provides one.
+- This is a comic protocol dispute, not a serious disciplinary or criminal matter.
+
 ## Archive procedure
 
 Once Hell's official identifiers and formal record details are available:
@@ -51,7 +74,7 @@ Once Hell's official identifiers and formal record details are available:
 1. Create a separate directory for each incident under `journal/incident-reports/`.
 2. Copy the official record using `journal/incident-reports/INC-TEMPLATE.md`.
 3. Preserve the formal record separately from Bobby's handwritten notes and any later annotations.
-4. Add both reports to `journal/incident-reports/README.md`.
-5. Cross-reference the two incidents where useful, without merging them into one report.
+4. Add the reports to `journal/incident-reports/README.md`.
+5. Cross-reference related reports where useful, without merging distinct incidents.
 
 Until then, keep these as proposals only. Do not create placeholder INC numbers or imply that Bobby's selected archive is Hell's complete incident register.
