@@ -25,7 +25,7 @@ The unfamiliar road is later connected to the ancient dragon-road network, but n
 
 The **HOME SAFE** route is a genuine secret ending: Nadia turns around successfully and gets home. She never arrives in Hell, Bobby is not involved, Kristina is never summoned, and the main adventure does not begin. See [Beat 1 — The Road Diversion](chapter-01-the-road-ahead/beat-01-road-diversion.md) for the exact decision flow and [EE-001 — Home Safe](../../secrets/easter-eggs/EE-001-home-safe.md) for its unlock conditions.
 
-See [Beat 4 — The Rescue](chapter-01-the-road-ahead/beat-04-the-rescue.md) for how Kristina gets to Hell and what happens at the border. The chapter ends in [Beat 5](chapter-01-the-road-ahead/beat-05-the-server-room.md): Nadia is with the demons who run Hell's servers, and Kristina finds her there.
+See [Beat 4 — The Rescue](chapter-01-the-road-ahead/beat-04-the-rescue.md) for how Kristina gets to Hell and is escorted from reception to the infrastructure hub. The chapter ends in [Beat 5](chapter-01-the-road-ahead/beat-05-the-server-room.md): Nadia is with the demons who run Hell's servers, and Kristina finds her there.
 
 On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival when a printer in his library, which has never printed anything before, prints Hell's INC-001 with Nadia's name on it. He does not work for Hell. He contacts Kristina because Nadia needs her specifically. The intended exchange is:
 
@@ -34,7 +34,7 @@ On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal ar
 - Bobby: "Hell."
 - Kristina: "Get your coat. We're going."
 
-At the border, Crowley notices three unregistered arrivals and Bobby's authorisation token. His reaction: "Oh, for fuck's sake."
+At reception, Bobby presents an exceptional authorisation token. The receptionist recognises that it is far beyond reception's authority and summons a demon escort to take Bobby and Kristina directly to the infrastructure hub. Crowley is there when they arrive; he does not meet them at the border or reception desk.
 
 The reunion should sound like the two women: loud, funny, affectionate and mutually incredulous.
 

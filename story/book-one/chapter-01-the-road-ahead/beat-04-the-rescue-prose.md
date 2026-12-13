@@ -9,6 +9,24 @@ canon: false
 
 ---
 
+## INC-001
+
+At Bobby's Library, the printer makes a noise it has never made before.
+
+It spits out one sheet of paper.
+
+Bobby picks it up. Reads it once. Then again, more slowly.
+
+A living human. In Hell. Missing from reception.
+
+He looks at the report.
+
+"Balls."
+
+He takes the paper and goes to get you.
+
+---
+
 ## The knock
 
 It is two in the morning. You have been forty for what feels like a very long time, and you are still a little bit drunk.
@@ -51,6 +69,8 @@ You are quiet for exactly one second.
 
 "Get your coat," you say. "We're going."
 
+Bobby folds the report and follows you inside. "That idjit."
+
 → [Grab what you need](#one-thing)
 
 ---
@@ -64,6 +84,8 @@ You are quiet for exactly one second.
 "In bed? Like a person?"
 
 "She's in Hell."
+
+Bobby looks at the report again. "That idjit."
 
 → ["Can it wait until morning?"](#until-morning)  
 → ["Hell like *Hell*, or like IKEA on a Sunday?"](#ikea)  
@@ -216,7 +238,7 @@ There is no back wall. You just keep going.
 
 Bobby sighs and pulls the door all the way open.
 
-Behind it there is firelight, an enormous number of books and a cat asleep on a map.
+Behind it there is firelight and an enormous number of books.
 
 "...Okay," you say.
 
@@ -234,118 +256,90 @@ You think about all the times he said "wait here", went into that cupboard and c
 
 ---
 
-## The library
+## The Library
 
-It is the best room you have ever been in, and you don't get to sit down.
+The room is warm, cluttered, and full of books. Maps cover one table. A printer sits on another, a coffee ring on top of it. It isn't plugged into anything.
 
-On a table there is a printer with a coffee ring on top. It isn't plugged into anything.
+An orange tabby is asleep on a map, one paw hanging over the edge.
 
-Bobby digs around in a biscuit tin, pockets something small, and heads for a way out that you really don't like the look of.
+"Diego??"
 
-"Stay close," he says.
+Bobby glances over. "Yeah. Cat just showed up one day. Never really left."
 
-→ [Stay close](#the-border)
+You keep looking at him.
 
----
+"He just looks so much like him."
 
-## The border
+"Who?"
 
-Hell has a front desk for this sort of thing. The man behind it is broad, beautifully dressed and deeply unimpressed.
+"Never mind."
 
-He looks at his screen. He looks at Bobby's token.
+Bobby has already turned towards the far side of the room.
 
-"Oh, for fuck's sake."
+"Come on. We've got a missing human to find."
 
-"Evening," Bobby says.
+You give the sleeping cat one last look, then hurry after him.
 
-"Three unregistered arrivals."
-
-"Two. Count 'em."
-
-"Three."
-
-"Your system's busted. There's me, and there's her."
-
-"My system," Crowley says, deeply offended, "is *never*..."
-
-*Mrrp.*
-
-Everybody looks at your bag.
-
-→ [Open the bag](#karim)
+→ [Follow Bobby](#the-route-into-hell)
 
 ---
 
-## Karim
+## The route into Hell
 
-Out climbs Karim: very old, grey, striped, stubby-tailed and faintly smelly. He has never loved anyone as much as he is about to love this man.
+Bobby takes you through the Library and towards a way out that you really don't like the look of.
 
-He goes straight up the expensive suit.
+He checks that you are still behind him.
 
-"Get it off."
+"Stay close."
 
-"He likes you."
-
-"He *smells*."
-
-Karim headbutts him on the chin, purrs like a failing hard drive, and then turns his attention to the keyboard.
-
-> **You got: +1 Familiar.**
-
-**He's going to sit on it.**
-
-→ [Grab him!](#grab-him) *(roll)*  
-→ [Let him. He's earned a sit down.](#production-is-down)  
-→ [Offer him to Bobby.](#offer-him-to-bobby)
+→ [Stay close](#hell-reception)
 
 ---
 
-## Offer him to Bobby
+## Hell reception
 
-"Don't you point that thing at me."
+Hell has a front desk for this sort of thing.
 
-Bobby puts both hands behind his back.
+The receptionist looks as if he has been having a very bad night. His eyes keep flicking between his screen and the empty space beside the desk.
 
-While you were negotiating, Karim has got one paw on the space bar.
+"The human," he says. "She was right here. The first live human ever to come through reception, and now she's—"
 
-→ [Grab him!](#grab-him) *(roll)*  
-→ [Let him. You tried.](#production-is-down)
+"Missing," Bobby says. "We know."
+
+The receptionist looks at Bobby, then at the token Bobby takes from his pocket.
+
+His expression changes.
+
+"Where did you—"
+
+"Not important. We need to find her."
+
+The receptionist does not take the token from him. He barely seems willing to touch it. Whatever its exact permissions, he recognises that it belongs to a level of authority far above reception.
+
+"I'll have to get an escort."
+
+"Then get one."
+
+The receptionist makes the call. A short while later, several demons arrive. They are not there to arrest you or wave you through. They have been assigned to take you directly to the infrastructure hub.
+
+Bobby pockets the token.
+
+"Stay close," he says again.
+
+→ [Go with the escort](#the-infrastructure-hub)
 
 ---
 
-## Grab him
+## The infrastructure hub
 
-You lunge.
+The escort brings you straight into the infrastructure hub.
 
-→ [The roll succeeds](#caught)  
-→ [The roll fails](#production-is-down)
+It is not an office. It is an operational floor: people at stations, screens full of information, conversations stopping and starting around work that clearly cannot wait.
 
----
+And there, in the middle of it, is Crowley.
 
-## Caught
+Bobby steps forward.
 
-You catch him an inch above the keys. You are now holding a damp, purring pensioner.
+You catch sight of someone you know.
 
-Crowley will never know how close that was.
-
-→ [Meanwhile, downstairs...](beat-05-the-server-room-prose.md#a-quiet-shift)
-
----
-
-## Production is down
-
-Karim turns round twice and lies down.
-
-Every screen in the room goes black. Somewhere a long way off, an alarm starts.
-
-Crowley picks up the keyboard, turns it upside down and shakes it. The hair does not stop coming.
-
-"THERE IS CAT HAIR. IN MY KEYBOARD."
-
-Bobby has never been happier.
-
-> **INC 002**  
-> **THE KEYBOARD INCIDENT**  
-> Root cause: Cat.
-
-→ [Meanwhile, downstairs...](beat-05-the-server-room-prose.md#alarms-everywhere)
+→ [Continue](beat-05-the-server-room-prose.md)
