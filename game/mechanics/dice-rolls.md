@@ -30,24 +30,28 @@ A player who takes every chance to get home reaches **HOME SAFE** a little under
 
 ## Catching Karim
 
-Beat 4. No stat; the target is **12**. The modifier depends on what Kristina took with her.
+The catcher is now Syslog in Beat 5, not Kristina in Beat 4. The earlier modifiers below were designed around Kristina being the person who catches him. They are retained here as historical design notes only and must not be applied to Syslog without review.
 
-| Kristina took | Modifier | Why | Chance of catching him |
+| Kristina took | Earlier modifier | Original rationale | Earlier chance |
 |---|---|---|---|
 | Monster | +4 | Wired. | 65% |
 | Coffee | +2 | She is actually watching Karim. | 55% |
 | Crochet (still sober-ish) | -1 | She is in no state to pay attention. | 40% |
 
+The previous target was **12**, with no stat. Whether that target remains appropriate for Syslog, and how Kristina's chosen item can affect his attempt, remain open.
+
 ## The server room
 
-Beat 5, quiet shift only.
+Beat 5. The Polling roll happens once, as soon as Nadia enters the infrastructure hub. It is not conditional on whether production is up or on any conversation with Syslog.
 
 | Roll | Stat | Target | Chance of success | Status |
 |---|---|---|---|---|
 | Notice Polling | Perception +3 | 12 | 60% | Agreed |
-| Chat the sysadmins into giving up the wifi password | Charm +2 | 12 | 55% | Agreed |
+
+There is no Charm/conversation roll for Syslog. The interaction is guaranteed.
 
 ## Open questions
 
 - What other stats does Kristina have?
 - Do items, Comfort or Chaos ever change a roll?
+- Finalise the Syslog catch roll for Karim, including the target and any justified modifiers.

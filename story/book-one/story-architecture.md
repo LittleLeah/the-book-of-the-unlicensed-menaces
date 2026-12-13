@@ -25,7 +25,7 @@ The unfamiliar road is later connected to the ancient dragon-road network, but n
 
 The **HOME SAFE** route is a genuine secret ending: Nadia turns around successfully and gets home. She never arrives in Hell, Bobby is not involved, Kristina is never summoned, and the main adventure does not begin. See [Beat 1 — The Road Diversion](chapter-01-the-road-ahead/beat-01-road-diversion.md) for the exact decision flow and [EE-001 — Home Safe](../../secrets/easter-eggs/EE-001-home-safe.md) for its unlock conditions.
 
-See [Beat 4 — The Rescue](chapter-01-the-road-ahead/beat-04-the-rescue.md) for how Kristina gets to Hell and is escorted from reception to the infrastructure hub. The chapter ends in [Beat 5](chapter-01-the-road-ahead/beat-05-the-server-room.md): Nadia is with the demons who run Hell's servers, and Kristina finds her there.
+See [Beat 4 — The Rescue](chapter-01-the-road-ahead/beat-04-the-rescue.md) for how Kristina gets to Hell and is escorted from reception to the infrastructure hub. In [Beat 5](chapter-01-the-road-ahead/beat-05-the-server-room.md), Nadia reaches the infrastructure team before Karim's later attempt to take down production. A Perception roll may reveal Polling, an inflatable substitute demon, but Nadia meets Syslog regardless. He fixes her phone by creating an unauthorised, isolated, human-compatible guest network. Crowley is already on the operational floor and is furious about the unapproved change and the unregistered human. Bobby and Kristina arrive directly at the hub; only then is Karim discovered and the production catch attempt occurs.
 
 On the main route, Nadia reaches Hell. Bobby discovers an unauthorised mortal arrival when a printer in his library, which has never printed anything before, prints Hell's INC-001 with Nadia's name on it. He does not work for Hell. He contacts Kristina because Nadia needs her specifically. The intended exchange is:
 
@@ -71,7 +71,7 @@ The chapter may end with a door briefly opening onto somewhere else — and some
 
 ### 3. The Winchester Incident
 
-**Butterfly effect from chapter 1:** if Karim took down production, monitoring never fully came back, so nobody notices Chomper eating packets until the problem is much bigger. If he was caught, it is noticed while Chomper is still small.
+**Butterfly effect from chapter 1:** if Karim took down production, Chomper is not noticed until the problem is much bigger. If he was caught, Chomper is noticed while still small. The existing [INC-002 archive](../../journal/incident-reports/INC-002-the-keyboard-incident/README.md) records monitoring as "Restored. All green", so the precise blind spot that delays discovery still needs to be explained without silently rewriting the report.
 
 **Must happen:** Dean flirts with Kristina, as obviously as a man can. She rolls [Reading People](../../world/characters/kristina.md#stats), fails to notice, and asks if he has something in his eye. On a natural 1, she offers him eye drops.
 

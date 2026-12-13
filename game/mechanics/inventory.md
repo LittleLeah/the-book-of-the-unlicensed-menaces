@@ -5,17 +5,19 @@ canon: false
 
 # Inventory
 
-Nadia and Kristina each have their own inventory. Items do not move between them unless the story hands them over.
+Nadia and Kristina each have their own inventory. Items do not move between them unless the story hands them over. Some outcomes are tracked as state rather than physical items.
 
 ## Nadia
 
-| Item | Gained | Lost |
+| Item or state | Gained | Lost / changed |
 |---|---|---|
-| Cookie | Beat 2, ringing the doorbell | Eating it, offering it at the front desk, or trading it to the sysadmins |
-| Wifi password | Beat 3, asking at the desk; or Beat 5, trading the cookie | — |
-| Charged phone | Beat 5, trading the cookie when she already has the password | — |
+| Cookie | Beat 2, ringing the doorbell | Eating it, offering it at the front desk, or giving it to Syslog |
+| HellNet guest connection (state) | Beat 5, when Syslog connects her phone to the isolated human-compatible guest network | No loss currently defined |
+| Charged phone | Beat 5, trading the cookie to Syslog for a charger | — |
 | The spare of whatever Kristina brought | Beat 5, the reunion | — |
 | Visitor's lanyard | Beat 3, offering the cookie | — |
+
+The old **wifi password** reward is removed from Beat 5. Syslog connects Nadia's phone directly; he does not write a password on her arm. The separate charger reward remains available if Nadia still has the cookie and trades it to Syslog.
 
 ## Kristina
 
