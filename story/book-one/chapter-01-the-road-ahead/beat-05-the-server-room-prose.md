@@ -9,9 +9,25 @@ canon: false
 
 ---
 
-## Down the corridor
+## The old map
 
-The corridor is warmer than the rest of the building. Somewhere behind the walls, something hums steadily.
+*Only if you have the 1987 map.*
+
+The map is old enough that some of the labels have stopped being useful.
+
+One route, though, is still marked through the service corridors. You follow it past doors with labels you don't understand and signs that look as if they have been there for several hundred years.
+
+Eventually, one of them points towards **INFRASTRUCTURE**.
+
+Well. That's promising.
+
+→ [Follow the sign](#the-server-room)
+
+---
+
+## Following the signal
+
+*Only if you do not have the 1987 map.*
 
 Your phone catches one bar of signal.
 
@@ -23,9 +39,13 @@ You look at it.
 
 "Helpful."
 
+A moment later, it catches the signal again. The network name appears, disappears, then returns.
+
 There are signs overhead. Most of them are perfectly ordinary. One points towards **INFRASTRUCTURE**.
 
 You follow it.
+
+→ [Follow the sign](#the-server-room)
 
 ---
 
@@ -41,15 +61,21 @@ It is a quiet shift. Everything appears to be working.
 
 You take a moment to look around.
 
-→ [Look around](#look-around)
-
 ---
 
 ## Look around
 
 Cables. Cabinets. A calendar that stopped in 2003.
 
-There is a Perception check.
+There is an inflatable demon sitting in an otherwise empty office chair in the corner.
+
+He has a lanyard of his own. He is very slightly deflated on one side.
+
+Nobody else seems to find this worth mentioning.
+
+He squeaks gently in the air conditioning.
+
+> **Perception check.**
 
 → [The roll succeeds](#the-corner)
 → [The roll fails](#just-cabinets)
@@ -58,19 +84,13 @@ There is a Perception check.
 
 ## The corner
 
-You notice an otherwise empty office chair in the corner.
+You notice him properly.
 
-There is an inflatable demon sitting in it.
+An inflatable demon. Sitting in an office chair. With a lanyard.
 
-He has a lanyard of his own. He is very slightly deflated on one side.
+There is something faintly wrong with the fact that nobody else is looking at him.
 
-Nobody else seems to find this worth mentioning.
-
-You look at him for a moment.
-
-He squeaks gently in the air conditioning.
-
-<text-placeholder>
+> **Achievement unlocked: Polling for Answers.**
 
 → [Go and talk to someone](#syslog)
 
@@ -182,17 +202,13 @@ Across the room, Crowley looks up.
 
 He has been watching the operational floor with the expression of a man who has already had a very long evening. His attention is now fixed on a new configuration event.
 
-"What did you just change?"
+"You gave an unregistered human access to HellNet?"
 
-Syslog looks at the screen.
-
-"Guest network."
+"Guest network," Syslog says.
 
 "There is no guest network."
 
 "There is now."
-
-Crowley's eyes narrow.
 
 "It's isolated."
 
@@ -202,23 +218,19 @@ Nobody moves.
 
 Crowley looks at you. Then at the phone in your hand. Then back at Syslog.
 
-"You gave an unregistered human access to HellNet?"
+"That is not the point."
 
-"She's got a phone."
+Syslog looks as if he might say something else.
 
-"That is not an answer."
-
-"It's a separate network. No route to production."
-
-Crowley inhales through his nose.
-
-He is not reassured.
+He thinks better of it.
 
 ---
 
 ## Rude Guy
 
-If you met him at reception, you recognise him now.
+*Only if you met him at reception.*
+
+You recognise him now.
 
 The well-dressed man from the corridor. The forehead incident.
 
@@ -236,9 +248,11 @@ He is not sorry.
 
 ---
 
-## The inflatable demon
+## Polling
 
-If you noticed the inflatable demon in the corner, you glance back towards him.
+*Only if you noticed him.*
+
+You glance back towards the inflatable demon.
 
 "So who's that?"
 
@@ -288,7 +302,9 @@ There are four hundred and twelve pictures, and you want to see every single one
 
 ## The cookie
 
-If you still have the cookie, you can offer it to Syslog.
+*Only if you still have the cookie.*
+
+You offer it to Syslog.
 
 He takes it in both hands, like it's a baby bird.
 
@@ -308,7 +324,9 @@ If you do not have the cookie, the phone connection and conversation have alread
 
 The door opens.
 
-It's Kristina, in her coat, with Bobby behind her and a very angry man covered in cat hair behind him.
+It's Kristina, in her coat, with Bobby behind her.
+
+Crowley is already in the room. He looks as if the evening has personally offended him.
 
 "I followed the diversion!" you say, before anybody can start.
 
@@ -390,11 +408,7 @@ Somewhere, an alarm starts.
 
 Crowley makes a low, involuntary growling sound.
 
-Nobody says anything.
-
-Syslog is still holding Karim.
-
-Karim looks delighted.
+Syslog gets hold of Karim, but it is too late.
 
 > **Achievement unlocked: Change Request Denied.**
 
