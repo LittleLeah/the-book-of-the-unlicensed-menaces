@@ -188,6 +188,8 @@ You look at the screen.
 
 He hands your phone back.
 
+> **+1 relationship with Syslog.**
+
 ---
 
 ## A small configuration change
@@ -306,11 +308,9 @@ He takes it in both hands, like it's a baby bird.
 
 You get the distinct impression that this is a very high compliment.
 
-> **+2 relationship with Syslog. Cookie lost.**
+> **+1 additional relationship with Syslog. Cookie lost.**
 
-If you do not have the cookie, the phone connection and conversation have already earned:
-
-> **+1 relationship with Syslog.**
+If you keep the cookie, or do not have it, there is no additional gain. The phone connection and conversation have already earned +1.
 
 ---
 
@@ -404,6 +404,8 @@ Crowley makes a low, involuntary growling sound.
 
 Syslog gets hold of Karim, but it is too late.
 
+> **INC-002 — The Keyboard Incident registered.**
+>
 > **Achievement unlocked: Change Request Denied.**
 
 ---
