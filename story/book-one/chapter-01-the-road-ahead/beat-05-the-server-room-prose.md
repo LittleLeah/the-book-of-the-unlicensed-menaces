@@ -100,6 +100,26 @@ You are fairly sure you are in the right place.
 
 ---
 
+## The lanyard
+
+*Only if you have the visitor's lanyard.*
+
+A demon notices the **VISITOR** badge around your neck.
+
+The room changes.
+
+Somebody sits up. Somebody else closes a window on their screen.
+
+"Is this an audit?"
+
+"No," you say. "I'm lost."
+
+Nobody looks reassured.
+
+A little further along, one of the sysadmins looks up.
+
+---
+
 ## Syslog
 
 You spot him a little further along.
@@ -189,6 +209,8 @@ You look at the screen.
 He hands your phone back.
 
 > **+1 relationship with Syslog.**
+
+Your phone is on three percent.
 
 ---
 
@@ -300,17 +322,23 @@ There are four hundred and twelve pictures, and you want to see every single one
 
 *Only if you still have the cookie.*
 
-You offer it to Syslog.
+Your phone is on three percent.
+
+"I don't suppose you've got a charger?"
+
+Syslog opens a drawer. It contains every charger that has ever gone missing, from anyone, anywhere.
+
+He finds yours on the first go.
+
+You offer him the cookie.
 
 He takes it in both hands, like it's a baby bird.
 
 "You're all right," he says.
 
-You get the distinct impression that this is a very high compliment.
+> **Phone charged. +2 relationship with Syslog. Cookie lost.**
 
-> **+1 additional relationship with Syslog. Cookie lost.**
-
-If you keep the cookie, or do not have it, there is no additional gain. The phone connection and conversation have already earned +1.
+If you do not have the cookie, the phone connection and conversation have already earned +1 relationship with Syslog.
 
 ---
 
