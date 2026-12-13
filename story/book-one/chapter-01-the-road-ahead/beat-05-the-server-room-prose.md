@@ -67,13 +67,7 @@ You take a moment to look around.
 
 Cables. Cabinets. A calendar that stopped in 2003.
 
-There is an inflatable demon sitting in an otherwise empty office chair in the corner.
-
-He has a lanyard of his own. He is very slightly deflated on one side.
-
-Nobody else seems to find this worth mentioning.
-
-He squeaks gently in the air conditioning.
+You take in the room: the humming cabinets, the cables, the terminals, the demons at work.
 
 > **Perception check.**
 
