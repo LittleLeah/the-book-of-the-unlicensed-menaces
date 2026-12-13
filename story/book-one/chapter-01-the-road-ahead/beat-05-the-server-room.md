@@ -123,3 +123,5 @@ Crowley watches Kristina and Nadia together.
 - What, if anything, does the lanyard change in the server-room interaction? It should not prevent the guaranteed Syslog encounter.
 - Finalise the catch roll for Syslog, including whether the target remains 12 and how Kristina's chosen item can plausibly affect his attempt.
 - How does Kristina's group locate Nadia on the infrastructure floor? The escort route gets them to the hub, but the exact handoff can be developed in prose.
+- The existing INC-002 archive currently lists the location as "Hell, border control", while the story places the keyboard and outage in the infrastructure hub. Reconcile the location before treating the report and scene as final.
+- The INC-002 archive also says monitoring was "Restored. All green." The later Chomper blind spot needs an explanation consistent with that recorded status.
