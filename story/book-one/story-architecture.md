@@ -71,7 +71,7 @@ The chapter may end with a door briefly opening onto somewhere else — and some
 
 ### 3. The Winchester Incident
 
-**Butterfly effect from chapter 1:** if Karim took down production, monitoring never fully came back, so nobody notices Chomper eating packets until the problem is much bigger. If he was caught, it is noticed while Chomper is still small.
+**Butterfly effect from chapter 1:** if Karim took down production, Chomper is not noticed until the problem is much bigger. If he was caught, Chomper is noticed while still small. The existing [INC-002 archive](../../journal/incident-reports/INC-002-the-keyboard-incident/README.md) records monitoring as "Restored. All green", so the precise blind spot that delays discovery still needs to be explained without silently rewriting the report.
 
 **Must happen:** Dean flirts with Kristina, as obviously as a man can. She rolls [Reading People](../../world/characters/kristina.md#stats), fails to notice, and asks if he has something in his eye. On a natural 1, she offers him eye drops.
 
