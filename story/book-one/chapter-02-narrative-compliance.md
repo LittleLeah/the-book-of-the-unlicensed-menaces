@@ -226,7 +226,20 @@ The women escape the narrative pocket dimension. Tea has an unexpected stabilisi
 - **Freeing the Narrator** shatters the pocket.
 - **Otherwise the women leave with an Infernal Exit Permit**, with all the bureaucracy that comes with it, which is very Hell. This covers both making him stay and never visiting the Department, so the permit must be obtainable without either.
 
-**Proposals, not yet agreed:** the Narrator signs the permit with enormous reluctance, and tea plays a part in this route.
+**Agreed, how the permit works:**
+
+- The women find out on the main route. Under the sign reading "EXIT — DO NOT USE" is a notice: visitors may exit only with a valid Infernal Exit Permit.
+- They need the form, the Narrator's signature, which he gives with enormous reluctance, and a cup of tea.
+- Processing takes one cup of tea, literally. Putting the kettle on holds the crumbling pocket together while the paperwork goes through. It is part of the permit process, not something found in an optional room.
+- Investigating the same sign can also lead to the Department. Exploring gets the women more fun but is never required: the player can hurry through or take her time.
+- The form is in a dispenser by the door.
+- The form asks whether they are removing any property from the premises. If the player has the bucket, this is a choice:
+  - **Tell the truth:** something requests that she put any items by the door.
+  - **Lie:** she keeps her little loot bucket, which [Return to Sender](../../secrets/easter-eggs/EE-018-return-to-sender.md) needs later.
+
+**Proposals, not yet agreed:**
+
+- The women fill the form in badly. Asked for a reason for leaving, Nadia writes "Vibes."
 
 ### How Crowley takes it
 
@@ -262,8 +275,6 @@ All four are proposals, not established canon.
 - Exact timing of Castiel's arrival relative to the lever and broom-closet discoveries.
 - The detailed structure and records of the Department.
 - How the Narrator's assigned identity is constrained, and the exact way the women can offer him freedom without deciding his future.
-- How tea stabilises the dimension without becoming an optional progression gate.
-- How the Infernal Exit Permit is obtained, step by step, without visiting the Department or freeing the Narrator.
 - The exact form of the closing mystery seed.
 
 ### Raised in review (not yet decided)
