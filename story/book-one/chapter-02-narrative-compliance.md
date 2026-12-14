@@ -201,7 +201,9 @@ The main story reaches its turning point without requiring the Department, the N
 
 Kristina and Nadia refuse to accept the Narrator's predetermined ending. **Agreed:** Castiel is part of breaking the pocket's hold. His sincere perspective helps expose the simple contradiction in trying to force people through a story they do not choose.
 
-**Proposal, not yet agreed:** he asks why the women have to go that way, the Narrator starts to answer, and realises he does not know. It is not his reason, only what the story says.
+**Agreed:** he asks why. It is a very Cas question, asked in complete sincerity.
+
+**Proposal, not yet agreed:** what he asks is why the women have to go that way. The Narrator starts to answer and realises he does not know. It is not his reason, only what the story says.
 
 His kindness and willingness to listen contribute to the solution, but he does not suddenly understand every mechanism or solve the dimension by force.
 
@@ -217,6 +219,13 @@ The women escape the narrative pocket dimension. Tea has an unexpected stabilisi
 - **Otherwise the women leave with an Infernal Exit Permit**, with all the bureaucracy that comes with it, which is very Hell. This covers both making him stay and never visiting the Department, so the permit must be obtainable without either.
 
 **Proposals, not yet agreed:** the Narrator signs the permit with enormous reluctance, and tea plays a part in this route.
+
+### How Crowley takes it
+
+**Agreed:**
+
+- **If they shattered the pocket:** Crowley is furious and gets shouty. They broke his Hell.
+- **If they left with a permit:** he gets frowny and growly, but they have a permit, so he just has to suck it up.
 
 A door may briefly open onto somewhere else, and something on the other side may seem to look back. This is an optional or closing mystery seed, not an explanation of the wider cosmology.
 
