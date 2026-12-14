@@ -30,7 +30,7 @@ Used for [dice rolls](../../game/mechanics/dice-rolls.md). These are permanent.
 - **Kristina:** Her closest friend and fellow Twisted Sister. Their friendship is the emotional heart of the story.
 - **Sofus:** Nadia's son. See `sofus.md` for his individual character details.
 - **Anna:** Nadia's daughter. See `anna.md` for her individual character details.
-- **Crowley:** Their relationship develops slowly from obligation and repeated encounters into familiarity, trust, attachment, and eventually love. Crowley calls her “darling”; she sometimes calls him “Growley” when his jaw tightens.
+- **Crowley:** Their relationship develops slowly from obligation and repeated encounters into familiarity, trust, attachment, and eventually love. Crowley calls her “darling”; she sometimes calls him “Growley” when his jaw tightens. She also regularly and deliberately refers to him as **“King Broomstick Up His Arse.”** This is her established personal naming convention, not a one-off line, an achievement reward, or something dependent on a previous incident. Crowley objects that this is not his title. Nadia is not especially persuaded.
 - **Pancake:** Nadia rescued Pancake as a little kitten from a freezing stable, tucking the kitten under her jacket. Pancake is Nadia's cat.
 
 Sofus and Anna are part of the children's informal group nickname, **the Goblin Pack**, alongside Kristina's daughter Gaia. The nickname is affectionate, not a formal title or organisation.

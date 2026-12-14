@@ -31,10 +31,14 @@ The Infernal Operations Directorate supports executive operations, resource allo
 He is arrogant, witty, exacting, theatrical, and highly capable. He enjoys being admired and is aware of his own appearance. His teasing is deliberate, but he is not careless with people he comes to care about.
 
 ## Relationships
-- **Nadia:** A slow-developing relationship. At first she is an unauthorised mortal nuisance in his kingdom, not an instant love interest. Over time, familiarity and trust grow into attachment. He does not want her to become quiet or predictable.
+- **Nadia:** A slow-developing relationship. At first she is an unauthorised mortal nuisance in his kingdom, not an instant love interest. Over time, familiarity and trust grow into attachment. He calls her “darling”; she sometimes calls him “Growley” when his jaw tightens. She also has a much less respectful established form of address for him: **“King Broomstick Up His Arse.”** This is Nadia's personal nickname, not an official title or a conditional joke.
 - **Kristina:** A fellow source of trouble and a person whose agency he must respect.
 - **Bobby:** An established source of friction, commentary, and reluctant cooperation. Both of them call Kristina and Nadia the **Mayhem Magnets**. Hell was a smooth machine before they arrived.
 - **Karim:** Adores him. It is not mutual.
+
+## Speech and recurring references
+- Crowley calls **Dean Winchester “Squirrel”** and **Sam Winchester “Moose.”** Preserve these nicknames in Crowley's dialogue and Crowley-related notes or incident-report annotations.
+- When Nadia calls him “King Broomstick Up His Arse,” Crowley objects: **“THAT IS NOT MY TITLE.”** He is genuinely affronted by the disrespect, even when the people around him find it funny.
 
 ## Character constraints
 - Crowley is not romanceable at the beginning of Nadia's story.
