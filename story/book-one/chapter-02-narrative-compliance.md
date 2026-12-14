@@ -169,9 +169,6 @@ This is an optional exploration route. The player may leave without investigatin
 - It is for gremlining, not investigating. The player is not piecing together a case or completing a collection.
 - The women feel that the Narrator is trapped through how he behaves, not through anything they have to read or remember. He has never had gremlins in the Department before, is unsure what the consequences will be, and is sad and perhaps a little afraid.
 - Castiel is innocent but not oblivious. He notices that the Narrator is afraid and sad.
-
-**Proposals, not yet agreed:**
-
 - Three things to poke, with a way out always available: a desk of rubber stamps, a filing cabinet labelled "Pending Endings", and a thick file Castiel is reading. There is no counter or achievement for doing all three.
 - The Narrator drops the theatrical exasperation and asks quietly: "Please don't touch that." Asked what happens if they do, he says: "I don't know. Nobody ever has."
 
