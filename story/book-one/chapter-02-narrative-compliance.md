@@ -175,7 +175,7 @@ Freeing the Narrator is not a transaction, recruitment reward or requirement. If
 **Agreed:**
 
 - Outside the pocket dimension the Narrator is only a voice. He has no body and does not join the women as a companion. He becomes a brain worm.
-- Kristina and Nadia can hear him. So can Markiplier and Lixian, because they have been in the Stanley Parable. Nobody else can, so to everyone else the women are yelling at the sky.
+- Kristina and Nadia can hear him. So can Markiplier and Lixian, because they were in there when they played the game. Nobody else can, so to everyone else the women are yelling at the sky.
 - **If the women freed him:** he pops in from time to time, when it suits him, with opinions nobody asked for. A path that looks suspiciously straightforward is the kind of thing he cannot resist.
 - **He returns when they meet Markiplier whether or not they freed him.** A freed Narrator turns up because he wants to. One who was not freed is still stuck in his assigned role.
 - The other pop-ins happen only if the women freed him. Players who did not free him get no hint that they are missing anything.
@@ -237,5 +237,5 @@ All four are proposals, not established canon.
 - Karim's file says he adores Crowley, Chapter 2 makes Castiel his person, and Chapter 3 says cats dislike angel transport while Karim still goes with Kristina. These need reconciling.
 - Where does the tea come from on the main route? Where do the women come out when they leave, and what does Crowley know by then?
 - Beat 1 shows an empty office, yet the lever releases employees. Where have they been?
-- If the register shows Mark Fischbach as a visitor and the bucket is his, he has been here before, and Lixian has been in the Stanley Parable too. Does that clash with the First Breach canon that the boundary had never been breached?
+- If the register shows Mark Fischbach as a visitor and the bucket is his, he has been here before. Does that clash with the First Breach canon that the boundary had never been breached?
 - Nadia's children will wonder where she is. The guest network has outbound access, so can she contact them?
