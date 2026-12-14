@@ -29,6 +29,23 @@ The suspicious door is encountered during this escort, before they reach registr
 
 The registration destination and whether the group completes the process before or after the door incident are still open staging decisions. The essential continuity is that **Crowley has a concrete administrative reason to escort them through the Palace halls: he is taking them to be registered as visitors to Hell.**
 
+## Why the women cannot simply go home
+
+**Agreed:**
+
+- Nadia breached the fog, Hell's boundary, and Hell is now malfunctioning because of it (see [The First Breach](../../CANON.md#the-first-breach)). The women cannot go home while that is the case.
+- [Bobby](../../world/characters/bobby.md) can still come and go, but he cannot take them with him. He is not a regular human.
+- Bobby keeps leaving and coming back, partly because he has to go and feed Diego.
+- Crowley's systems already account for visitors who have no token. Bobby has a token, so he does not need to register. The women have none, so they do.
+
+**Proposals, not yet agreed:**
+
+- Registration is Crowley's process rather than reception's, which is why reception did not know what to do and why he takes them to the Palace.
+- The suspicious door is one of the first malfunctions: a door that does not appear in Crowley's own records, which would also explain why it can quietly stop being there once it closes.
+- Bobby leaves to feed Diego during the escort, before the door, so nobody sees the women go through it.
+- Registration doubles as the way home: once the women are registered visitors, they can eventually be let back through.
+## Proposed beat lineup
+
 ### 1. The Door in the Palace Corridor
 
 Crowley escorts Bobby, Kristina and Nadia through the Infernal Palace while delivering a long rules-and-regulations lecture. Several similar dark wood doors line the corridor. One is subtly different, but not conspicuously magical or labelled as dangerous.
@@ -197,3 +214,14 @@ All four are proposals, not established canon.
 - The main escape mechanism, including how tea stabilises the dimension without becoming an optional progression gate.
 - Whether the Infernal Exit Permit remains part of the main route, and how it can be obtained without visiting the Department or freeing the Narrator.
 - The exact form of the closing mystery seed.
+
+### Raised in review (not yet decided)
+
+- Why can't Crowley or Bobby simply open the door after it has closed?
+- Does the Narrator's pocket predate the breach, or result from it? Canon says Hell worked perfectly before Nadia crossed.
+- How does Castiel learn the women are missing, and how does he find the pocket?
+- Karim's file says he adores Crowley, Chapter 2 makes Castiel his person, and Chapter 3 says cats dislike angel transport while Karim still goes with Kristina. These need reconciling.
+- Where does the tea come from on the main route? Where do the women come out when they leave, and what does Crowley know by then?
+- Beat 1 shows an empty office, yet the lever releases employees. Where have they been?
+- If the register shows Mark Fischbach as a visitor and the bucket is his, he has been here before. Does that clash with the First Breach canon that the boundary had never been breached?
+- Nadia's children will wonder where she is. The guest network has outbound access, so can she contact them?
