@@ -231,11 +231,15 @@ The women escape the narrative pocket dimension. Tea has an unexpected stabilisi
 - The women find out on the main route. Under the sign reading "EXIT — DO NOT USE" is a notice: visitors may exit only with a valid Infernal Exit Permit.
 - They need the form, the Narrator's signature, which he gives with enormous reluctance, and a cup of tea.
 - Processing takes one cup of tea, literally. Putting the kettle on holds the crumbling pocket together while the paperwork goes through. It is part of the permit process, not something found in an optional room.
+- Investigating the same sign can also lead to the Department. Exploring gets the women more fun but is never required: the player can hurry through or take her time.
+- The form is in a dispenser by the door.
+- The form asks whether they are removing any property from the premises. If the player has the bucket, this is a choice:
+  - **Tell the truth:** something requests that she put any items by the door.
+  - **Lie:** she keeps her little loot bucket, which [Return to Sender](../../secrets/easter-eggs/EE-018-return-to-sender.md) needs later.
 
 **Proposals, not yet agreed:**
 
-- The form is in a dispenser by the door, and the women fill it in badly. Asked for a reason for leaving, Nadia writes "Vibes."
-- The form asks whether they are removing any property from the premises. If they have the bucket, they can simply lie.
+- The women fill the form in badly. Asked for a reason for leaving, Nadia writes "Vibes."
 
 ### How Crowley takes it
 
