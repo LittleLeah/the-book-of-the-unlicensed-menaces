@@ -20,6 +20,13 @@ Bobby's Library is a comfortable, rustic space with a fireplace, coffee, old boo
 
 A door at the back of the library connects to a corridor in the Academy's restricted archives. The connection is peculiar and poorly documented; Bobby denies responsibility for it.
 
+## What Bobby is
+Bobby is not a regular human. He lives in both the mortal world and the in-between, and he presents as human. He may not know what he is himself.
+
+Kristina and Nadia have never noticed. They are scatterbrained by nature and do not always spot social cues, and he presents as human.
+
+He can cross between the mortal world, the in-between and Hell. In Chapter 2 he can leave Hell, but he cannot take Kristina and Nadia with him, and he has to keep going back to feed Diego.
+
 ## Kristina and Nadia
 Bobby was in their lives before any of this, but he is not family. He and Crowley end up calling the two of them the **Mayhem Magnets**.
 
@@ -35,6 +42,7 @@ He calls people "idjit".
 These lines should retain their exact wording when used. Bobby's annotations remain distinct from Hell's formal incident record.
 
 ## Character constraints
+- Leave what Bobby is unexplained unless a human decides otherwise.
 - Bobby is not the Academy's teacher.
 - He should not solve every mystery or explain the entire cosmology at once.
 - His library is a home and refuge, not merely a plot device.
