@@ -166,9 +166,27 @@ This is an optional exploration route. The player may leave without investigatin
 
 If the women discover that the Narrator is trapped in an assigned role, they may choose to help free him. The emotional point is not merely releasing him from a job; it is giving him the ability to decide who and what he wants to be.
 
-The women must not choose his new identity for him or replace one set of instructions with another. They remove the restriction; the decision belongs to him. He may choose to narrate, explore, tell different stories, stay, join them if invited, decline the invitation, or not know yet.
+The women must not choose his new identity for him or replace one set of instructions with another. They remove the restriction; the decision belongs to him. He may choose to narrate, explore, tell different stories, stay, pop in on the women later, keep to himself, or not know yet.
 
-Freeing the Narrator is not a transaction, recruitment reward or requirement. If the player does not investigate or does not help, he remains in his assigned role and the main story continues normally. If invited to join, he decides for himself.
+Freeing the Narrator is not a transaction, recruitment reward or requirement. If the player does not investigate or does not help, he remains in his assigned role and the main story continues normally. He never joins the women as a physical companion.
+
+### The Narrator outside the pocket
+
+**Agreed:**
+
+- Outside the pocket dimension the Narrator is only a voice. He has no body and does not join the women as a companion. He becomes a brain worm.
+- Kristina and Nadia can hear him. So can Markiplier and Lixian, because they were in there when they played the game. Nobody else can, so to everyone else the women are yelling at the sky.
+- **If the women freed him:** he pops in from time to time, when it suits him, with opinions nobody asked for. A path that looks suspiciously straightforward is the kind of thing he cannot resist.
+- **He returns when they meet Markiplier whether or not they freed him.** A freed Narrator turns up because he wants to. One who was not freed is still stuck in his assigned role.
+- The other pop-ins happen only if the women freed him. Players who did not free him get no hint that they are missing anything.
+
+**Proposals, not yet agreed:**
+
+- What brings an unfreed Narrator to the Markiplier meeting: Mark's presence drags him back, or Hell's malfunctioning leaks him through. He tries to narrate it as an ordinary office story while everyone ignores him.
+
+### Mark's traces in the office
+
+**Agreed:** the visitor register entry and the name on the bucket are there because Mark was in the office when he played the game. That is why the bucket is already his before the women meet him. Playing the game is not the same as crossing Hell's boundary, so Nadia is still the first breach.
 
 ### 11. Breaking Narrative Control — Main Route
 
@@ -193,7 +211,7 @@ A door may briefly open onto somewhere else, and something on the other side may
 - Do not display progress counters, undiscovered-secret prompts or reminders that the player missed optional content.
 - Choices may have consequences. A skipped event simply does not happen, and its dependent rewards or later interactions do not occur.
 - The Narrator cannot control achievement notifications. Achievements exist outside his narrative system.
-- The women may help the Narrator because he deserves agency, not because they expect him to join or provide something in return.
+- The women may help the Narrator because he deserves agency, not because they expect him to follow them or provide something in return.
 - Kristina remains the protagonist. Nadia is her companion and co-conspirator; both retain their personalities and agency.
 
 ## Proposed achievements and related secrets
@@ -223,5 +241,4 @@ All four are proposals, not established canon.
 - Karim's file says he adores Crowley, Chapter 2 makes Castiel his person, and Chapter 3 says cats dislike angel transport while Karim still goes with Kristina. These need reconciling.
 - Where does the tea come from on the main route? Where do the women come out when they leave, and what does Crowley know by then?
 - Beat 1 shows an empty office, yet the lever releases employees. Where have they been?
-- If the register shows Mark Fischbach as a visitor and the bucket is his, he has been here before. Does that clash with the First Breach canon that the boundary had never been breached?
 - Nadia's children will wonder where she is. The guest network has outbound access, so can she contact them?

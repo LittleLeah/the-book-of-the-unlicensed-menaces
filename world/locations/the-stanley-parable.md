@@ -23,7 +23,7 @@ The detailed proposed chapter structure is in [Chapter 2 — Narrative Complianc
 
 ## Inhabitants and staff
 
-- **The Narrator:** Initially composed, confident and dryly humorous. He attempts to guide the protagonists through a predetermined story. He is uncomfortable with the Department and may himself be bound by its system. His possible liberation is an optional storyline; the women do not choose his future for him.
+- **The Narrator:** Initially composed, confident and dryly humorous. He attempts to guide the protagonists through a predetermined story. He is uncomfortable with the Department and may himself be bound by its system. His possible liberation is an optional storyline; the women do not choose his future for him. Outside the pocket he is only a voice (see [The Narrator outside the pocket](../../story/book-one/chapter-02-narrative-compliance.md#the-narrator-outside-the-pocket)).
 - **Castiel:** Arrives intending to help. His wings physically damage the narrative environment because he does not understand its structure. His intent is not malicious.
 - **Karim:** Accompanies Kristina and becomes attached to Castiel.
 
