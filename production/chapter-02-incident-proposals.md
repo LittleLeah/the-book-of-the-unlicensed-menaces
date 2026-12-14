@@ -5,7 +5,7 @@ canon: false
 
 # Chapter 2 — Proposed Hell Incident Records
 
-These are design briefs for three distinct incidents associated with the narrative pocket dimension and the Twisted Sisters' conduct. They are **not official Hell INC records** and are not yet copied into Bobby's incident archive.
+These are design briefs for four distinct incidents associated with the narrative pocket dimension and the Twisted Sisters' conduct. They are **not official Hell INC records** and are not yet copied into Bobby's incident archive.
 
 Hell assigns INC identifiers centrally. The official numbers must be obtained from the Hell system before these are converted into archived reports. Do not infer the next number from the selected reports in Bobby's journal.
 
@@ -66,6 +66,23 @@ Hell assigns INC identifiers centrally. The official numbers must be obtained fr
 - Preserve the exact wording of Bobby's annotation and response.
 - Do not assign an official INC number until Hell's central system provides one.
 - This is a comic protocol dispute, not a serious disciplinary or criminal matter.
+
+## Proposed incident: The Narrator's Release
+
+**Proposed title:** Unauthorised Removal of an Assigned Role  
+**Proposed classification:** Narrative / role integrity  
+**Location:** Hell, narrative pocket dimension, Department of Narrative Compliance  
+**Individuals involved:** Kristina, Nadia, Castiel and the Narrator  
+**Initial cause:** Kristina chooses to free the Narrator.  
+**Infrastructure impact:** The pocket dimension, already damaged by Castiel's arrival, shatters.  
+**Subject status:** No malicious intent.  
+**Recovery status:** Unknown / to be determined in the scene.
+
+**Narrative notes:**
+- This incident occurs only if the player frees the Narrator.
+- It is a new incident, distinct from Castiel's structural destruction.
+- Freeing him is not a malicious act, and the record should not treat it as one.
+- The title and classification are suggestions.
 
 ## Archive procedure
 
