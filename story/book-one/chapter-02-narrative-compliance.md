@@ -184,6 +184,10 @@ Freeing the Narrator is not a transaction, recruitment reward or requirement. If
 
 - What brings an unfreed Narrator to the Markiplier meeting: Mark's presence drags him back, or Hell's malfunctioning leaks him through. He tries to narrate it as an ordinary office story while everyone ignores him.
 
+### Mark's traces in the office
+
+**Agreed:** the visitor register entry and the name on the bucket are there because Mark was in the office when he played the game. That is why the bucket is already his before the women meet him. Playing the game is not the same as crossing Hell's boundary, so Nadia is still the first breach.
+
 ### 11. Breaking Narrative Control — Main Route
 
 The main story reaches its turning point without requiring the Department, the Narrator's liberation, the bucket, the lever, any Markiplier reference or any achievement.
@@ -237,5 +241,4 @@ All four are proposals, not established canon.
 - Karim's file says he adores Crowley, Chapter 2 makes Castiel his person, and Chapter 3 says cats dislike angel transport while Karim still goes with Kristina. These need reconciling.
 - Where does the tea come from on the main route? Where do the women come out when they leave, and what does Crowley know by then?
 - Beat 1 shows an empty office, yet the lever releases employees. Where have they been?
-- If the register shows Mark Fischbach as a visitor and the bucket is his, he has been here before. Does that clash with the First Breach canon that the boundary had never been breached?
 - Nadia's children will wonder where she is. The guest network has outbound access, so can she contact them?
