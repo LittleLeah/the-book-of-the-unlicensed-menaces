@@ -164,11 +164,18 @@ The Narrator becomes noticeably uncomfortable and tries to discourage the women 
 
 This is an optional exploration route. The player may leave without investigating the Department and continue the main story.
 
-If the women discover that the Narrator is trapped in an assigned role, they may choose to help free him. The emotional point is not merely releasing him from a job; it is giving him the ability to decide who and what he wants to be.
+**Agreed:** Castiel leads into the discovery that the Narrator is trapped. Kristina then has the option to ask him what he wants to do. He cannot answer, and she chooses:
+
+- **Free him.** The pocket, already cracked by Castiel's arrival, shatters, and that is how they get out. Freeing him creates a new incident, but it is not a malicious act.
+- **Make him stay.** He remains in his role, and the women find another way out: the [Infernal Exit Permit](#12-getting-out).
+
+Neither choice is the wrong one.
+
+The emotional point is not merely releasing him from a job; it is giving him the ability to decide who and what he wants to be.
 
 The women must not choose his new identity for him or replace one set of instructions with another. They remove the restriction; the decision belongs to him. He may choose to narrate, explore, tell different stories, stay, pop in on the women later, keep to himself, or not know yet.
 
-Freeing the Narrator is not a transaction, recruitment reward or requirement. If the player does not investigate or does not help, he remains in his assigned role and the main story continues normally. He never joins the women as a physical companion.
+Freeing the Narrator is not a transaction, recruitment reward or requirement. It is one way out, not the only one. If the player does not investigate or does not help, he remains in his assigned role and the main story continues normally. He never joins the women as a physical companion.
 
 ### The Narrator outside the pocket
 
@@ -192,7 +199,11 @@ Freeing the Narrator is not a transaction, recruitment reward or requirement. If
 
 The main story reaches its turning point without requiring the Department, the Narrator's liberation, the bucket, the lever, any Markiplier reference or any achievement.
 
-Kristina and Nadia refuse to accept the Narrator's predetermined ending. Castiel's sincere perspective may help expose the simple contradiction in trying to force people through a story they do not choose. His kindness and willingness to listen contribute to the solution, but he does not suddenly understand every mechanism or solve the dimension by force.
+Kristina and Nadia refuse to accept the Narrator's predetermined ending. **Agreed:** Castiel is part of breaking the pocket's hold. His sincere perspective helps expose the simple contradiction in trying to force people through a story they do not choose.
+
+**Proposal, not yet agreed:** he asks why the women have to go that way, the Narrator starts to answer, and realises he does not know. It is not his reason, only what the story says.
+
+His kindness and willingness to listen contribute to the solution, but he does not suddenly understand every mechanism or solve the dimension by force.
 
 The exact scene mechanics remain open. The route must work whether or not the optional Department storyline was explored.
 
@@ -200,7 +211,12 @@ The exact scene mechanics remain open. The route must work whether or not the op
 
 The women escape the narrative pocket dimension. Tea has an unexpected stabilising effect on the environment, but access to an optional room or discovery must not become the sole way to leave. If tea remains part of the main escape, it must be available on a non-optional route or have an alternative.
 
-An Infernal Exit Permit and the Narrator's signature remain possible story elements, but the permit must not require the player to investigate the Department or free the Narrator. The precise exit mechanism remains to be designed.
+**Agreed:** there are two ways out.
+
+- **Freeing the Narrator** shatters the pocket.
+- **Otherwise the women leave with an Infernal Exit Permit**, with all the bureaucracy that comes with it, which is very Hell. This covers both making him stay and never visiting the Department, so the permit must be obtainable without either.
+
+**Proposals, not yet agreed:** the Narrator signs the permit with enormous reluctance, and tea plays a part in this route.
 
 A door may briefly open onto somewhere else, and something on the other side may seem to look back. This is an optional or closing mystery seed, not an explanation of the wider cosmology.
 
@@ -229,8 +245,8 @@ All four are proposals, not established canon.
 - Exact timing of Castiel's arrival relative to the lever and broom-closet discoveries.
 - The detailed structure and records of the Department.
 - How the Narrator's assigned identity is constrained, and the exact way the women can offer him freedom without deciding his future.
-- The main escape mechanism, including how tea stabilises the dimension without becoming an optional progression gate.
-- Whether the Infernal Exit Permit remains part of the main route, and how it can be obtained without visiting the Department or freeing the Narrator.
+- How tea stabilises the dimension without becoming an optional progression gate.
+- How the Infernal Exit Permit is obtained, step by step, without visiting the Department or freeing the Narrator.
 - The exact form of the closing mystery seed.
 
 ### Raised in review (not yet decided)
