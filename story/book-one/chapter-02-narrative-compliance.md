@@ -15,7 +15,19 @@ A Narrator assumes he is guiding a conventional story with two employees. Kristi
 
 The chapter has a complete main-story route. Optional exploration can add jokes, discoveries, achievements, consequences and relationships, but no optional discovery, secret, item, achievement, room or companion route may be required to escape or understand the main storyline.
 
-## Proposed beat lineup
+## Transition from the Infrastructure Hub to the Infernal Palace
+
+**Working rationale: formal visitor registration.** Crowley takes Bobby, Kristina and Nadia from the infrastructure hub to the Palace because Nadia is an unregistered human who has entered Hell, accessed HellNet and received an unauthorised guest-network connection. Kristina has now arrived as well, so Crowley needs both humans formally accounted for before they go wandering around Hell.
+
+This is an administrative escort, not an arrest or a punishment. The intention is to establish their status and make sure they understand the rules governing visitors to Hell. Bobby is accompanying them and is already known to Hell; his presence does not automatically register the humans travelling with him.
+
+The registration should establish them as **visitors**, not employees, prisoners or residents of Hell. The exact paperwork, credentials and process remain to be designed. Do not invent a password, access privilege or permanent status as part of this transition.
+
+Crowley personally escorts the group through the Infernal Palace to the appropriate registration office. This gives him a practical reason to deliver his long rules-and-regulations lecture while they walk. His tone is authoritative and exasperated, but the scene should retain its comic character: he is trying to make the situation orderly, while the women are already finding ways not to pay attention.
+
+The suspicious door is encountered during this escort, before they reach registration. Crowley is focused on his lecture and does not notice Kristina trying to ask about it. This is how the women get the opportunity to investigate without Crowley deliberately showing them the door.
+
+The registration destination and whether the group completes the process before or after the door incident are still open staging decisions. The essential continuity is that **Crowley has a concrete administrative reason to escort them through the Palace halls: he is taking them to be registered as visitors to Hell.**
 
 ### 1. The Door in the Palace Corridor
 
