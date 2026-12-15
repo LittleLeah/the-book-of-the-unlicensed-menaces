@@ -30,4 +30,4 @@ What she takes depends on the player's choice in Beat 4. She always takes one fo
 | Crochet, plus a hook and yarn for Nadia | Beat 4, choosing the crochet | — |
 | Paracetamol | Beat 4, going to get her glasses, water and paracetamol | — |
 | Familiar: [Karim](../../world/creatures/karim.md) (+1) | Beat 4, when he gets out of the bag | — |
-| Yellow bucket | Chapter 2, Beat 4, picking it up in the broom closet | Put back in the broom closet, or surrendered at the exit-permit door if the player tells the truth on the form; retained beyond the pocket only if the player lies on the form |
+| Yellow bucket | Chapter 2, Beat 4, only if the player chooses to pick it up in the broom closet | If picked up: put back in the broom closet, or surrendered at the exit-permit door if the player tells the truth on the form; retained beyond the pocket only if the player lies on the form |
