@@ -7,7 +7,7 @@ canon: false
 
 *Story text for Beat 1 of [Chapter 2](../chapter-02-narrative-compliance.md), including the walk to registration that leads into it. Each heading is one screen. You are Kristina.*
 
-*Design notes: Crowley's numbered rules are comic dialogue only, not established regulations. The chapter design leaves open whether registration happens before or after the door. Here it has not happened yet.*
+*Design notes: Crowley's numbered rules are comic dialogue only, not established regulations. Registration has not happened before the door. Entering this door is the mandatory inciting incident of Chapter 2; the repeated corridor choices let the player delay and choose when to investigate, but do not offer a route around it. The proposed handling of attempts to attack Crowley is recorded, explicitly as not yet locked, in the chapter design document.*
 
 ---
 
