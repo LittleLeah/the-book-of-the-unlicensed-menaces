@@ -48,7 +48,7 @@ The registration destination and whether the group completes the process before 
 
 **Agreed:** only humans notice the door. Bobby is not human, which is why neither he nor Crowley goes after the women, and why Castiel has to break in instead.
 
-**Agreed:** entering the door is the mandatory inciting incident of Chapter 2. The player's agency is in when and how Kristina investigates it, not whether the women enter it at all. The corridor loop is a comic delay mechanic, not an alternate progression route or an ending. Following Crowley indefinitely must not allow the player to bypass the door or strand the main story.
+**Agreed:** entering the door is the mandatory inciting incident of Chapter 2. The player's agency is in when and how Kristina investigates it, not whether the women enter it at all. The corridor loop is a comic delay mechanic, not an alternate progression route or an ending. The player may choose to keep following Crowley four times; each choice loops the corridor and returns the door in a new position. After the fourth refusal, the option to keep following Crowley is removed and opening the door is the only progression choice. Use a simple scene-local loop counter; this is pacing, not a skill check, stat test, chaos score or combat mechanic.
 
 ### 1. The Door in the Palace Corridor
 
@@ -62,9 +62,7 @@ The player can choose when to investigate:
 
 Opening the door reveals an ordinary-looking office hallway: fluorescent lights, computers, no visible people. Kristina puts Karim back in the bag; the women step through and the door quietly closes. The Narrator begins speaking.
 
-If the player keeps following Crowley, the corridor loops and the same door reappears in a different position. The player can delay the decision, hear more of Crowley's increasingly elaborate rules, and get another opportunity to open it. This is not a one-time trap, but neither is following Crowley indefinitely a valid route around the story: the women must eventually enter the door. The scene must always offer another opportunity to investigate rather than silently closing the route.
-
-**Proposed handling of violence — not yet locked:** The player may try to attack Crowley rather than follow or investigate. The attempt should be acknowledged and have a character-driven consequence; do not simply reject the input as impossible. Crowley is genuinely formidable and competent, so the women cannot defeat or remove him from the scene through repeated attacks. Use a bounded escalation: an initial attempt gets a distinct reaction, repeated aggression makes Crowley stop indulging the disruption and prevent further attacks without seriously harming the women, and the scene returns to the looping corridor with the door still available. Do not create an endless combat loop or a route that bypasses the door. Do not assign a stat check, roll, power or specific restraint mechanic until those details are deliberately designed.
+Each time the player chooses to keep following Crowley, the corridor loops and the same door reappears in a different position. Crowley's rules lecture becomes increasingly repetitive and absurd, while the women become progressively less convinced that following him is getting them anywhere. The player gets four opportunities to refuse the door. On the fourth loop, the scene stops offering the option to keep following Crowley: opening the door is the sole available progression choice. This bounded loop is a comic delay, not a branch that can be pursued indefinitely. It uses a simple scene-local counter, with no roll, stat check, chaos score or combat system.
 
 ### 2. Welcome to Your New Office
 
