@@ -41,10 +41,12 @@ The registration destination and whether the group completes the process before 
 **Proposals, not yet agreed:**
 
 - Registration is Crowley's process rather than reception's, which is why reception did not know what to do and why he takes them to the Palace.
-- The suspicious door is one of the first malfunctions: a door that does not appear in Crowley's own records, which would also explain why it can quietly stop being there once it closes.
-- Bobby leaves to feed Diego during the escort, before the door, so nobody sees the women go through it.
 - Registration doubles as the way home: once the women are registered visitors, they can eventually be let back through.
 ## Proposed beat lineup
+
+**Agreed:** on the way to the door, Bobby is walking between the women and Crowley, and he does not notice it. Crowley is still ranting about rules.
+
+**Agreed:** only humans notice the door. Bobby is not human, which is why neither he nor Crowley goes after the women, and why Castiel has to break in instead.
 
 ### 1. The Door in the Palace Corridor
 
@@ -129,6 +131,12 @@ The damage is physical and substantial: walls, ceilings and corridors tear or di
 The women are delighted by the mayhem. The Narrator is horrified and has no prepared commentary. Castiel remains sincere, observant and compassionate; he is not stupid or the butt of the joke.
 
 This is a distinct incident from the employee release. See the separate incident proposals.
+
+**Agreed:**
+
+- Castiel simply finds them. He is Cas.
+- He gets in by destroying the pocket.
+- His arrival is felt before he is seen: the lights flicker and go dark, wingbeats start, as when he arrives in *Supernatural*, and the hairs on the women's arms stand up.
 
 ### 8. Karim Chooses His Person
 
@@ -241,6 +249,13 @@ The women escape the narrative pocket dimension. Tea has an unexpected stabilisi
 
 - The women fill the form in badly. Asked for a reason for leaving, Nadia writes "Vibes."
 
+### Coming out of the door
+
+**Agreed:** the women come out just ahead of Crowley, who is still ranting about rules.
+
+- **With the permit:** they leave through the door neatly, and that stops his tirade.
+- **By shattering the pocket:** Hell rumbles and shakes, and they are thrown out of the door in front of him.
+
 ### How Crowley takes it
 
 **Agreed:**
@@ -277,12 +292,20 @@ All four are proposals, not established canon.
 - How the Narrator's assigned identity is constrained, and the exact way the women can offer him freedom without deciding his future.
 - The exact form of the closing mystery seed.
 
-### Raised in review (not yet decided)
+### Answered in review
 
-- Why can't Crowley or Bobby simply open the door after it has closed?
-- Does the Narrator's pocket predate the breach, or result from it? Canon says Hell worked perfectly before Nadia crossed.
-- How does Castiel learn the women are missing, and how does he find the pocket?
-- Karim's file says he adores Crowley, Chapter 2 makes Castiel his person, and Chapter 3 says cats dislike angel transport while Karim still goes with Kristina. These need reconciling.
-- Where does the tea come from on the main route? Where do the women come out when they leave, and what does Crowley know by then?
-- Beat 1 shows an empty office, yet the lever releases employees. Where have they been?
-- Nadia's children will wonder where she is. The guest network has outbound access, so can she contact them?
+**Agreed:**
+
+- The pocket was always there. It is part of Hell: an empty office with no fun to be had, nowhere to go and only the humming of fluorescent lights is about as hellish as it gets.
+- Nadia's children arrive in Chapter 3, brought by Castiel, and so does [Gaia](../../world/characters/gaia.md).
+- The Narrator is there when the women meet Markiplier. How he gets there if he was not freed is still unknown.
+
+**Proposals, not yet agreed:**
+
+- Karim is simply free with his affections, so he can adore Crowley and still choose Castiel.
+- Pulling the lever makes doors appear, and that is where the released employees come from.
+
+### Still open
+
+- The office layout and where the Markiplier references are hidden.
+- What looks back through the door at the end: possibly [Chomper](../../CANON.md#chomper), possibly a dragon. Not yet known.
