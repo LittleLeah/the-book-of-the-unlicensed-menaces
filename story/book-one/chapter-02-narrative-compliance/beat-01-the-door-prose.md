@@ -7,7 +7,7 @@ canon: false
 
 *Story text for Beat 1 of [Chapter 2](../chapter-02-narrative-compliance.md), including the walk to registration that leads into it. Each heading is one screen. You are Kristina.*
 
-*Design notes: Crowley's numbered rules are comic dialogue only, not established regulations. Registration has not happened before the door. Entering this door is the mandatory inciting incident of Chapter 2; the repeated corridor choices let the player delay and choose when to investigate, but do not offer a route around it. The proposed handling of attempts to attack Crowley is recorded, explicitly as not yet locked, in the chapter design document.*
+*Design notes: Crowley's numbered rules are comic dialogue only, not established regulations. Registration has not happened before the door. Entering this door is the mandatory inciting incident of Chapter 2. The player may choose to follow Crowley four times; after the fourth loop, opening the door is the only progression choice. This is a simple scene-local counter, not a roll or combat mechanic.*
 
 ---
 
@@ -125,7 +125,25 @@ Bobby's shoulders drop about two inches.
 The door is there. It is not in any hurry.
 
 → [Open the door](#through-the-different-door)  
-→ [Keep following Crowley](#rule-fourteen)
+→ [Keep following Crowley](#enough-already)
+
+---
+
+## Enough already
+
+Crowley is still talking.
+
+"Rule twenty-one. Visitors do not—"
+
+"No," Nadia says.
+
+You look at the door. It is right there. Again.
+
+Bobby looks at Crowley. Then at the door. Then back at Crowley, with the exhausted expression of a man who has seen this particular sort of nonsense before.
+
+There is no option to keep following. You have followed him enough.
+
+→ [Open the door](#through-the-different-door)
 
 ---
 
