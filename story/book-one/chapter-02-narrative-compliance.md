@@ -46,7 +46,7 @@ The registration destination and whether the group completes the process before 
 
 **Agreed:** on the way to the door, Bobby is walking between the women and Crowley, and he does not notice it. Crowley is still ranting about rules.
 
-**Proposal, not yet agreed:** only humans notice the door. Bobby is not human, which is why neither he nor Crowley goes after the women, and why Castiel has to break in instead.
+**Agreed:** only humans notice the door. Bobby is not human, which is why neither he nor Crowley goes after the women, and why Castiel has to break in instead.
 
 ### 1. The Door in the Palace Corridor
 
