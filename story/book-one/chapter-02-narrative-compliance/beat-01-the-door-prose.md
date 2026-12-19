@@ -35,7 +35,7 @@ Bobby falls into step. Karim is in your arms, smelling powerfully of himself, wi
 
 "You didn't even think about it."
 
-"You came through the fog. Hell has been malfunctioning ever since. Until that changes, you are not going anywhere."
+"You came through the fog. Hell was recovering until the two of you. Until it settles, you are not going anywhere."
 
 You look at Bobby. "You go in and out."
 
@@ -141,7 +141,7 @@ You look at the door. It is right there. Again.
 
 Bobby looks at Crowley. Then at the door. Then back at Crowley, with the exhausted expression of a man who has seen this particular sort of nonsense before.
 
-There is no option to keep following. You have followed him enough.
+"Right," Bobby says. "That's enough of that, idjit." He takes you each by the elbow and turns you towards the door. Crowley, mid-sentence, keeps walking.
 
 → [Open the door](#through-the-different-door)
 
