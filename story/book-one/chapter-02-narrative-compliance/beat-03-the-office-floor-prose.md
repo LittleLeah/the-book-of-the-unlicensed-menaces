@@ -322,8 +322,14 @@ There is a long, wounded silence.
 
 ## Further down the hallway
 
-*Placeholder: the draft stops here. Beats 6 onwards are not written yet.*
+The hallway carries on, and so do the lights. The carpet gets a little greyer. The buzzing gets a little louder.
 
-The hallway carries on, and so do the lights.
+One door on the left stands open a crack. There's no sign on it, only a red glow along the bottom edge, like something in there is sulking.
 
-→ [Go back](#the-hallway)
+"There is nothing down here," the Narrator says. "Merely more hallway. The employees continued."
+
+**What do you do?**
+
+→ [Peek through the door with the red glow](beat-06-the-lever-prose.md#the-lever-room)  
+→ [Carry on down the hallway](beat-07-castiel-arrives-prose.md#the-lights-go-out)  
+→ [Back to the hallway](#the-hallway)
