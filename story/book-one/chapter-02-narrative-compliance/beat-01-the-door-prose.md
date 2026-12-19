@@ -139,14 +139,15 @@ Crowley is still talking.
 
 You look at the door. It is right there. Again.
 
-Bobby looks at Crowley. Then at the door. Then back at Crowley, with the exhausted expression of a man who has seen this particular sort of nonsense before.
+Bobby looks at Crowley. Then at the two of you, staring at a blank stretch of wall with great intent. He has the exhausted expression of a man who has seen this particular sort of nonsense before, and who can't see what you can.
 
-"Right," Bobby says. "That's enough of that, idjit." He takes you each by the elbow and turns you towards the door. Crowley, mid-sentence, keeps walking.
+"Whatever it is," Bobby says, "go and look at it, idjits. I'll keep him busy."
+
+Crowley, mid-sentence, keeps walking.
 
 → [Open the door](#through-the-different-door)
 
 ---
-
 ## Through the different door
 
 The handle turns as if somebody oils it.
