@@ -136,7 +136,7 @@ Smiles.
 
 Oh.
 
-You had a sentence ready. You are fairly sure it was a good one.
+You were sure you had a sentence ready. Then he smiles, and your brain goes brrr.
 
 "Hi," you say.
 
