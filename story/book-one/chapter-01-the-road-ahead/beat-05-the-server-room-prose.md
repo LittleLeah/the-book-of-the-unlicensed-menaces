@@ -296,9 +296,22 @@ You decide not to ask.
 
 ---
 
+## On his desk
+
+Things settle back into whatever Hell counts as normal.
+
+Syslog's desk is a landscape of mugs and cables. In the middle, where a person might keep a stapler, is a rubber bone the size of your forearm.
+
+It has been chewed. Thoroughly.
+
+→ [Ask about the bone.](#the-hellhound)  
+→ [Leave it. Some things are not your business.](#the-cookie)
+
+---
+
 ## The hellhound
 
-At some point, Syslog gets his phone out.
+Syslog has his phone out before you have finished the question.
 
 He has clearly been waiting a very long time for somebody to ask.
 
