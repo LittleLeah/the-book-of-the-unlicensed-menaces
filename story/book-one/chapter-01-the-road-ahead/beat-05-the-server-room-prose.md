@@ -13,6 +13,8 @@ canon: false
 
 *Only if you have the 1987 map.*
 
+**You are Nadia again.**
+
 The map is old enough that some of the labels have stopped being useful.
 
 One route, though, is still marked through the service corridors. You follow it past doors with labels you don't understand and signs that look as if they have been there for several hundred years.
@@ -28,6 +30,8 @@ Well. That's promising.
 ## Following the signal
 
 *Only if you do not have the 1987 map.*
+
+**You are Nadia again.**
 
 Your phone catches one bar of signal.
 

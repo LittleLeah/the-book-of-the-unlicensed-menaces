@@ -342,4 +342,4 @@ Bobby steps forward.
 
 You catch sight of someone you know.
 
-→ [Continue](beat-05-the-server-room-prose.md)
+→ [Meanwhile, Nadia...](beat-05-the-server-room-prose.md)
