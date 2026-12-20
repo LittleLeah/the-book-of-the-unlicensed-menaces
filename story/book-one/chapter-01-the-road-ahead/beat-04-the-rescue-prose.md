@@ -278,7 +278,7 @@ Bobby has already turned towards the far side of the room.
 
 "Come on. We've got a missing human to find."
 
-Bobby is already halfway across the room. Behind you, the sleeping cat. In front of you, a printer that isn't plugged into anything.
+Bobby is halfway across the room by now. Behind you, the sleeping cat. In front of you, a printer that isn't plugged into anything.
 
 → [Pet the cat.](#pet-diego)  
 → [Poke at the printer.](#the-printer)  
