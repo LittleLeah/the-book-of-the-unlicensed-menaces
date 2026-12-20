@@ -13,6 +13,8 @@ canon: false
 
 *Only if you have the 1987 map.*
 
+**You are Nadia again.**
+
 The map is old enough that some of the labels have stopped being useful.
 
 One route, though, is still marked through the service corridors. You follow it past doors with labels you don't understand and signs that look as if they have been there for several hundred years.
@@ -28,6 +30,8 @@ Well. That's promising.
 ## Following the signal
 
 *Only if you do not have the 1987 map.*
+
+**You are Nadia again.**
 
 Your phone catches one bar of signal.
 
@@ -124,7 +128,7 @@ A little further along, one of the sysadmins looks up.
 
 You spot him a little further along.
 
-Burly. Short dark hair. A chipped horn. A really kind face.
+Burly. Short dark hair. A chipped horn. A really kind face. A black T-shirt with a unicorn on it. In glitter.
 
 He looks up.
 
@@ -132,7 +136,17 @@ Smiles.
 
 Oh.
 
-Your brain, which has managed to get you across an interdimensional boundary and into Hell, is suddenly unable to produce a normal sentence.
+You were sure you had a sentence ready. Then he smiles, and your brain goes brrr.
+
+**What do you say?**
+
+→ ["Hi."](#say-hi)  
+→ ["Nice horn."](#nice-horn)  
+→ [Hold up your phone and say nothing.](#hold-up-the-phone)
+
+---
+
+## Say hi
 
 "Hi," you say.
 
@@ -140,9 +154,49 @@ A beat.
 
 "Sorry. Um."
 
-He turns towards you, patient rather than suspicious.
+He puts his mug down, turns towards you, and waits.
 
 "Hey. You all right?"
+
+→ ["Mostly. I think."](#mostly)
+
+---
+
+## Nice horn
+
+"Nice horn," you say.
+
+A beat.
+
+"Sorry. Is that rude? That might be a rude thing to say."
+
+He touches the chip.
+
+"Argument with a door."
+
+He puts his mug down, turns towards you, and waits.
+
+"Hey. You all right?"
+
+→ ["Mostly. I think."](#mostly)
+
+---
+
+## Hold up the phone
+
+You hold up your phone, like a very small shield.
+
+Syslog looks at it. Then at you.
+
+He puts his mug down, turns towards you, and waits.
+
+"Hey. You all right?"
+
+→ ["Mostly. I think."](#mostly)
+
+---
+
+## Mostly
 
 "Mostly. I think."
 
@@ -156,6 +210,8 @@ His eyes flick down to your phone. The screen is still trying to connect.
 
 You hand it over.
 
+→ [Hand it over](#the-handshake)
+
 ---
 
 ## The handshake
@@ -166,7 +222,7 @@ Syslog turns the phone over once, then studies the screen.
 
 "That sounds ominous."
 
-"It's not you. HellNet expects infernal credentials. Your phone can see the network, but it can't complete the authentication handshake."
+"It's not you. HellNet is made for people who live down here. Your phone can see it fine. The network just doesn't know who your phone is."
 
 "Right."
 
@@ -180,13 +236,43 @@ He gives a small laugh and turns back to the phone.
 
 A few taps. A terminal window. A pause while he checks something.
 
-"Hang on."
+"Hang on. I've had an idea."
 
-He creates a new guest network: a separate SSID, on an isolated VLAN, with outbound access and no route into production.
+→ [Let him get on with it.](#a-new-network)  
+→ ["Is that allowed?"](#is-that-allowed)  
+→ ["You don't have to get into trouble for me."](#trouble-is-the-job)
+
+---
+
+## Is that allowed
+
+"Is that allowed?"
+
+"Define allowed," Syslog says. He is already typing.
+
+→ [Let him work](#a-new-network)
+
+---
+
+## Trouble is the job
+
+"You don't have to get into trouble for me."
+
+"Trouble's most of the job," Syslog says, in the voice of a man who has never been happier.
+
+→ [Let him work](#a-new-network)
+
+---
+
+## A new network
+
+He makes you a brand new guest network. It lives in its own little VLAN, walled off from everything important, with a door to the outside world and nothing else.
 
 He does it properly.
 
 He does it without asking anyone.
+
+He looks delighted about that part.
 
 "There."
 
@@ -200,7 +286,7 @@ You look at the screen.
 
 "Just like that?"
 
-"Well, there were a few steps."
+"Well. A few steps. Some of them were even allowed."
 
 "Thank you."
 
@@ -209,6 +295,8 @@ You look at the screen.
 He hands your phone back.
 
 > **+1 relationship with Syslog.**
+
+→ [Continue](#a-small-configuration-change)
 
 ---
 
@@ -290,9 +378,22 @@ You decide not to ask.
 
 ---
 
+## On his desk
+
+Things settle back into whatever Hell counts as normal.
+
+Syslog's desk is a landscape of mugs and cables. In the middle, where a person might keep a stapler, is a rubber bone the size of your forearm.
+
+It has been chewed. Thoroughly.
+
+→ [Ask about the bone.](#the-hellhound)  
+→ [Leave it. Some things are not your business.](#the-cookie)
+
+---
+
 ## The hellhound
 
-At some point, Syslog gets his phone out.
+Syslog has his phone out before you have finished the question.
 
 He has clearly been waiting a very long time for somebody to ask.
 

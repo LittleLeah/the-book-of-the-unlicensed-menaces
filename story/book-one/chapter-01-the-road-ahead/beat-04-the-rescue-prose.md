@@ -278,7 +278,35 @@ Bobby has already turned towards the far side of the room.
 
 "Come on. We've got a missing human to find."
 
-You give the sleeping cat one last look, then hurry after him.
+Bobby is halfway across the room by now. Behind you, the sleeping cat. In front of you, a printer that isn't plugged into anything.
+
+→ [Pet the cat.](#pet-diego)  
+→ [Poke at the printer.](#the-printer)  
+→ [Hurry after Bobby.](#the-route-into-hell)
+
+---
+
+## Pet Diego
+
+You cross to the table and scratch him behind one ear.
+
+Diego opens one eye, decides you are acceptable, and goes back to sleep on the map. He is warm and ridiculous. Your chest does something complicated.
+
+"Idjit," Bobby says, from the far side of the room. "Missing human."
+
+→ [Follow Bobby](#the-route-into-hell)
+
+---
+
+## The printer
+
+You put a hand on the printer.
+
+It is warm. It is not plugged into anything.
+
+You take your hand away very slowly.
+
+"Don't," Bobby says, without turning round.
 
 → [Follow Bobby](#the-route-into-hell)
 
@@ -326,6 +354,34 @@ Bobby pockets the token.
 
 "Stay close," he says again.
 
+The receptionist is looking at the empty space beside the desk again.
+
+→ [Tell her it isn't her fault.](#not-her-fault)  
+→ [Take a sweet from the dish on her desk.](#the-sweet-dish)  
+→ [Say nothing, and go with the escort.](#the-infrastructure-hub)
+
+---
+
+## Not her fault
+
+"She does this," you say. "Honestly. It's never anybody's fault."
+
+The receptionist's mouth wobbles.
+
+"Thank you," she says. "Nobody has said that to me in a very long time."
+
+→ [Go with the escort](#the-infrastructure-hub)
+
+---
+
+## The sweet dish
+
+There is a dish of sweets on the desk. You take one.
+
+The receptionist watches you unwrap it.
+
+"Those are for visitors," she says, in the voice of someone who has had enough. "You are a visitor. Take two."
+
 → [Go with the escort](#the-infrastructure-hub)
 
 ---
@@ -342,4 +398,4 @@ Bobby steps forward.
 
 You catch sight of someone you know.
 
-→ [Continue](beat-05-the-server-room-prose.md)
+→ [Meanwhile, Nadia...](beat-05-the-server-room-prose.md)
