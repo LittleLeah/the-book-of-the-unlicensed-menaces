@@ -184,13 +184,15 @@ He gives a small laugh and turns back to the phone.
 
 A few taps. A terminal window. A pause while he checks something.
 
-"Hang on."
+"Hang on. I've had an idea."
 
-He creates a new guest network: a separate SSID, on an isolated VLAN, with outbound access and no route into production.
+He makes you a brand new guest network. It lives in its own little VLAN, walled off from everything important, with a door to the outside world and nothing else.
 
 He does it properly.
 
 He does it without asking anyone.
+
+He looks delighted about that part.
 
 "There."
 
@@ -204,7 +206,7 @@ You look at the screen.
 
 "Just like that?"
 
-"Well, there were a few steps."
+"Well. A few steps. Some of them were even allowed."
 
 "Thank you."
 
