@@ -138,6 +138,16 @@ Oh.
 
 You were sure you had a sentence ready. Then he smiles, and your brain goes brrr.
 
+**What do you say?**
+
+→ ["Hi."](#say-hi)  
+→ ["Nice horn."](#nice-horn)  
+→ [Hold up your phone and say nothing.](#hold-up-the-phone)
+
+---
+
+## Say hi
+
 "Hi," you say.
 
 A beat.
@@ -147,6 +157,46 @@ A beat.
 He puts his mug down, turns towards you, and waits.
 
 "Hey. You all right?"
+
+→ ["Mostly. I think."](#mostly)
+
+---
+
+## Nice horn
+
+"Nice horn," you say.
+
+A beat.
+
+"Sorry. Is that rude? That might be a rude thing to say."
+
+He touches the chip.
+
+"Argument with a door."
+
+He puts his mug down, turns towards you, and waits.
+
+"Hey. You all right?"
+
+→ ["Mostly. I think."](#mostly)
+
+---
+
+## Hold up the phone
+
+You hold up your phone, like a very small shield.
+
+Syslog looks at it. Then at you.
+
+He puts his mug down, turns towards you, and waits.
+
+"Hey. You all right?"
+
+→ ["Mostly. I think."](#mostly)
+
+---
+
+## Mostly
 
 "Mostly. I think."
 
@@ -159,6 +209,8 @@ His eyes flick down to your phone. The screen is still trying to connect.
 "Can I see?"
 
 You hand it over.
+
+→ [Hand it over](#the-handshake)
 
 ---
 
@@ -185,6 +237,34 @@ He gives a small laugh and turns back to the phone.
 A few taps. A terminal window. A pause while he checks something.
 
 "Hang on. I've had an idea."
+
+→ [Let him get on with it.](#a-new-network)  
+→ ["Is that allowed?"](#is-that-allowed)  
+→ ["You don't have to get into trouble for me."](#trouble-is-the-job)
+
+---
+
+## Is that allowed
+
+"Is that allowed?"
+
+"Define allowed," Syslog says. He is already typing.
+
+→ [Let him work](#a-new-network)
+
+---
+
+## Trouble is the job
+
+"You don't have to get into trouble for me."
+
+"Trouble's most of the job," Syslog says, in the voice of a man who has never been happier.
+
+→ [Let him work](#a-new-network)
+
+---
+
+## A new network
 
 He makes you a brand new guest network. It lives in its own little VLAN, walled off from everything important, with a door to the outside world and nothing else.
 
@@ -215,6 +295,8 @@ You look at the screen.
 He hands your phone back.
 
 > **+1 relationship with Syslog.**
+
+→ [Continue](#a-small-configuration-change)
 
 ---
 
