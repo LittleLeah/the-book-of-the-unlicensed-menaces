@@ -170,7 +170,7 @@ Syslog turns the phone over once, then studies the screen.
 
 "That sounds ominous."
 
-"It's not you. HellNet expects infernal credentials. Your phone can see the network, but it can't complete the authentication handshake."
+"It's not you. HellNet is made for people who live down here. Your phone can see it fine. The network just doesn't know who your phone is."
 
 "Right."
 
