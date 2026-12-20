@@ -61,7 +61,7 @@ The door opens on a very small old lady in a cardigan. She looks at Nadia. She l
 
 "*Telling people to go away!*" She is flapping a tea towel. "And not one of them has ever turned up!"
 
-She disappears into the house, still talking, and comes back with a cookie. She presses it firmly into Nadia's hand. It seems to be what you do.
+She disappears into the house, still talking, and comes back with a cookie. She presses it firmly into Nadia's hand, then wraps both of her own small hands around Nadia's fist, shuts it tight around the cookie, and gives it a little tug. The way you do when you are comforting someone.
 
 > **You got: a cookie.**
 
