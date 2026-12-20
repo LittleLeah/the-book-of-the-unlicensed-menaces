@@ -144,7 +144,7 @@ A beat.
 
 "Sorry. Um."
 
-He turns towards you, patient rather than suspicious.
+He puts his mug down, turns towards you, and waits.
 
 "Hey. You all right?"
 
