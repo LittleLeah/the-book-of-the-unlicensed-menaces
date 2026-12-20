@@ -136,7 +136,7 @@ Smiles.
 
 Oh.
 
-Your brain, which has managed to get you across an interdimensional boundary and into Hell, is suddenly unable to produce a normal sentence.
+You had a sentence ready. You are fairly sure it was a good one.
 
 "Hi," you say.
 
