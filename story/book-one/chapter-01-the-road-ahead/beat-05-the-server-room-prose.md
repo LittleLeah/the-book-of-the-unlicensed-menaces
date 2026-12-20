@@ -128,7 +128,7 @@ A little further along, one of the sysadmins looks up.
 
 You spot him a little further along.
 
-Burly. Short dark hair. A chipped horn. A really kind face.
+Burly. Short dark hair. A chipped horn. A really kind face. A black T-shirt with a unicorn on it. In glitter.
 
 He looks up.
 
