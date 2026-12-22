@@ -17,10 +17,10 @@ After INC 001 the incidents start to roll in, and the gaps grow (3, 4, 8, 14), s
 |---|---|---|
 | 001 | The Unregistered Arrival | Always (archived) |
 | 002 | The Keyboard Incident | Only if Karim reaches the keyboard (archived) |
-| **005** | The Employee Release Incident | Only if the lever is pulled |
-| **009** | The Narrative Office Structural Destruction Incident | Castiel arrives |
-| **017** | Unauthorised Removal of an Assigned Role | Only if the Narrator is freed |
-| **031** | The Royal Title Dispute | The ending with Crowley |
+| 005 | The Employee Release Incident | Only if the lever is pulled |
+| 009 | The Narrative Office Structural Destruction Incident | Castiel arrives |
+| 017 | Unauthorised Removal of an Assigned Role | Only if the Narrator is freed |
+| 031 | The Royal Title Dispute | The ending with Crowley |
 
 ## Incident: Employee Release
 
