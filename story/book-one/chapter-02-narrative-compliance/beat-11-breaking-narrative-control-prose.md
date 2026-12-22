@@ -27,6 +27,19 @@ Everyone looks at him.
 
 "Is that a reason?" Castiel asks, with real interest, as though he would very much like it to be one.
 
+→ [Wait to see what the Narrator says](#i-do-not-know)  
+→ [Back Castiel up.](#yes-why)
+
+---
+
+## Yes, why
+
+"Yeah," you say. "Why?"
+
+"Why?" Nadia says. A beat later she says it again, in a smaller voice. "Why?"
+
+The Narrator makes the noise of a man being asked the same question by three people at once.
+
 → [Wait to see what the Narrator says](#i-do-not-know)
 
 ---

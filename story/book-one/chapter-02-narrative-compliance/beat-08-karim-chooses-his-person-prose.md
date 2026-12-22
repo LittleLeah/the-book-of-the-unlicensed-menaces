@@ -62,6 +62,21 @@ Karim purrs like a small tractor.
 
 "I see."
 
+→ [Watch](#uppies)  
+→ [Show Castiel where Karim likes it.](#left-side-under-the-chin)
+
+---
+
+## Left side, under the chin
+
+"Left side," you say. "Under the chin. Not too fast."
+
+Castiel adjusts his hand with the focus of a man defusing something.
+
+Karim's whole body begins to vibrate.
+
+"He is... humming," Castiel says, very quietly, as if it might stop.
+
 → [Watch](#uppies)
 
 ---

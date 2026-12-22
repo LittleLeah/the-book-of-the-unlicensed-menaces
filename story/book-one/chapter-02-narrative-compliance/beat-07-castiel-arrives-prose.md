@@ -45,7 +45,7 @@ Plaster comes down. Ceiling tiles come down. A fire door folds in half.
 
 "This is not," the Narrator says, "I do not... the employees... that is a *load-bearing*..." He tries again. "I have nothing. I'm sorry. I have nothing to say about this."
 
-You and Nadia are holding each other by the elbows and screaming with joy.
+You and Nadia are holding each other by the elbows and screaming.
 
 → [Look through the hole](#a-man-in-a-trench-coat)
 
@@ -67,7 +67,7 @@ A man steps through the hole in the wall, brushing a bit of plaster off his slee
 
 Castiel considers this. "I did not know where the door was."
 
-You are fairly sure you have never been so happy in your life.
+Nadia has both hands pressed over her mouth. You realise you are doing the same.
 
 → [Say thank you](#you-are-welcome)  
 → [Ask how he found you](#how-he-found-you)  

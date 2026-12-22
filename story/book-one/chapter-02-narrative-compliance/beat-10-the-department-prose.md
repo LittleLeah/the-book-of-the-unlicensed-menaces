@@ -153,9 +153,7 @@ The silence goes on for a very long time.
 
 He does not answer. You can hear him not answering. You think of the voice at the very start, so warm and so pleased with itself, and you think of all the things he told you to do, and how he never once, not once, said what *he* would do.
 
-Nadia's hand finds your sleeve. She doesn't need to say it. You both know it.
-
-He's stuck. He's been stuck the whole time.
+Nadia's hand finds your sleeve and holds on.
 
 → [Ask him what he wants to do](#what-do-you-want)
 
@@ -171,7 +169,7 @@ He's stuck. He's been stuck the whole time.
 
 "I don't," the Narrator says. "I don't know. I have never been asked."
 
-It's the worst thing you've heard anyone say in a long time. It's said without any fuss whatsoever.
+He says it without any fuss at all.
 
 "I don't know what I want," he says. "I'm sorry. I don't know what I'd *do*."
 
@@ -209,7 +207,7 @@ The floor goes.
 
 You mean it kindly. It doesn't come out kindly, and you wish you'd put it better.
 
-"Thank you," the Narrator says. He means it too. He sounds relieved and terrified, and exactly like himself.
+"Thank you," the Narrator says. He means it too. His voice shakes, and he sounds exactly like himself.
 
 "We'll find another way out," Nadia says.
 
