@@ -7,10 +7,24 @@ canon: false
 
 These are design briefs for four distinct incidents associated with the narrative pocket dimension and the Twisted Sisters' conduct. They are **not official Hell INC records** and are not yet copied into Bobby's incident archive.
 
-Hell assigns INC identifiers centrally. The official numbers must be obtained from the Hell system before these are converted into archived reports. Do not infer the next number from the selected reports in Bobby's journal.
+Hell assigns INC identifiers centrally, and they are global, not a sequence in Bobby's journal. The numbers below are **proposals** chosen by the author so the journal can be drafted. Do not infer them from, or add them to, the archived register until a human approves them.
+
+## Proposed numbering
+
+After INC 001 the incidents start to roll in, and the gaps grow (3, 4, 8, 14), so it seems that other incidents happen that nobody in the story sees. The numbers follow story order. Bobby only copies the incidents that concern his people.
+
+| INC | Incident | When it appears |
+|---|---|---|
+| 001 | The Unregistered Arrival | Always (archived) |
+| 002 | The Keyboard Incident | Only if Karim reaches the keyboard (archived) |
+| **005** (proposed) | The Employee Release Incident | Only if the lever is pulled |
+| **009** (proposed) | The Narrative Office Structural Destruction Incident | Castiel arrives |
+| **017** (proposed) | Unauthorised Removal of an Assigned Role | Only if the Narrator is freed |
+| **031** (proposed) | The Royal Title Dispute | The ending with Crowley |
 
 ## Proposed incident: Employee Release
 
+**Proposed number:** INC 005  
 **Proposed title:** The Employee Release Incident  
 **Proposed classification:** Operational disruption  
 **Location:** Hell, narrative pocket dimension, office floor  
@@ -28,6 +42,7 @@ Hell assigns INC identifiers centrally. The official numbers must be obtained fr
 
 ## Proposed incident: Narrative Office Structural Destruction
 
+**Proposed number:** INC 009  
 **Proposed title:** The Narrative Office Structural Destruction Incident  
 **Proposed classification:** Structural / dimensional damage  
 **Location:** Hell, narrative pocket dimension, office environment  
@@ -46,6 +61,7 @@ Hell assigns INC identifiers centrally. The official numbers must be obtained fr
 
 ## Proposed incident: Improper Address of His Infernal Majesty
 
+**Proposed number:** INC 031  
 **Proposed title:** The Royal Title Dispute  
 **Proposed classification:** Protocol / verbal conduct incident  
 **Location:** Hell; exact location and chapter placement to be established in the scene  
@@ -64,11 +80,12 @@ Hell assigns INC identifiers centrally. The official numbers must be obtained fr
 - This is a proposed incident record for Nadia's use of the nickname; it does not make the nickname conditional or newly established. It is already part of her characterisation.
 - The incident may be recorded when the exchange occurs; exact placement remains open.
 - Preserve the exact wording of Bobby's annotation and response.
-- Do not assign an official INC number until Hell's central system provides one.
+- The number above is a proposal until a human approves it.
 - This is a comic protocol dispute, not a serious disciplinary or criminal matter.
 
 ## Proposed incident: The Narrator's Release
 
+**Proposed number:** INC 017  
 **Proposed title:** Unauthorised Removal of an Assigned Role  
 **Proposed classification:** Narrative / role integrity  
 **Location:** Hell, narrative pocket dimension, Department of Narrative Compliance  
@@ -86,7 +103,7 @@ Hell assigns INC identifiers centrally. The official numbers must be obtained fr
 
 ## Archive procedure
 
-Once Hell's official identifiers and formal record details are available:
+Once the numbers and the formal record details are approved:
 
 1. Create a separate directory for each incident under `journal/incident-reports/`.
 2. Copy the official record using `journal/incident-reports/INC-TEMPLATE.md`.
@@ -94,4 +111,4 @@ Once Hell's official identifiers and formal record details are available:
 4. Add the reports to `journal/incident-reports/README.md`.
 5. Cross-reference related reports where useful, without merging distinct incidents.
 
-Until then, keep these as proposals only. Do not create placeholder INC numbers or imply that Bobby's selected archive is Hell's complete incident register.
+Until then, keep these as proposals only. Never imply that Bobby's selected archive is Hell's complete incident register, and never fill the gaps between the numbers.
