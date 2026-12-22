@@ -284,6 +284,8 @@ function show(id, focus) {
   }
   if (!scenes[id]) id = "start";
   if (id === "start") S = freshState();
+  // Remember where she is, so opening the link again can offer to carry on
+  try { if (id === "start") localStorage.removeItem("here"); else localStorage.setItem("here", id); } catch (e) {}
   if (id === "enable-the-adventure") S.toldHerToDrive = true;
   if (id === "coffee" || id === "monster" || id === "crochet") S.drink = id;
   if (id === "the-doorbell") S.hasCookie = true;
@@ -391,7 +393,33 @@ window.addEventListener("hashchange", () => show(location.hash.slice(1), true));
 document.getElementById("restart").onclick = () => { location.hash = "start"; };
 showCount();
 loadRun();
-show(location.hash.slice(1) || "start", false);
+// Opening the bare link after playing offers to carry on. A link with a screen in it goes straight there.
+function showResume(here) {
+  showInventory(scenes[here].who);
+  page.innerHTML = "";
+  const h = document.createElement("h1");
+  h.textContent = "Welcome back";
+  h.tabIndex = -1;
+  page.appendChild(h);
+  const p = document.createElement("p");
+  p.textContent = "You were partway through. Carry on where you left off, or start again from the beginning.";
+  page.appendChild(p);
+  const choices = document.createElement("div");
+  choices.className = "choices";
+  const carryOn = document.createElement("button");
+  carryOn.textContent = "Carry on where I left off";
+  carryOn.onclick = () => { location.hash = here; };
+  const again = document.createElement("button");
+  again.textContent = "Start again from the beginning";
+  again.onclick = () => { location.hash = "start"; };
+  choices.append(carryOn, again);
+  page.appendChild(choices);
+  window.scrollTo(0, 0);
+}
+let here = null;
+try { here = localStorage.getItem("here"); } catch (e) {}
+if (!location.hash.slice(1) && here && scenes[here]) showResume(here);
+else show(location.hash.slice(1) || "start", false);
 </script>
 </body>
 </html>
