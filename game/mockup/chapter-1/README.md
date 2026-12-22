@@ -1,5 +1,3 @@
-# Chapter 1 page (published)
+# Chapter 1 only page
 
-This folder holds the only page that goes live on GitHub Pages. It is a build of Chapter 1 and nothing later, with the later chapters' text and achievements left out.
-
-The full mock-up is `game/mockup/index.html` and is not published. To publish more chapters, rebuild this page to include them and commit it.
+A build of Chapter 1 with the later chapters left out. It is no longer what GitHub Pages publishes: the whole of `game/mockup/` goes live now, so this page is also reachable at `/chapter-1/`. Kept in case a Chapter 1 only link is wanted again.

@@ -1,13 +1,12 @@
-# Publishes the Chapter 1 page to GitHub Pages.
-# Only the folder below goes live: game/mockup/chapter-1/index.html.
-# Later chapters are not published until that page is rebuilt to include them.
-name: Publish Chapter 1
+# Publishes the full mock-up (Chapters 1 and 2) to GitHub Pages.
+# Only the folder below goes live: game/mockup/ (index.html is the full story).
+name: Publish the story
 
 on:
   push:
     branches: [main]
     paths:
-      - "game/mockup/chapter-1/**"
+      - "game/mockup/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -31,6 +30,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: game/mockup/chapter-1
+          path: game/mockup
       - id: deployment
         uses: actions/deploy-pages@v4
