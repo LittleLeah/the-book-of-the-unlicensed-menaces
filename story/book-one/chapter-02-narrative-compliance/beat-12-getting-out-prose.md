@@ -119,7 +119,7 @@ It's a yes box and a no box, with a line beneath for details. The Narrator has g
 
 You tick "yes". On the line beneath you write, in careful capitals: **ONE (1) YELLOW BUCKET.**
 
-The Narrator's whole voice goes up in a way that says he wasn't going to say anything, and he's *very* glad you did.
+The Narrator, who had promised himself he would say nothing, says "Thank you" in a very high voice.
 
 Something, you couldn't say who, speaks very politely from nowhere in particular.
 
@@ -215,7 +215,41 @@ Castiel watches the kettle with grave and wondering respect. Karim has fallen as
 
 *Click.*
 
-→ [Make the tea](#drinking-your-tea)
+→ [Pour yourself a cup.](#drinking-your-tea)  
+→ [Pour one for Castiel.](#tea-for-castiel)  
+→ [Pour one for the Narrator, even though he can't drink it.](#tea-for-the-narrator)
+
+---
+
+## Tea for Castiel
+
+You hand Castiel a mug. He receives it in both hands, like evidence.
+
+He studies the steam. He sips, with great seriousness.
+
+"It is hot," he reports. "It is also... agreeable."
+
+Karim, on his shoulder, wakes up just enough to be annoyed that he was not offered any.
+
+→ [Pour your own](#drinking-your-tea)
+
+---
+
+## Tea for the Narrator
+
+You set a mug down on the trolley, a little apart from the others.
+
+"I can't," the Narrator says. "I haven't got a—"
+
+"I know," you say. "It's there anyway."
+
+A long pause.
+
+"Milk," the Narrator says, very quietly. "If it isn't too much trouble."
+
+You add milk. Nadia adds sugar, just in case.
+
+→ [Pour your own](#drinking-your-tea)
 
 ---
 
@@ -285,7 +319,8 @@ Crowley is frowning, and growling, and he cannot do a single thing about it. The
 
 "Registration," he says through his teeth. "*Now.*"
 
-→ [Follow him, and carry on](#on-to-registration)
+→ [Follow him, and carry on](#on-to-registration)  
+→ [Ask Bobby if he saw the door.](#what-door)
 
 ---
 
@@ -348,6 +383,36 @@ Crowley is standing over you. He is quivering.
 Crowley takes a long breath, pulls his jacket straight, and fixes you with a stare that could strip paint.
 
 "*Registration,*" he says. "*Now.*"
+
+→ [Follow him, and carry on](#on-to-registration)  
+→ [Say sorry.](#sorry)  
+→ [Ask Bobby if he saw the door.](#what-door)
+
+---
+
+## Sorry
+
+"Sorry," you say.
+
+It is the first time anyone has said it to him all day. Crowley opens his mouth. He closes it again.
+
+"Registration," he says, a good deal less loudly. "Now."
+
+→ [Follow him, and carry on](#on-to-registration)
+
+---
+
+## What door
+
+"Bobby," you say. "Did you see the door?"
+
+Bobby looks at the stretch of corridor behind you. It is a wall. It is, as far as he can tell, a perfectly ordinary wall.
+
+"What door?" he says.
+
+"The—"
+
+"*Registration,*" Crowley says, from several yards ahead, in a voice that has stopped expecting to be argued with.
 
 → [Follow him, and carry on](#on-to-registration)
 

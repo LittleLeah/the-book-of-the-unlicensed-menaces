@@ -65,6 +65,8 @@ It is a quiet shift. Everything appears to be working.
 
 You take a moment to look around.
 
+→ [Look around](#look-around)
+
 ---
 
 ## Look around
@@ -87,8 +89,6 @@ You notice him properly.
 An inflatable demon. Sitting in an office chair. With a lanyard.
 
 There is something faintly wrong with the fact that nobody else is looking at him.
-
-> **Achievement unlocked: Polling for Answers.**
 
 → [Go and talk to someone](#syslog)
 
@@ -121,6 +121,8 @@ Somebody sits up. Somebody else closes a window on their screen.
 Nobody looks reassured.
 
 A little further along, one of the sysadmins looks up.
+
+→ [Go over](#syslog)
 
 ---
 
@@ -328,6 +330,10 @@ Syslog looks as if he might say something else.
 
 He thinks better of it.
 
+→ [Continue](#rude-guy) *(only if you met him at reception)*  
+→ [Ask Syslog about the inflatable demon](#polling) *(only if you noticed him and have not met him at reception)*  
+→ [Carry on](#on-his-desk) *(only if you have not met him at reception)*
+
 ---
 
 ## Rude Guy
@@ -349,6 +355,9 @@ Crowley turns his head very slowly.
 "Sorry, sir."
 
 He is not sorry.
+
+→ [Ask Syslog about the inflatable demon](#polling) *(only if you noticed him)*  
+→ [Carry on](#on-his-desk)
 
 ---
 
@@ -375,6 +384,8 @@ Every demon in the room becomes extremely interested in their own keyboard.
 Polling squeaks gently in the air conditioning.
 
 You decide not to ask.
+
+→ [Continue](#on-his-desk)
 
 ---
 
@@ -415,6 +426,9 @@ Swipe. Swipe. Swipe.
 
 There are four hundred and twelve pictures, and you want to see every single one.
 
+→ [Continue](#the-cookie) *(only if you saved it)*  
+→ [Continue](#the-reunion) *(only if you no longer have the cookie)*
+
 ---
 
 ## The cookie
@@ -446,6 +460,8 @@ He takes it in both hands, like it's a baby bird.
 
 > **Phone charged. +2 relationship with Syslog. Cookie lost.**
 
+→ [Continue](#the-reunion)
+
 ---
 
 ## Keep the cookie
@@ -455,6 +471,8 @@ You tuck it away.
 Syslog slides the charger back into the drawer.
 
 You have already earned +1 relationship with him.
+
+→ [Continue](#the-reunion)
 
 ---
 
@@ -482,6 +500,8 @@ Crowley is already in the room. He looks as if the evening has personally offend
 
 Halfway through, Kristina digs in her bag, pulls out the spare she brought and shoves it at you. You take it without asking why.
 
+→ [Something moves](#the-bag)
+
 ---
 
 ## The bag
@@ -503,6 +523,8 @@ He spots the nearest keyboard.
 Syslog spots him.
 
 "Oh, no you don't—"
+
+→ [Watch](#change-request-denied)
 
 ---
 
@@ -528,6 +550,8 @@ Karim does not look remotely sorry.
 
 Production stays up.
 
+→ [Continue](#two-of-them)
+
 ---
 
 ## Production down
@@ -549,8 +573,8 @@ Crowley makes a low, involuntary growling sound.
 Syslog gets hold of Karim, but it is too late.
 
 > **INC-002 — The Keyboard Incident registered.**
->
-> **Achievement unlocked: Change Request Denied.**
+
+→ [Continue](#two-of-them)
 
 ---
 
@@ -565,3 +589,5 @@ Crowley watches you and Kristina for a long moment.
 "Wonderful," Crowley says. "*Two* of them."
 
 *End of chapter one.*
+
+→ [On to Chapter 2](../chapter-02-narrative-compliance/beat-01-the-door-prose.md)
