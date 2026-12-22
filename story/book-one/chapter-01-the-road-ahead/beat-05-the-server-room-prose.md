@@ -88,8 +88,6 @@ An inflatable demon. Sitting in an office chair. With a lanyard.
 
 There is something faintly wrong with the fact that nobody else is looking at him.
 
-> **Achievement unlocked: Polling for Answers.**
-
 → [Go and talk to someone](#syslog)
 
 ---
@@ -549,8 +547,6 @@ Crowley makes a low, involuntary growling sound.
 Syslog gets hold of Karim, but it is too late.
 
 > **INC-002 — The Keyboard Incident registered.**
->
-> **Achievement unlocked: Change Request Denied.**
 
 ---
 
