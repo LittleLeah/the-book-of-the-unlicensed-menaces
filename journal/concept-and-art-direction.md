@@ -57,3 +57,20 @@ Potential recurring motifs include roads, doors, maps, marginal notes, incident 
 ## Production considerations
 
 Keep the journal modular so pages can be added as story and art decisions become clearer. Preserve enough whitespace for colouring, annotations and interactive participation. The exact page count, trim size, paper and print specifications remain undecided.
+
+### Additional character handwriting typefaces
+
+Use these typefaces consistently whenever the journal reproduces these characters' handwriting. These are production choices for the journal, not claims about literal in-universe penmanship.
+
+| Character | Typeface | Treatment |
+|---|---|---|
+| Kristina | **Short Stack Regular** | Rounded, expressive and playful. Use for spontaneous, warm notes with an energetic, slightly chaotic feel. |
+| Nadia | **Kalam Regular** | Practical handwritten print, quick and slightly untidy. Use for direct notes, rushed corrections and annotations. Nadia's default character appearance is without glasses; the typeface choice is unrelated to whether she remembered them. |
+| Castiel | **Shadows Into Light Regular** | Neat, upright and carefully spaced hand-printing. Precise and deliberate, with consistent letterforms and no decorative flourishes. |
+
+- Source all three families from Google Fonts and retain their applicable SIL Open Font License files with production assets.
+- Embed the fonts in exported PDFs so the appearance does not depend on the recipient's installed fonts.
+- Do not substitute a different handwriting font on individual pages. If a font must change, update this guide and review all affected pages together.
+- Check all three faces in a physical print proof before finalising annotation sizes. Prioritise legibility over faithfully simulating tiny handwriting.
+- These choices apply to Kristina's, Nadia's and Castiel's handwritten notes only. They do not define official document typography or other characters' handwriting.
+
