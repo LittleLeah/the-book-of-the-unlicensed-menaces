@@ -35,6 +35,21 @@ The design must be original. Do not copy either reference character, their exact
 
 Formal Hell documents should look structured and bureaucratic; Bobby's notes should feel handwritten, personal and dryly funny. Distinguish the voices and document layers clearly.
 
+### Handwritten annotation typefaces
+
+Use the following typefaces consistently whenever the journal reproduces these characters' handwriting. These are production choices for the journal, not claims about literal in-universe penmanship.
+
+| Character | Typeface | Treatment |
+|---|---|---|
+| Bobby Singer | **Caveat Regular** | Practical, informal handwritten script. Slightly lively and uneven, but still easy to read at print size. Use as the visual equivalent of quick notes written in a working hunter's journal. |
+| Crowley | **Allura Regular** | Controlled, elegant connected cursive. Keep it restrained and legible; the contrast with Bobby should come from Crowley's deliberate, polished strokes, not excessive flourishes. |
+
+- Source both families from Google Fonts and retain their applicable SIL Open Font License files with production assets.
+- Embed the fonts in exported PDFs so the appearance does not depend on the recipient's installed fonts.
+- Do not substitute a different handwriting font on individual pages. If a font must change, update this guide and review all affected pages together.
+- Check both faces in a physical print proof before finalising annotation sizes. Prioritise legibility over faithfully simulating tiny handwriting.
+- These choices apply to Bobby's and Crowley's handwritten annotations only. They do not define the typeface for Hell's official report text or other characters' handwriting.
+
 ## Recurring motifs
 
 Potential recurring motifs include roads, doors, maps, marginal notes, incident stamps, routing marks, wing shapes, and the contrast between official paperwork and the women's irreverent annotations. Treat these as visual directions, not mandatory symbols on every page.
