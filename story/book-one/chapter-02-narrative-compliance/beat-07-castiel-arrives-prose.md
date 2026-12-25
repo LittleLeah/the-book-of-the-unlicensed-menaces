@@ -25,7 +25,7 @@ And you hear it.
 
 A sound like a great many sheets being shaken out, somewhere far off. Then closer. *Fwump. Fwump.* Every hair on your arms stands on end. Beside you, Nadia has gone quiet, and you can hear her grinning.
 
-"Oh," she says. "Oh, it's *him*."
+"Those are wings," she says. "Tell me those are wings."
 
 "The lights," the Narrator says, "are not in the script."
 
