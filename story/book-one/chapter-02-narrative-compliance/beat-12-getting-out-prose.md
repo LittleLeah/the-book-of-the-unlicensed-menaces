@@ -344,8 +344,6 @@ Crowley is frowning, and growling, and he cannot do a single thing about it. The
 
 ## The pocket shatters
 
-*Reached from the Department when you free the Narrator.*
-
 The first crack goes right through the middle of the floor. The second goes right through the sky.
 
 Everything lets go at once. The walls fold outward, the desks lift, the ceiling goes up like a lid. Papers whirl. Light pours in from somewhere that isn't any light you've ever seen.
