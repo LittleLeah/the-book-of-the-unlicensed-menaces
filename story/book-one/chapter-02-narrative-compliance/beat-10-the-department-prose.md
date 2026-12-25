@@ -21,7 +21,7 @@ Under it, in the paint, is a seam, and in the seam is a very small brass plaque.
 
 "Why not?"
 
-"Because it's a *plaque*, and plaques are for the *plaque*."
+"Because nobody *reads* plaques. Please don't be the first."
 
 Nadia reads it over your shoulder.
 
