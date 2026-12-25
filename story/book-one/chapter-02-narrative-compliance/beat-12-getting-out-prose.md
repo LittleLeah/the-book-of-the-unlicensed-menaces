@@ -297,13 +297,15 @@ No step, no doorway. You are simply standing in a long dark-wood corridor, mug a
 
 Then he sees the mugs. He stops mid-word.
 
-→ [Look behind you](#something-looks-back)
+Under your chin, Karim goes stiff. He is staring past your shoulder, and then he hisses.
+
+→ [Swing round](#something-looks-back)
 
 ---
 
 ## Something looks back
 
-Behind you, the office door is standing in the middle of his corridor, still open. For a second it isn't a door at all. It's a gap, and the gap looks onto somewhere that isn't the office, isn't anything, and something on the other side is looking out at you. You can't say what. It looks for as long as it takes to blink.
+You swing round. The office door is standing in the middle of his corridor, still open. For a second it isn't a door at all. It's a gap, and the gap looks onto somewhere that isn't the office, isn't anything, and something on the other side is looking out at you. You can't say what. It looks for as long as it takes to blink.
 
 The door swings shut with a very small click. It sounds a lot like a full stop.
 
@@ -368,7 +370,7 @@ Hell rumbles. The whole Palace shakes, and the chandeliers ring like glasses. So
 
 You're sprawled in front of a long dark-wood door, which has just spat you out, and a pair of very shiny black shoes.
 
-Behind you the door is hanging off one hinge. For a second there is no office there at all. Only a dark gap, and something in the gap looks back at you. You can't say what. It looks for as long as it takes to catch your breath.
+Karim hisses at something behind you, and you twist round. The door is hanging off one hinge. For a second there is no office there at all. Only a dark gap, and something in the gap looks back at you. You can't say what. It looks for as long as it takes to catch your breath.
 
 Then the hinge gives, the door falls over, and behind it is a wall.
 
