@@ -482,7 +482,7 @@ The door opens.
 
 It's Kristina, in her coat, with Bobby behind her.
 
-Crowley is already in the room. He looks as if the evening has personally offended him.
+Crowley looks as if the evening has personally offended him.
 
 "I followed the diversion!" you say, before anybody can start.
 
