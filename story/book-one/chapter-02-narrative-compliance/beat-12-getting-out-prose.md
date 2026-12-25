@@ -285,6 +285,8 @@ The door stands open. You and Nadia head for it, taking your mugs, because it is
 
 No step, no doorway. You are simply standing in a long dark-wood corridor, mug and all, with Karim squashed under your chin. In front of you is Crowley, fingers still raised, with Bobby at his elbow.
 
+"Balls," Bobby says.
+
 "—and rule twenty-two," Crowley is saying, "*absolutely no* loitering once your paperwork is in—"
 
 Then he sees the mugs. He stops mid-word.
