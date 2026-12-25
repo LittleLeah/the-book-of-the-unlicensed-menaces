@@ -11,7 +11,7 @@ canon: false
 
 ---
 
-## The Narrator pulls himself together
+## A perfectly ordinary office
 
 "Right," the Narrator says. "Right. That is quite enough of that."
 

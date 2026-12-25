@@ -123,4 +123,4 @@ Karim opens one eye. He and the ceiling look at each other.
 
 Karim goes back to sleep.
 
-→ [Let the Narrator recover](beat-09-the-narrator-recovers-prose.md#the-narrator-pulls-himself-together)
+→ [Let the Narrator recover](beat-09-the-narrator-recovers-prose.md#a-perfectly-ordinary-office)
