@@ -334,6 +334,12 @@ The receptionist looks as if she has been having a very bad night. Her eyes keep
 
 "Missing," Bobby says. "We know."
 
+→ [Watch Bobby reach into his pocket](#the-token)
+
+---
+
+## The token
+
 The receptionist looks at Bobby, then at the token Bobby takes from his pocket.
 
 Her expression changes.
@@ -347,6 +353,12 @@ The receptionist does not take the token from him. She barely seems willing to t
 "I'll have to get an escort."
 
 "Then get one."
+
+→ [Wait for the escort](#the-escort)
+
+---
+
+## The escort
 
 The receptionist makes the call. A short while later, several demons arrive. They are not there to arrest you or wave you through. They have been assigned to take you directly to the infrastructure hub.
 

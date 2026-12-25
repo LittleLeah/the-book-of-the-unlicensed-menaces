@@ -17,8 +17,8 @@ It is a broom closet. A broom, a mop, a shelf of cleaning things, and just about
 
 "This is a broom closet," the Narrator says. "It is entirely unremarkable. There is nothing here for anyone. Shall we?"
 
-→ [Leave](beat-03-the-office-floor-prose.md#the-hallway)  
-→ [Stay and have a poke about](#a-proper-poke-about)
+→ [Stay and have a poke about](#a-proper-poke-about)  
+→ [Leave](beat-03-the-office-floor-prose.md#the-hallway)
 
 ---
 
