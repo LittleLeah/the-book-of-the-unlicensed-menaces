@@ -7,7 +7,7 @@ canon: false
 
 *Story text for Beat 12 of [Chapter 2](../chapter-02-narrative-compliance.md), with the closing "coming out of the door" and Crowley's reaction. Follows [Breaking Narrative Control](beat-11-breaking-narrative-control-prose.md). Each heading is one screen. You are Kristina.*
 
-*Design notes: the permit route needs nothing optional. The notice, the dispenser and the kettle are all at the exit, the Narrator signs, and one cup of tea holds the crumbling pocket together while the form is processed. The Department is reached only by looking closer at the sign and is never required. AGREED, kept as in the chapter doc: the notice wording, the form in a dispenser by the door, the reluctant signature, tea as processing, the bucket question (truth: something asks that she put any items by the door, so the bucket is surrendered; lie: she keeps it, which [Return to Sender](../../../secrets/easter-eggs/EE-018-return-to-sender.md) needs later), the permit exit that stops Crowley's tirade, the shatter exit that throws the women out in front of him, and Crowley's two reactions. PROPOSAL, not agreed: Nadia writing "Vibes" as her reason for leaving. PLACEHOLDERS: the kettle and mugs beside the dispenser (the kettle is the one that wandered into the hallway in [Beat 9](beat-09-the-narrator-recovers-prose.md), so it is always there on the main route); the text of the rest of the form; where Castiel goes when the women leave. His character file is empty, so whether he and Crowley meet here is deliberately left alone: he gives Karim back and is gone on a wingbeat. Chapter 3 has Castiel bring in the Winchesters later. INVENTORY: the lie keeps the yellow bucket, the truth gives it up (shown as a -1). The chapter doc does not say whether the bucket is kept on the shatter route, because that route skips the form. These screens assume she is still holding it, as no one asked her to put it down. MYSTERY SEED: what looks back through the door is left unspecified on purpose, whatever it may later turn out to be. No roll.*
+*Design notes: the permit route needs nothing optional. The notice, the dispenser and the kettle are all at the exit, the Narrator signs, and one cup of tea holds the crumbling pocket together while the form is processed. The Department is reached only by looking closer at the sign and is never required. AGREED, kept as in the chapter doc: the notice wording, the form in a dispenser by the door, the reluctant signature, tea as processing, the bucket question (truth: something asks that she put any items by the door, so the bucket is surrendered; lie: she keeps it, which [Return to Sender](../../../secrets/easter-eggs/EE-018-return-to-sender.md) needs later), the permit exit, where Crowley snaps the women to him and the sight of them stops his tirade, the shatter exit that throws the women out in front of him, and Crowley's two reactions. PROPOSAL, not agreed: Nadia writing "Vibes" as her reason for leaving. PLACEHOLDERS: the kettle and mugs beside the dispenser (the kettle is the one that wandered into the hallway in [Beat 9](beat-09-the-narrator-recovers-prose.md), so it is always there on the main route); the text of the rest of the form; where Castiel goes when the women leave. His character file is empty, so whether he and Crowley meet here is deliberately left alone: he gives Karim back and is gone on a wingbeat. Chapter 3 has Castiel bring in the Winchesters later. INVENTORY: the lie keeps the yellow bucket, the truth gives it up (shown as a -1). The chapter doc does not say whether the bucket is kept on the shatter route, because that route skips the form. These screens assume she is still holding it, as no one asked her to put it down. MYSTERY SEED: what looks back through the door is left unspecified on purpose, whatever it may later turn out to be. No roll.*
 
 ---
 
@@ -267,11 +267,11 @@ A small piece of card shoots out of the slot. It says **INFERNAL EXIT PERMIT** i
 
 The door gives a polite little *click*, and swings open.
 
-→ [Go through the door](#out-of-the-door-neatly)
+→ [Say goodbye](#castiel-says-goodbye)
 
 ---
 
-## Out of the door neatly
+## Castiel says goodbye
 
 Castiel lifts Karim off his shoulder, with a certain reluctance, and puts him in your arms. Karim protests. Castiel smooths his ears.
 
@@ -279,17 +279,35 @@ Castiel lifts Karim off his shoulder, with a certain reluctance, and puts him in
 
 There's a rush of wings, and he's gone.
 
-You and Nadia step through the door together, with the permit in your hand.
+→ [Head for the door](#snap)
 
-You come out into a long dark-wood corridor, a step ahead of Crowley, who is walking away from you, still talking, with Bobby at his elbow.
+---
 
-"—and rule twenty-two, *absolutely no*—"
+## Snap
 
-The door shuts behind you with a very small click. It sounds a lot like a full stop.
+The door stands open. You and Nadia head for it, taking your mugs, because it is *very* good tea.
 
-Crowley stops mid-word.
+*Snap.*
 
-You look back at the door. For a second it isn't a door at all. It's a gap, and the gap looks onto somewhere that isn't the office, isn't anything, and something on the other side is looking out at you. You can't say what. It looks for as long as it takes to blink.
+No step, no doorway. You are simply standing in a long dark-wood corridor, mug and all, with Karim squashed under your chin. In front of you is Crowley, fingers still raised, with Bobby at his elbow.
+
+"Balls," Bobby deadpans.
+
+"—and rule twenty-two," Crowley is saying, "*absolutely no* loitering once your paperwork is in—"
+
+Then he sees the mugs. He stops mid-word.
+
+Under your chin, Karim goes stiff. He is staring past your shoulder, and then he hisses.
+
+→ [Swing round](#something-looks-back)
+
+---
+
+## Something looks back
+
+You swing round. The office door is standing in the middle of his corridor, still open. For a second it isn't a door at all. It's a gap, and the gap looks onto somewhere that isn't the office, isn't anything, and something on the other side is looking out at you. You can't say what. It looks for as long as it takes to blink.
+
+The door swings shut with a very small click. It sounds a lot like a full stop.
 
 Then it's wood. It's just a door.
 
@@ -340,11 +358,11 @@ Nadia grabs your other hand. The wingbeats roar once, and are gone.
 
 Then the whole world turns inside out, and a door is coming at you at speed.
 
-→ [Hit the door](#out-of-the-door-in-pieces)
+→ [Hit the door](#thrown-out)
 
 ---
 
-## Out of the door in pieces
+## Thrown out
 
 You hit the corridor floor like a sack of laundry, with Nadia on top of you and a very offended cat on top of her.
 
@@ -352,7 +370,7 @@ Hell rumbles. The whole Palace shakes, and the chandeliers ring like glasses. So
 
 You're sprawled in front of a long dark-wood door, which has just spat you out, and a pair of very shiny black shoes.
 
-Behind you the door is hanging off one hinge. For a second there is no office there at all. Only a dark gap, and something in the gap looks back at you. You can't say what. It looks for as long as it takes to catch your breath.
+Karim hisses at something behind you, and you twist round. The door is hanging off one hinge. For a second there is no office there at all. Only a dark gap, and something in the gap looks back at you. You can't say what. It looks for as long as it takes to catch your breath.
 
 Then the hinge gives, the door falls over, and behind it is a wall.
 

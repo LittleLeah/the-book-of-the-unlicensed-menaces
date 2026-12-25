@@ -253,9 +253,9 @@ The women escape the narrative pocket dimension. Tea has an unexpected stabilisi
 
 ### Coming out of the door
 
-**Agreed:** the women come out just ahead of Crowley, who is still ranting about rules.
+**Agreed:** the women come out to Crowley, who is still ranting about rules.
 
-- **With the permit:** they leave through the door neatly, and that stops his tirade.
+- **With the permit:** once it is issued and the door opens, Crowley snaps them to him before they step through. The office door shows behind them, and their arrival stops his tirade.
 - **By shattering the pocket:** Hell rumbles and shakes, and they are thrown out of the door in front of him.
 
 ### How Crowley takes it
