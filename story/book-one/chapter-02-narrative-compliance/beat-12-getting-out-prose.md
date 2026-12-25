@@ -267,17 +267,23 @@ A small piece of card shoots out of the slot. It says **INFERNAL EXIT PERMIT** i
 
 The door gives a polite little *click*, and swings open.
 
-→ [Head for the door](#out-of-the-door-neatly)
+→ [Say goodbye](#castiel-says-goodbye)
 
 ---
 
-## Out of the door neatly
+## Castiel says goodbye
 
 Castiel lifts Karim off his shoulder, with a certain reluctance, and puts him in your arms. Karim protests. Castiel smooths his ears.
 
 "I will find you," he says. "I do not think I am good at *not* finding people."
 
 There's a rush of wings, and he's gone.
+
+→ [Head for the door](#snap)
+
+---
+
+## Snap
 
 The door stands open. You and Nadia head for it, taking your mugs, because it is *very* good tea.
 
@@ -290,6 +296,12 @@ No step, no doorway. You are simply standing in a long dark-wood corridor, mug a
 "—and rule twenty-two," Crowley is saying, "*absolutely no* loitering once your paperwork is in—"
 
 Then he sees the mugs. He stops mid-word.
+
+→ [Look behind you](#something-looks-back)
+
+---
+
+## Something looks back
 
 Behind you, the office door is standing in the middle of his corridor, still open. For a second it isn't a door at all. It's a gap, and the gap looks onto somewhere that isn't the office, isn't anything, and something on the other side is looking out at you. You can't say what. It looks for as long as it takes to blink.
 
@@ -344,11 +356,11 @@ Nadia grabs your other hand. The wingbeats roar once, and are gone.
 
 Then the whole world turns inside out, and a door is coming at you at speed.
 
-→ [Hit the door](#out-of-the-door-in-pieces)
+→ [Hit the door](#thrown-out)
 
 ---
 
-## Out of the door in pieces
+## Thrown out
 
 You hit the corridor floor like a sack of laundry, with Nadia on top of you and a very offended cat on top of her.
 
