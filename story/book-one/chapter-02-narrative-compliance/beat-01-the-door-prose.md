@@ -61,6 +61,12 @@ Crowley walks in front, ranting. Bobby walks behind him, between him and the two
 
 "Rule four. Visitors do not wander. Rule five. Visitors do not touch. Rule six, and I cannot stress this enough, visitors do not *open* things."
 
+→ [Look at the doors](#that-one-is-different)
+
+---
+
+## That one is different
+
 Door. Door. Door.
 
 Door.
