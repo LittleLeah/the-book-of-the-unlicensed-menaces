@@ -55,6 +55,10 @@ When she sits up again, she is on a different road.
 
 ## The signs
 
+![A narrow muddy lane between dark hedges](../../../game/mockup/img/road.jpg)
+
+![A narrow muddy lane between dark hedges](../../../game/mockup/img/road.jpg)
+
 It is a perfectly ordinary road. Narrow. Hedges on both sides. No lights, no houses, no other cars.
 
 **PRIVATE ROAD**
@@ -251,6 +255,10 @@ The next sign is much bigger than the others.
 It is also on fire.
 
 **NADIA TURN AROUND**
+
+![A burning road sign: Nadia, turn around](../../../game/mockup/img/burning-sign.jpg)
+
+![A burning road sign: Nadia, turn around](../../../game/mockup/img/burning-sign.jpg)
 
 She reads it. She reads it again. The car rolls slowly past, and the heat comes through the window.
 
