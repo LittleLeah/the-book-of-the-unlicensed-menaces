@@ -15,6 +15,10 @@ The car pops out of the fog like a cork.
 
 In front of her is a farmhouse. A nice one. There is a light in the window, a pair of wellies by the door and a flowerpot that could really use some water.
 
+![A stone farmhouse with lit windows](../../../game/mockup/img/farmhouse.jpg)
+
+![A stone farmhouse with lit windows](../../../game/mockup/img/farmhouse.jpg)
+
 Nadia has never been so happy to see a flowerpot.
 
 She grabs her phone to tell Kristina she is alive. No signal. Not one bar. Not even the little sad one.
@@ -62,6 +66,10 @@ The door opens on a very small old lady in a cardigan. She looks at Nadia. She l
 "*Telling people to go away!*" She is flapping a tea towel. "And not one of them has ever turned up!"
 
 She disappears into the house, still talking, and comes back with a cookie. She presses it firmly into Nadia's hand, then wraps both of her own small hands around Nadia's fist, shuts it tight around the cookie, and gives it a little tug. The way you do when you are comforting someone.
+
+![The old lady handing over a cookie](../../../game/mockup/img/cookie.jpg)
+
+![The old lady handing over a cookie](../../../game/mockup/img/cookie.jpg)
 
 > **You got: a cookie.**
 
@@ -112,6 +120,10 @@ It is the cosiest kitchen she has ever seen. A kettle. A plate of cookies. A ver
 On the wall behind her, her shadow potters too.
 
 Her shadow has horns.
+
+![An old lady pouring tea while her shadow has horns](../../../game/mockup/img/window.jpg)
+
+![An old lady pouring tea while her shadow has horns](../../../game/mockup/img/window.jpg)
 
 Nadia looks at the old lady. No horns. She looks at the shadow. *Horns.*
 

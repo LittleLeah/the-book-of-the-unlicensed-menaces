@@ -132,6 +132,10 @@ You spot him a little further along.
 
 Burly. Short dark hair. A chipped horn. A really kind face. A black T-shirt with a unicorn on it. In glitter.
 
+![Syslog at his desk, horns and unicorn shirt](../../../game/mockup/img/syslog.jpg)
+
+![Syslog at his desk, horns and unicorn shirt](../../../game/mockup/img/syslog.jpg)
+
 He looks up.
 
 Smiles.
@@ -363,6 +367,10 @@ He is not sorry.
 
 ## Polling
 
+![An inflatable demon at a desk](../../../game/mockup/img/polling.jpg)
+
+![An inflatable demon at a desk](../../../game/mockup/img/polling.jpg)
+
 *Only if you noticed him.*
 
 You glance back towards the inflatable demon.
@@ -410,6 +418,10 @@ He has clearly been waiting a very long time for somebody to ask.
 
 The hellhound is the size of a small van. It has three rows of teeth, eyes like hot coals and, in this picture, a bobble hat.
 
+![A three-headed hellhound in a bobble hat](../../../game/mockup/img/hellhound-sitting.jpg)
+
+![A three-headed hellhound in a bobble hat](../../../game/mockup/img/hellhound-sitting.jpg)
+
 "Oh my *god*," you say. "Look at his little face."
 
 "Right?" Syslog's whole face lights up. "Nobody gets it. They just see the teeth."
@@ -417,6 +429,10 @@ The hellhound is the size of a small van. It has three rows of teeth, eyes like 
 Swipe.
 
 The hellhound asleep on his back with his paws in the air.
+
+![The hellhound asleep on his back](../../../game/mockup/img/hellhound-asleep.jpg)
+
+![The hellhound asleep on his back](../../../game/mockup/img/hellhound-asleep.jpg)
 
 Swipe.
 

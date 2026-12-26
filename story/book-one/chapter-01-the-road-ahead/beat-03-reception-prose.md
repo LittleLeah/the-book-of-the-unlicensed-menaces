@@ -173,6 +173,10 @@ Nadia takes the slip and her phone and steps out of the queue to type it in. Cap
 
 She is on character forty-one when she walks forehead first into somebody.
 
+![Nadia and her phone, and a very unimpressed man](../../../game/mockup/img/wifi-collision.jpg)
+
+![Nadia and her phone, and a very unimpressed man](../../../game/mockup/img/wifi-collision.jpg)
+
 "Ow. Sorry."
 
 "Look where you're going."
